@@ -1,0 +1,11 @@
+## 题面
+
+设 $\mu$ 是 $T = [0,1]$ 上的 Lebesgue 测度，并设 $F$ 是一个 Hilbert 空间，具有标准正交基 $(\mathbf{e}_t)_{t \in T}$，与 $T$ 等势。
+
+**a)** 设 $\mathbf{f}$ 是映射 $t \mapsto \mathbf{e}_t$，从 $\mathrm{T}$ 到 $\mathrm{F}$ 中。试证 $\mathbf{f}$ 是标量 $\mu$-可忽略的，但不是 $\mu$-可测的（当 $\mathrm{F}$ 赋以弱拓扑 $\sigma(\mathrm{F}, \mathrm{F}')$ 时；更不用说当 $\mathrm{F}$ 赋以其原拓扑时了）。
+
+**b)** 设 A 是 T 中的一个不可测集（第 IV 章 §4，习题 8）；试证函数 $\mathbf{g} = \mathbf{f}\varphi_{\mathrm{A}}$ 是标量 $\mu$-可忽略的，但数值函数 $|\mathbf{g}|$ 不是 $\mu$-可测的。
+
+## 解答
+
+---

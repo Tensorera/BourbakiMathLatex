@@ -1,0 +1,43 @@
+## 题面
+
+**第 6 题**
+
+设基域 $k$ 的特征为零。
+
+除非另有明确说明，李代数均假定为有限维的。
+
+记 $\mathfrak{s}$ 为李代数 $\mathfrak{sl}(2,k)$。
+
+若 E 是有限维的 $\mathfrak{s}$-模，且 $n$ 为一个整数，记 $a_{n}$ 为 $H_{\mathrm{E}}$ 的特征值为 $n$ 的特征子空间的维数。记 $c_{\mathrm{E}}(\mathrm{T})$ 为 $\mathbf{Z}[\mathrm{T},\mathrm{T}^{-1}]$ 中由 $c_{\mathrm{E}}(\mathrm{T}) = \sum_{n\in \mathbf{Z}}a_n\mathrm{T}^n$ 定义的元素。
+
+**a)** 按习题 5 定义 $\mathrm{L}_m$。证明
+
+$\dim \mathrm{L}_m = a_m - a_{m + 2}$ 对每个整数 $m\geq 0$
+
+推出，$c_{\mathrm{E}}(\mathrm{T}) = c_{\mathrm{E}'}(\mathrm{T})$ 当且仅当 E 与 $E'$ 同构。利用第 VII 章 §3 的习题 18 e) 重新得到这一结果。
+
+**b)** 证明 $c_{E\oplus F} = c_{E} + c_{F}$ 和 $c_{E\otimes F} = c_{E}.c_{F}$。
+
+**c)** 有 $c_{\mathrm{V}(m)}(\mathrm{T}) = (\mathrm{T}^{m + 1} - \mathrm{T}^{-m - 1}) / (\mathrm{T} - \mathrm{T}^{-1})$。
+
+$d)$ 由 $a$、$b$、$c)$ 推出：如果 $m \geq m' \geq 0$，则 $\mathfrak{s}$-模 $\mathrm{V}(m) \otimes \mathrm{V}(m')$ 同构于
+
+$$
+\mathrm{V} (m + m ^ {\prime}) \oplus \mathrm{V} (m + m ^ {\prime} - 2) \oplus \mathrm{V} (m + m ^ {\prime} - 4) \oplus \dots \oplus \mathrm{V} (m - m ^ {\prime}).
+$$
+
+若 $m$ 为 $\geq 0$，则 $\mathfrak{s}$-模 $\mathbf{S}^2\mathrm{V}(m)$ 同构于
+
+$$
+\mathrm{V} (2 m) \oplus \mathrm{V} (2 m - 4) \oplus \mathrm{V} (2 m - 8) \oplus \dots \oplus \left\{ \begin{array}{l l} \mathrm{V} (0) & \text {if m is even} \\ \mathrm{V} (2) & \text {if m is odd} \end{array} \right.
+$$
+
+且 $\mathfrak{s}$-模 $\bigwedge^2\mathrm{V}(m)$ 同构于
+
+$$
+\mathrm{V} (2 m - 2) \oplus \mathrm{V} (2 m - 6) \oplus \mathrm{V} (2 m - 10) \oplus \dots \oplus \left\{ \begin{array}{l l} \mathrm{V} (2) & \text {if m is even} \\ \mathrm{V} (0) & \text {if m is odd.} \end{array} \right.
+$$
+
+## 解答
+
+---
