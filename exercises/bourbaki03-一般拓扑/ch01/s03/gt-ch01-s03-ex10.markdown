@@ -4,4 +4,6 @@
 
 ## 解答
 
+按 §2 习题 7 的基与子基记号，$\Box_X U\cap\mathfrak P_0(A)=\Box_A(U\cap A)$，$\Diamond_X U\cap\mathfrak P_0(A)=\Diamond_A(U\cap A)$。每个 $A$ 中的开集都是某个 $U\cap A$，所以分别得到两种所需拓扑。
+
 ---

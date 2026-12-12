@@ -6,4 +6,8 @@
 
 ## 解答
 
+有限模的完备化给出 $E/\mathfrak mE\simeq\hat E/\mathfrak m\hat E$，故从 $\hat E$ 的 $r$ 个生成元选其模 $\mathfrak m$ 的类，再在 $E$ 中提升。所得 $r$ 个元生成的子模 $F$ 满足 $E=F+\mathfrak mE$，而 $E/F$ 有限生成，故由 Nakayama 引理 $F=E$。
+
+去掉 $E$ 有限生成时，即使 $E$ 分离也失败：令 $A=\mathbb Q[X]_{(X)}$、$E=\mathbb Q[[X]]$。其 $X$-进完备化就是自身，在 $\hat A=E$ 上单生成，但在可数环 $A$ 上不可能有限生成，因为 $E$ 不可数。若只假设 $A$ Noether，取 $A=\mathbb Z$、$\mathfrak m=(2)$、$E=\mathbb Z\oplus\mathbb Z/3$。它的 $2$-进完备化在 $\mathbb Z_2$ 上单生成，原 $E$ 含无限阶的自由部分和非零挠部分，非循环。
+
 ---

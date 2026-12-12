@@ -6,4 +6,8 @@
 
 ## 解答
 
+设 $K\lhd U$。若 $K\cap H=1$，则 $[K,H]\subset K\cap H=1$，所以 $K$ 中每个元中心化 $H$。将其写成 $h\theta^i$，则 $\theta^i$ 为内自同构。若 $i\not\equiv0\bmod p$，因 $p$ 为素数，这会推出 $\theta$ 为内自同构，矛盾；若 $i=0$，则 $h\in Z(H)=1$。故 $K=1$。否则由 $H$ 单性，$H\subset K$，再用素数阶商得 $K=H$ 或 $U$。$U$ 不可解，因为包含非阿贝尔简单群 $H$。其非平凡商只有 $U$ 与循环群 $C_p$，都不完美（$U$ 已有非平凡阿贝尔商），故满足 (R)。
+
+对 $n\ge5$，$H=\mathfrak A_n$ 非阿贝尔简单，$\mathfrak S_n=\mathfrak A_n\rtimes\langle(12)\rangle$。换位诱导的自同构非内，否则某奇排列会中心化 $\mathfrak A_n$。但中心化子平凡，因为中心化全部三循环就须保持每个三元支持集，从而固定每一点。因此适用前证。$n\le4$ 时 $\mathfrak S_n$ 可解，其非平凡商可解且不完美，也满足 (R)。
+
 ---

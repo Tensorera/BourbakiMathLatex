@@ -8,4 +8,20 @@
 
 ## 解答
 
+**a)** 对有限多个 $f_i$，可设各 $N_p(f_i)$ 有限。取 $a_i=N_p(f_i)+\varepsilon>0$ 及 $S=\sum_i a_i$。用 $z\mapsto z^p$ 的凸性给出逐点估计
+$$
+\left(\sum_i f_i\right)^p
+\le S^{p-1}\sum_i a_i^{1-p} f_i^p.
+$$
+它对扩充非负值也成立。由负荷的单调性和有限次可加性，右边的负荷不超过 $S^{p-1}\sum_i a_i^{1-p}N_p(f_i)^p\le S^p$。令 $\varepsilon\downarrow0$ 得有限和不等式。再用负荷对递增的有限部分和的 $p$ 次幂取极限，得无限和结论。
+
+**b)** 由 $|f+g|\le|f|+|g|$、a) 及齐次性，$\mathcal F^p$ 为线性空间，$N_p$ 为半范数。由习题 2(c)，$N_p(f)=0$ 等价于 $\{|f|^p>0\}$ 是 $M$-可忽略的，即等价于 $f$ 在可忽略集外为零，故所给商范数的核正是 $\mathcal N$。
+
+对于商中的 Cauchy 序列，取代表构成的子序列 $f_j$ 使 $\sum_j N_p(f_{j+1}-f_j)<\infty$。令 $H=\sum_j|f_{j+1}-f_j|$，由 a) 有 $M(H^p)<\infty$，故由习题 2(d) 知 $H$ 在可忽略集外有限。在其外，$f_j(t)$ 在 Banach 空间内逐点收敛，令极限为 $f(t)$，在可忽略集上任取零值。由习题 2(e) 可只在其外估计，于是
+$$
+N_p(f-f_j)\le N_p\left(\sum_{k\ge j}|f_{k+1}-f_k|\right)
+\le\sum_{k\ge j}N_p(f_{k+1}-f_k)\to0 .
+$$
+这也保证 $f\in\mathcal F^p$。Cauchy 序列有收敛子序列便全列收敛，商完备。
+
 ---

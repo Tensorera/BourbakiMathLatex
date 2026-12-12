@@ -4,4 +4,8 @@
 
 ## 解答
 
+$g_{\lambda\mu}$ 把相容族限制到 $J_\lambda$，所以恒等限制和两次限制的复合分别给出逆系统的两个公理。
+
+给定 $F$ 的元素，即一族相容的 $x^{(\lambda)}\in F_\lambda$，对 $\alpha\in I$ 取任意使 $\alpha\in J_\lambda$ 的 $\lambda$，置 $x_\alpha=x^{(\lambda)}_\alpha$。若另一指标 $\mu$ 也可用，取 $\lambda,\mu$ 在 $L$ 中的共同上界 $\nu$，则两个坐标都等于 $x^{(\nu)}_\alpha$，故良定义。若 $\alpha\le\beta$，用同样的上界方法找一个 $J_\nu$ 同时包含二者，从 $x^{(\nu)}$ 的相容性得 $f_{\alpha\beta}(x_\beta)=x_\alpha$，故 $x\in E$。反向把 $E$ 的相容族分别限制到每个 $J_\lambda$。限制与恢复逐坐标互逆，即为典范双射。
+
 ---

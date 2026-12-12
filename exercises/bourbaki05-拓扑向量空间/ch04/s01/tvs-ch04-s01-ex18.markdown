@@ -4,4 +4,6 @@
 
 ## 解答
 
+取 $F$ 的 Hamel 基 $(b_i)_{i\in I}$，则 $F^*$ 的求值拓扑就是 $\mathbb K^I$ 的乘积拓扑。闭单位圆盘的乘积 $K$ 在其中紧，由 $u$ 连续，$u(K)$ 在 $\sigma(E,E^*)$ 下紧，特别有界。第 3 题说明 $\operatorname{span}u(K)$ 有限维，故在 $\sigma(E,E^*)$ 中闭。另一方面，$\operatorname{span}K$ 含所有有限支集族，在乘积中稠密。由连续性，$u(F^*)$ 包含在 $\operatorname{span}u(K)$ 的闭包内，故有限维。
+
 ---

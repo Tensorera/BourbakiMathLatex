@@ -8,4 +8,8 @@
 
 ## 解答
 
+**(a)** 对任意交换环，可用弱伴随素给出 $\operatorname{Ass}_f(N)\subseteq\operatorname{Ass}_f(M)\subseteq\operatorname{Ass}_f(N)\cup\operatorname{Ass}_f(M/N)$。若 $\mathfrak p$ 在某个 $\operatorname{Ann}x$ 上极小，且 $\operatorname{Ann}(x+N)\subseteq\mathfrak p$，则它在这个较大的理想上仍极小，给右侧的商项。否则有 $a\notin\mathfrak p$ 使 $ax\in N$，此时 $\operatorname{Ann}x\subseteq\operatorname{Ann}(ax)\subseteq\mathfrak p$，因而给右侧的子模项。左包含由子模中的元素零化子不变。原命题对通常 $\operatorname{Ass}$ 的短正合包含本身也无需 Noether 性，取 $\operatorname{Ann}x=\mathfrak p$ 同证。
+
+**(b)** 须取 $M\ne0$，因为零模满足核条件而其零子模不是准素的。对 $a\in A$ 用幂集局部化，其核由被某个 $a^n$ 零化的元素组成。若核为零，则乘 $a$ 单射；若核为整个 $M$，则乘 $a$ 殆幂零。由第 12 题的判别法，$0$ 在 $M$ 中准素。
+
 ---

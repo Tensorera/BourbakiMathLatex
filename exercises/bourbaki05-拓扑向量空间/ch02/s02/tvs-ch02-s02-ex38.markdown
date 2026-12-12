@@ -10,4 +10,11 @@ $$
 
 ## 解答
 
+对 $x_1,y_1\in X_1$ 和 $\varepsilon>0$，选 $x,y\in X$ 使 $p(x)=x_1$、$p(y)=y_1$，且 $f(x)\le f_1(x_1)+\varepsilon$、$f(y)\le f_1(y_1)+\varepsilon$。对 $0\le t\le1$，仿射性给出 $p((1-t)x+ty)=(1-t)x_1+t y_1$，故
+$$
+f_1((1-t)x_1+ty_1)\le f((1-t)x+ty)
+\le (1-t)f_1(x_1)+t f_1(y_1)+\varepsilon.
+$$
+令 $\varepsilon\downarrow0$。下界假设及原函数实值保证 $f_1$ 为实值。
+
 ---

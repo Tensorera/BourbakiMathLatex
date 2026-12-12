@@ -10,4 +10,6 @@ $$
 
 ## 解答
 
+设 $X=S\times T$，对 $s\in S$ 取 $m_s=\varepsilon_s\otimes\sigma$。对 $a\in\mathcal K(X)$，函数 $s\mapsto\int a(s,t)d\sigma(t)$ 连续且有紧支集：只须在支集的两个紧投影上计算，连续性由紧参数上的一致连续性与有限测度得到。因此 $(m_s)$ 适宜，且由乘积测度公式 $\int m_s\,d\rho(s)=\nu$。$X$ 无穷远处可数，对 $m_s$ 和 $x=(s,t)\mapsto\lambda_{s,t}$ 应用习题 2。$m_s$ 是 $\sigma$ 在闭嵌入 $t\mapsto(s,t)$ 下的像，故内层恰为所给 $t$ 积分，其适宜性也随该识别转移。$S$ 无穷远处可数，故习题 2 给出的局部 $\rho$-可忽略例外集为 $\rho$-可忽略集。
+
 ---

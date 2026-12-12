@@ -6,4 +6,18 @@ b) 特别地取 $\mathbf{X} = \mathbf{J}$。试证集 $\mathrm{pr}_1(\mathbf{G}_
 
 ## 解答
 
+**a)** 记 $\pi_n:\mathbf J\to\mathbf J$ 是由 $\mathbf J\simeq\mathbf J^{\mathbb N}$ 给出的坐标映射。秩零时取包含空集的可数开基列 $(A_j)$，令
+\[
+G_0=\{(z,x):\exists n,\ x\in A_{z(n)}\}.
+\]
+它开，因为各 $z(n)=j$ 的柱集开，且每个开集都是某组基成员的可数并，故每个开集都出现为截面。基例这里用自然数坐标 $z(n)$，不是 $\mathbf J$ 值坐标 $\pi_n(z)$。
+
+设 $\alpha>0$，选序列 $\beta_n<\alpha$，使任一 $\xi<\alpha$ 都有无穷多 $n$ 满足 $\xi\le\beta_n$。对后继秩可恒取前驱，对极限秩可取递增共尾列。若 $\alpha$ 偶，取
+\[
+G_\alpha=\bigcup_n\{(z,x):(\pi_n(z),x)\in G_{\beta_n}\};
+\]
+若 $\alpha$ 奇，改为可数交。由连续逆像保秩（习题 4 e)），确在 $\mathfrak G_\alpha$。任一 $\mathfrak G_\alpha$ 集按定义为相应运算作用于一列低阶集。将它们依次放入互异的足够大秩的坐标中（用同侧单调性），以空集或全空间填补未使用坐标。借助已知普适性可为每个坐标选编码，再利用 $\mathbf J\simeq\mathbf J^{\mathbb N}$ 合成一个 $z$。其截面正是目标集合。这完成超限归纳。
+
+**b)** 令 $D=\{z:(z,z)\in G_\alpha\}$，即题给投影。因对角映射连续，$D\in\mathfrak G_\alpha$。若 $D\in\mathfrak F_\alpha$，则 $D^c\in\mathfrak G_\alpha$。由普适性取 $z$ 使 $G_\alpha(z)=D^c$。于是 $z\in D$ 当且仅当 $(z,z)\in G_\alpha$，当且仅当 $z\in D^c$，矛盾。
+
 ---

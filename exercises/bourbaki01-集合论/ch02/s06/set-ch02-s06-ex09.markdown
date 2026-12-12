@@ -4,4 +4,11 @@
 
 ## 解答
 
+取纤维积
+$$
+E=\{(x,y)\in F\times G:p(x)=f(y)\},\qquad
+g(x,y)=x,\qquad h(x,y)=y.
+$$
+在 $E$ 上 $pg=fh$。对给定 $x\in F$，由 $f$ 满射可取 $y$ 满足 $f(y)=p(x)$，所以 $g$ 满射。对给定 $y\in G$，由 $p$ 满射可取 $x$ 满足 $p(x)=f(y)$，所以 $h$ 满射。
+
 ---

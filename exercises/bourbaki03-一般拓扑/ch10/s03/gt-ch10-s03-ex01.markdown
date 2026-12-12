@@ -4,4 +4,6 @@
 
 ## 解答
 
+设 \(\operatorname{osc}_x(u)=\inf_{U\ni x}\operatorname{diam}u(U)\)，其中 \(U\) 遍历邻域。若 \(u,v\) 的一致距离小于 \(\eta\)，则对每个 \(U\) 有 \(\operatorname{diam}u(U)\le\operatorname{diam}v(U)+2\eta\)，所以 \(\operatorname{osc}_x(u)\le\operatorname{osc}_x(v)+2\eta\)。若 \(u\) 在题述集合的闭包中，对每个 \(\eta>0\) 取此集合中一个 \(v\) 与它一致距离小于 \(\eta\)，便得各点振幅不超过 \(\alpha+2\eta\)。令 \(\eta\to0\) 即得闭性。
+
 ---

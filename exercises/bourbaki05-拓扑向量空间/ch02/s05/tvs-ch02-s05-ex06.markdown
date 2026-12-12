@@ -4,4 +4,25 @@
 
 ## 解答
 
+记最近点为 $P(x)$，距离为 $\delta(x)$. $P$ 连续：若 $x_j\to x$，则最近点 $P(x_j)$ 有界，其任何聚点在闭集 $A$ 中，且由距离函数的连续性必为 $P(x)$；有限维紧性遂得收敛。由分别用 $P(x)$ 与 $P(x+h)$ 作为另一中心的竞争点，得到
+$$
+2\langle x-P(x+h),h\rangle+\|h\|^2
+\le \delta(x+h)^2-\delta(x)^2
+\le 2\langle x-P(x),h\rangle+\|h\|^2 .
+$$
+故当 $\delta(x)>0$ 时，$\delta$ 可微，梯度为 $(x-P(x))/\delta(x)$。
+
+若存在 $a,b\in A$ 与 $c=(1-\lambda)a+\lambda b\notin A$，$0<\lambda<1$，取 $0<r<\delta(c)$。考察中心 $x$、半径 $R$ 满足 $\|x-c\|+r\le R\le\delta(x)$ 的球。它们正是包含闭球 $\overline B(c,r)$ 且内部不遇 $A$ 的球。由
+$$
+R^2\le(1-\lambda)\|x-a\|^2+\lambda\|x-b\|^2
+=\|x-c\|^2+\lambda(1-\lambda)\|a-b\|^2
+$$
+和 $\|x-c\|\le R-r$，知 $R$ 一致有界，故可行 $(x,R)$ 构成非空紧集，在 $(x_*,R_*)$ 处取得最大半径，必有 $R_*=\delta(x_*)>0$。
+
+设 $u=(x_*-P(x_*))/R_*$。沿 $x_*+t u$ 移动，$\delta$ 的导数为 $1$，所以距离变大。若原先 $\|x_*-c\|+r<R_*$，移动充分小仍可行。若等号成立，因 $r<\delta(c)$ 知 $x_*\ne c$，且 $(x_*-c)/\|x_*-c\|\ne u$；否则 $P(x_*)$ 恰在 $\overline B(c,r)$ 的边界，与该球和 $A$ 不交矛盾。因此
+$$
+\left.\frac{d}{dt}\right|_{0}\bigl(\delta(x_*+t u)-\|x_*+t u-c\|-r\bigr)>0 .
+$$
+小的正移动也可行，且最大许可半径增大。两种情形均矛盾，故 $A$ 凸。
+
 ---

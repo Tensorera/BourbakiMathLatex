@@ -6,4 +6,8 @@
 
 ## 解答
 
+**(a)** 写 $\kappa=\omega_\alpha$ 为 $\mathfrak a$ 的初始序数，列 $\mathfrak F=(A_\xi)_{\xi<\kappa}$。在第 $\xi$ 步从 $A_\xi$ 取两个此前均未用过且互异的点 $f(\xi),g(\xi)$。此前至多用了 $2|\xi|<\mathfrak a$ 个，而 $A_\xi$ 大小为 $\mathfrak a$，所以可取。两个像 $P,Q$ 互不相交且各大小 $\mathfrak a$，各自遇到每个 $A_\xi$。由于 $Q$ 的相交点不在 $P$，没有 $A_\xi$ 包含于 $P$。
+
+**(b)** 仍用此枚举，在第 $\xi$ 步选 $p_\xi$，避开 $\bigcup_{\eta\le\xi}A_\eta$ 及所有此前选点。假设保证第一个禁集的补集大小至少 $\mathfrak a$，而此前选点小于 $\mathfrak a$，故可行。$P=\{p_\xi:\xi<\kappa\}$ 大小为 $\mathfrak a$。固定任意 $A_\eta\in\mathfrak F$，只有 $\xi<\eta$ 的选点有可能落入其中，故 $|P\cap A_\eta|\le|\eta|<\mathfrak a$。这对每个 $\mathfrak F$ 的成员成立，故也涵盖题中末句写的任一子族。
+
 ---

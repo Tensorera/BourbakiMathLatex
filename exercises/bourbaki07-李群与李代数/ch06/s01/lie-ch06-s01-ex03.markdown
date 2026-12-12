@@ -8,4 +8,6 @@
 
 ## 解答
 
+设 \(\lambda\) 为短根的平方长度。命题 13 给出 \(R=A\cup B\cup2A\)，其中 \(A\) 长度平方为 \(\lambda\)，\(B\) 长度平方为 \(2\lambda\)；秩一时取 \(B=\varnothing\)，同式直接成立。取 \(\Phi=(\,|\,)/\lambda\)。通过 \(\Phi\) 的线性同构，\(\alpha^\vee\) 对应到 \(2\lambda\alpha/(\alpha|\alpha)\)。该映射交换 \(A\) 和 \(2A\)，并固定 \(B\)。故 \(R\) 被识别为其对偶根系。
+
 ---

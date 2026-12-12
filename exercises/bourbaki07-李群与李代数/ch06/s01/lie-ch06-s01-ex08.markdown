@@ -8,4 +8,8 @@
 
 ## 解答
 
+\(2\sigma\) 是正余根总和。简单反射 \(s_i\) 置换除 \(\beta_i\) 外的正余根，并把 \(\beta_i\) 变号，故 \(s_i\sigma=\sigma-\beta_i\)，比较反射公式得 \(\langle\alpha_i,\sigma\rangle=1\)。所以 \(Q(R)\subseteq P'(R)\)。因 \(2\sigma\in Q(R^\vee)\)，对任意 \(x\in P(R)\)，\(2\langle x,\sigma\rangle\in\mathbb Z\)，故 \(P'(R)\) 是映射 \(P(R)\to\tfrac12\mathbb Z/\mathbb Z\) 的核，指数为 \(1\) 或 \(2\)。
+
+以 \(\omega_i\) 为对偶于 \(\beta_i\) 的基本权，则 \(\langle\omega_i,\sigma\rangle=n_i/2\)。这些基本权生成 \(P(R)\)，所以该映射为零恰当每个 \(n_i\) 均偶。
+
 ---

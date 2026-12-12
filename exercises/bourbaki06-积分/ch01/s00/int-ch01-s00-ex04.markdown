@@ -10,4 +10,8 @@ $$
 
 ## 解答
 
+所求的 (6) 是
+$M(\prod_i f_i^{\alpha_i})\le\prod_i M(f_i)^{\alpha_i}$。
+先删掉零权项。对任意 $\epsilon>0$，置 $a_i=M(f_i)+\epsilon>0$、$g_i=f_i/a_i$，则 $M(g_i)\le1$。逐点的加权算术–几何平均不等式给 $\prod_i g_i^{\alpha_i}\le\sum_i\alpha_i g_i$。用 $M$ 的单调性和次加性，左边的 $M$ 至多 $\sum_i\alpha_iM(g_i)\le1$。乘回 $\prod_i a_i^{\alpha_i}$ 再令 $\epsilon\downarrow0$ 即得，也处理了某个 $M(f_i)=0$ 的情形。
+
 ---

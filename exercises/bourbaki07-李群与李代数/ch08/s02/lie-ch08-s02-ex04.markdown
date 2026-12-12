@@ -24,4 +24,18 @@ $$
 
 ## 解答
 
+按此节约定，$[X_\alpha,X_{-\alpha}]=-H_\alpha$。在任一题定非退化不变型下，根与负根的配对是
+$$
+\langle X_\eta,X_{-\eta}\rangle
+=-\tfrac12\langle H_\eta,H_\eta\rangle
+=-\frac{2}{\langle\eta,\eta\rangle},
+$$
+其中根上的型是 Cartan 上配对的逆型。
+
+**a)** 括号反对称直接给出。
+
+**b)** 三根之和为零时，$\langle[X_\alpha,X_\beta],X_\gamma\rangle$ 在循环置换下不变（双线性型不变性）。把每次括号写成根系数，并代入上述配对，得到三个比值相等。
+
+**c)** 将 Jacobi 恒等式 $[[X_\alpha,X_\beta],X_\gamma]+[[X_\beta,X_\gamma],X_\alpha]+[[X_\gamma,X_\alpha],X_\beta]=0$ 与 $X_\delta$ 配对。用不变性，第一项变为 $\langle[X_\alpha,X_\beta],[X_\gamma,X_\delta]\rangle$，其余循环同理。各对根的和互为负，代入根向量配对并约去共同的 $-2$，恰得所列等式。若某个根和不是根，该整个加项定义为零，由对应括号为零得出；无需对可能为零的非根长度作除法。
+
 ---

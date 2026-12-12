@@ -6,4 +6,8 @@
 
 ## 解答
 
+令 $B=\operatorname{End}_A(P)$，通过 $\theta$ 使 $E=P'$ 成为左 $B$-模。取 $F=\operatorname{Hom}_B(P,E)$。由第 17 题 (b)，$P$ 是某个有限自由 $B$-模的直因子，故 $F$ 是某个有限直和 $E^r$ 的 $A$-直因子，因此有限投射。第 18 题给 $B$-线性同构 $\beta:P\otimes_A F\to E$。
+
+对任一素理想，各模局部化后自由，$P,P'$ 的秩正。$\theta$ 及 End 的换基公式给两者的秩平方相同，故两秩相等。再由 $\beta$ 比较秩，$\operatorname{rg}(F)=1$ 在每处成立。令 $\phi=\beta^{-1}$。$B$-线性恰说 $u\otimes1$ 经 $\phi$ 与 $\theta(u)$ 相应，所以 $\theta(u)=\phi^{-1}(u\otimes1)\phi$。
+
 ---

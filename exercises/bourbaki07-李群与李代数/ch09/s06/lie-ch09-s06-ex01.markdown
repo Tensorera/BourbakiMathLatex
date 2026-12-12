@@ -18,4 +18,19 @@ $a)$ 证明 $\mathrm{P} = \frac{1}{\mathrm{N!}}\sum_{w\in \mathrm{W(R)}}\varepsi
 
 ## 解答
 
+**a)** Weyl 分母公式在完备对称代数中写为
+$$
+\prod_{\alpha>0}(e^{\alpha/2}-e^{-\alpha/2})
+=\sum_{w\in W}\varepsilon(w)e^{w\rho}.
+$$
+左端最低非零齐次项的次数为 $N$，该项为 $P$。右端取次数 $N$ 就得到题式。
+
+**b)** 给定的对称代数内积有
+$(P|v^N)=N!\prod_{\alpha>0}(\alpha|v)$。
+又 Weyl 群作用等距而 $wP=\varepsilon(w)P$。故对 a) 与 $P$ 取内积时，每一项在其符号乘入后都等于 $N!\prod_{\alpha>0}(\alpha|\rho)$，于是
+$(P|P)=|W|\prod_{\alpha>0}(\rho|\alpha)$。
+
+**c)** 利用 $(\rho|\alpha)=\frac12\langle\rho,\alpha^\vee\rangle(\alpha|\alpha)$。第 VIII 章 §9 习题 3 给出
+$\prod_{\alpha>0}\langle\rho,\alpha^\vee\rangle=\prod_{i=1}^l m_i!$，因为高度恰为 $j$ 的结点数等于满足 $m_i\ge j$ 的指标数。代入 b) 即得第一个公式。再用 $|W|=\prod_i(m_i+1)$，得到第二个。
+
 ---

@@ -24,4 +24,17 @@ $$
 
 ## 解答
 
+**(a)** 与 $H$ 取交保持实滤过的等式 $G_\alpha=\bigcap_{\beta<\alpha}G_\beta$。一个 $h\in H$ 所在的滤子指标与它在 $G$ 中完全相同，故阶函数限制不变，$H_\alpha^+=H\cap G_\alpha^+$。因此由包含映射诱导的 $H_\alpha/H_\alpha^+\to G_\alpha/G_\alpha^+$ 为单射。在各分次商群有定义时（例如滤过中心或群交换）得到所述分次子群。若对任意非交换实滤过并未要求 $G_\alpha^+\lhd G_\alpha$，这里一般只能作陪集之单射，不能无条件称作商群。
+
+**(b)** 所需的离散性是 $v(G)\cap\mathbb R$ 在 $\mathbb R$ 无有限聚点。这样，若陪集 $x$ 内阶的上确界有限且为实数，它必由某个代表元取得；若为 $+\infty$，则对任一有限下界均有合适代表元。由此
+$$
+x\in(G_\alpha H)/H\quad\Longleftrightarrow\quad
+\sup_{y\in x}v(y)\ge\alpha .
+$$
+右端立即给出实滤过的交条件和所写的阶函数。若「离散子集」仅指各点孤立，则这一点不足。例如取交换群 $G=\bigoplus_{j\ge1}\mathbb F_2 e_j$，非零向量的阶为其支撑上 $1-1/j$ 的最小值，$H$ 为各坐标和为零的子群。非零陪集阶的上确界为 $1$，却没有阶至少为 $1$ 的代表元；因此商的指定滤过不满足交条件。
+
+在可取商群的条件下，分次映射满射，因为 $(G/H)_\alpha$ 的每个元素已有 $G_\alpha$ 中的代表。若 $g\in G_\alpha$ 映到 $(G/H)_\alpha^+$，其陪集另有代表 $g'\in G_\beta$、$\beta>\alpha$。则 $g'^{-1}g\in H_\alpha$ 且和 $g$ 在 $\operatorname{gr}_\alpha(G)$ 同类。反向 $H_\alpha$ 的像显然在核中，故得所列正合列。
+
+**(c)** 子群和商群的滤过继承正阶条件及交换子估计，故都中心。对于商，取给定滤子中的代表计算交换子即可。正合列与分次括号相容，而正规性给出 $(G_\alpha,H_\beta)\subset H_{\alpha+\beta}$，故 $\operatorname{gr}(H)$ 是理想，商即为 $\operatorname{gr}(G/H)$。
+
 ---

@@ -10,4 +10,15 @@
 
 ## 解答
 
+**a)** 若 $f_1\le f_2$ 在零测集 $N$ 外成立，则 $\mu^*(+\infty\mathbf 1_N)=0$（非负上积分的递增极限定理）。对任意 $\varepsilon>0$，可取可积非负下半连续 $u\ge+\infty\mathbf 1_N$，且 $\mu(u)<\varepsilon$。若 $h$ 是 $f_2$ 的一个可积下半连续上界，可将其换为 $\max(h,-m)$。它仍是上界，处处大于 $-\infty$，且积分随 $m\to\infty$ 趋于 $\mu(h)$（用可积的负部作支配）。于是 $\max(h,-m)+u$ 下半连续、可积，且在全空间控制 $f_1$，包括 $N$。令 $m\to\infty$、$\varepsilon\downarrow0$，得到 $\mu^*(f_1)\le\mu(h)$。取下确界即得，即使该下确界为 $-\infty$；没有上界时右边为 $+\infty$，结论也成立。
+
+**b)** 假设使每个 $\mu^*(f_i)<+\infty$，所以每个 $f_i$ 有可积上界，从而几乎处处小于 $+\infty$。因此两者之和几乎处处有定义，可在余下的零测集任意定义。对各 $f_i$ 取可积下半连续上界 $h_i$，再各从下截断到 $-m$ 以免加法出现未定义值，并使积分改变量任意小。它们的和可积、下半连续，且几乎处处控制 $f_1+f_2$。用 a) 与定义，得上积分不超过 $\mu(h_1)+\mu(h_2)$。分别取下确界便得到不等式。如果某项下确界为 $-\infty$，固定另一项上界并把该项上界的积分取得任意负，同样成立。
+
+**c)** 略去有限的初段，设每项上积分大于 $-\infty$。令 $L=\sup_n\mu^*(f_n)$；$L=+\infty$ 时由单调性已得结论。否则 $L$ 有限。给定 $\varepsilon>0$，取可积下半连续 $h_n\ge f_n$，使 $\mu(h_n)\le\mu^*(f_n)+2^{-n}\varepsilon$，置 $k_n=\max_{i\le n}h_i$。因为 $\min(k_n,h_{n+1})\ge f_n$，
+\[
+\mu(k_{n+1})=\mu(k_n)+\mu(h_{n+1})-\mu(\min(k_n,h_{n+1}))
+\le\mu(k_n)+\mu(h_{n+1})-\mu^*(f_n).
+\]
+这里可积下半连续函数的上积分等于其积分。归纳得 $\mu(k_n)\le\mu^*(f_n)+\varepsilon\le L+\varepsilon$。递增的 $k_n-k_1$ 在几乎处处为非负，且积分有界，因此其极限可积，由单调收敛。故 $k=\sup_n k_n$ 可积且下半连续，控制 $\sup_n f_n$，并有 $\mu(k)\le L+\varepsilon$。任令 $\varepsilon\downarrow0$，再用单调性得等式。
+
 ---

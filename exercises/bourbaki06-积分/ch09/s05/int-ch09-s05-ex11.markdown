@@ -4,4 +4,10 @@
 
 ## 解答
 
+令 $i:T\hookrightarrow\beta T$ 为 Stone–Čech 紧化，取 $\nu=\mu_{i,\beta T}$。由假设，$\nu$ 集中于 $i(T)$，此处集中指 $\nu^\bullet(\beta T\setminus i(T))=0$。故 $i(T)$ 对 $\nu$ 完备可测，诱导测度送回 $T$ 得有限正测度 $\pi$，满足 $i_*\pi=\nu$。任意连续 $f:T\to K$（$K$ 紧 Hausdorff）有唯一连续延拓 $\bar f:\beta T\to K$。由相容性及换元，
+\[
+\mu_{f,K}=\bar f_*\mu_{i,\beta T}=\bar f_*i_*\pi=f_*\pi .
+\]
+若另一个测度满足题设，把 $f=i$ 即得其像也是 $\nu$，在 $i(T)$ 诱导回来便是 $\pi$，故唯一。
+
 ---

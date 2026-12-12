@@ -8,4 +8,6 @@
 
 ## 解答
 
+在任一有限维简单模 $M$ 上，由题设表示像交换，故其核包含 $\mathcal D\mathfrak g$。这些核的交正是本节所定义的幂零根基。它是幂零理想（§5 第 3 号的注记），所以其子代数 $\mathcal D\mathfrak g$ 幂零，特别地可解。再用 $\mathfrak g/\mathcal D\mathfrak g$ 交换，得 $\mathfrak g$ 可解。
+
 ---

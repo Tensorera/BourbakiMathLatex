@@ -22,4 +22,12 @@ $(\alpha)$ 诸 $b_{i}$ 组成 A-模 B 的基，且典范同态 $\mathbf{B} \otim
 
 ## 解答
 
+**(a)** 令 $F:B^n\to\operatorname{End}_A(B)$ 将 $(z_j)$ 送到 $x\mapsto\sum_j b_j x z_j$，令 $E$ 是在 $(b_i)$ 处求值的映射到 $B^n$。因为 $b_i$ 生成，$E$ 单射。复合 $EF$ 是右 $B$-模 $B^n$ 上的左矩阵乘法，矩阵即 $U=(b_jb_i)_{ij}$。若 $(\alpha)$，$E$ 双射，且用第一张量因子的基 $(b_j)$，$F$ 正是典范同态的底层映射，所以 $EF$ 双射。这等价于 $U$ 可逆。
+
+若 $U$ 可逆，则由 $EF$ 双射知 $E$ 满射；结合原有单射，$E$ 双射，从而 $F$ 也双射。若 $\sum_i a_i b_i=0$，取由 $E$ 满射给出的线性映射 $b_i\mapsto\delta_{ij}1_B$，得 $a_j1_B=0$。$B$ 忠实使 $A\to B$ 单射，故全部 $a_j=0$。于是 $b_i$ 为基，按前面的识别，$F$ 双射正是典范同态双射，证得 $(\alpha)$。
+
+**(b)** $(\beta)\Rightarrow(\delta)$ 由取商。反之若矩阵模 $\mathfrak m$ 可逆，则在有限生成 $A$-模 $\mathbf M_n(B)$ 上，左、右乘 $U$ 模 $\mathfrak m$ 都满射，Nakayama 给实际满射，于是 $U$ 有左右逆并可逆。这个论证也表明 $\mathfrak m B\subset J(B)$：对其中的 $x$ 及任意 $y\in B$，$1-yx$ 的左右乘模 $\mathfrak m$ 都是恒等，故它可逆。
+
+在域 $k=A/\mathfrak m$ 上，已证 (a) 使 $(\delta)$ 等价于 $\beta_i$ 成为基且包络代数作用同构。对有限维 $k$-代数 $D=B/\mathfrak mB$，包络作用同构等价于 $D$ 单中心。若作用为全部 $\operatorname{End}_k(D)$，则 $D$ 作为双模简单，且与所有线性算子交换的算子仅是标量，所以其中心为 $k$。反之若 $D$ 单中心，它作为包络代数模简单，且其自同态环就是中心 $k$；由有限维 Jacobson 稠密性定理，包络作用的像为全部 $\operatorname{End}_k(D)$。两边都有维数 $(\dim_kD)^2$，故作用是同构。这即给出 $(\gamma)\Leftrightarrow(\delta)$。
+
 ---

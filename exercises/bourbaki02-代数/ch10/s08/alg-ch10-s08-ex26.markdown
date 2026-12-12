@@ -24,7 +24,9 @@ $$
 \operatorname{dp}_A k=\operatorname{dpl}_A k\le\operatorname{td}(A)
 =\operatorname{td}(A^\circ)\le\operatorname{dh}(A^\circ).
 $$
-另当代数维数至多 $1$ 时，两侧全局维数为零都等价于 $A$ 半单，因此上述两个上界已给出右侧等式。若反代数也满足相应的诱导假设，应用同一证明同样得到右侧等式。有 $k$-线性反自同构时，两侧全局维数也直接相等，例如题目所引的群代数、李代数包络代数及张量代数。任意 $\rho$ 情形的右侧反向不等式在此仍待证明。
+代数维数至多 $1$ 时，两侧全局维数为零都等价于 $A$ 半单，因此上述两个上界已给出右侧等式。若反代数也满足相应的诱导假设，应用同一证明同样得到右侧等式。有 $k$-线性反自同构时，两侧全局维数也直接相等，例如题目所引的群代数、李代数包络代数及张量代数。
+
+一般的 $\rho$ 还给出右平凡模的一个分解。令 $\beta=(\epsilon\otimes\operatorname{id})\rho:A\to A^\circ$。若 $P_\bullet$ 是左平凡模的投射分解，则 $A^\circ\otimes_{A,\beta}P_\bullet$ 是右平凡模的投射分解。确实，它是先诱导到 $A^e$、再从左边施以 $k\otimes_A-$ 的结果；诱导分解限制到通常左 $A$ 作用后逐级分裂，因为它分解的是自由左模 $A$。由此直接得到 $\operatorname{dp}_{A^\circ}k\le\operatorname{dp}_A k$。在任意 $\rho$ 的原始假设下，$\operatorname{dh}(A^\circ)\ge\operatorname{dp}_A k$ 仍待证明。
 
 最后，若 $A=T_k(V)$ 且 $V\ne0$，习题 25(c) 给出 $\operatorname{da}_k A=1$；也可直接用左增广理想自由基 $V$ 得 $\operatorname{dp}_A k\le1$，再取一个非零泛函 $V\to k$ 得非零的一次增广上同调。故 $\operatorname{dh}(T_k(V))=1$。
 

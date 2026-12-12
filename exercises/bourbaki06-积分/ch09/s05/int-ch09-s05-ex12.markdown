@@ -4,4 +4,6 @@
 
 ## 解答
 
+对每个 $t\in T$，因 $|\mu|^\bullet$ 局部有界，选 $L$ 中开邻域 $U_t$，使 $|\mu|^\bullet(T\cap U_t)<\infty$。令 $T'=\bigcup_{t\in T}U_t$，它是 $L$ 的开子空间，故局部紧并含 $T$。设 $i:T\hookrightarrow T'$。对每个 $T'$ 中紧集 $K$，由有限多个 $U_t$ 覆盖它，有 $|\mu|^\bullet(i^{-1}K)<\infty$；对开邻域本身也有相应局部有界性。于是连续映射的像测度定理（§2 No. 3）给出 $\mu'=i_*\mu$。事实上其本质上积分是相应的像积分，故 $|\mu'|^\bullet(T'\setminus T)=0$，且在 $T$ 上的诱导测度按嵌入的像与限制公式恰为 $\mu$。
+
 ---

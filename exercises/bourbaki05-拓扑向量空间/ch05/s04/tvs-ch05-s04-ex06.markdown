@@ -28,4 +28,18 @@ $$
 
 ## 解答
 
+记 $P=p_M,Q=p_N$。取 $(I-Q)P$ 的伴随即得 $\delta(M,N)=\delta(N^\perp,M^\perp)$，且它是两个收缩的乘积。若 $0\ne x\in M\cap N^\perp$，该算子固定 $x$，故 $\delta=1$。
+
+**a)** 保持满范数 $\|u_{NM}x\|=\|x\|$ 的非零向量恰为 $M\cap N^\perp$，因为两个正交投影须分别取等。故当 $\delta=1$，此交正是 $\ell(u_{NM})$，其补上的限制范数来自 $\widetilde M$，于是 $\varepsilon$ 是次范数。当 $\delta<1$ 时交为零，$\varepsilon=\delta$。这时题面的 $\ell(u)=M\cap N^\perp$ 以及次范数公式一般不成立：在二维取两条不同而不正交的直线，$\ell(u_{NM})=M$，次范数为零，但 $\varepsilon=\delta>0$。
+
+**b)** 若 $u\ne0$，限制 $u:(\ker u)^\perp\to u(E)$ 为连续双射，$c(u)>0$ 恰为逆有界；当像闭由开映射定理得逆有界，反之有界下界给像完备而闭。若像闭，这个逆的伴随是 $u^*$ 在 $(\ker u^*)^\perp$ 上的逆，故 $c(u)=c(u^*)$。若一边像闭则另一边也闭（同一伴随逆），所以非闭情形两者都零；零算子按约定。
+
+**c)** $\ker(QP)=M^\perp\oplus(M\cap N^\perp)$，故其正交补为 $\widetilde M$。在 $\widetilde M$ 的单位球面，$\|Qx\|^2+\|(I-Q)x\|^2=1$。一个取下确界，另一个取上确界，得题式。若补为零，$QP=0,\varepsilon=0$，结论由约定仍成立。
+
+**d)** $QP$ 与 $PQ$ 互为伴随，b)、c) 得 $\varepsilon$ 对称。再由 u 的伴随识别与 a) 的分情形：若 $\delta=1$ 用次范数对偶性；若 $\delta<1$ 则两端 $\varepsilon$ 等于相同的 $\delta$。这给交换正交补的等式，再用对称性得题式。
+
+**e)** $(P-Q)x=(I-Q)Px-Q(I-P)x$ 的两项像正交，且分别只依赖于 $Px$ 和 $(I-P)x$。因此范数是这两个块范数的最大值，第二块用伴随识别为 $\delta(N,M)$。其余断言由 a) 及开头的非零交判据。
+
+**f)** 对 $x\in M$，$\|(Q_M-Q_N)x\|=\|x-Q_Nx\|\ge d(x,N)$，故 $\delta(M,N)\le\|Q_M-Q_N\|$；对 $x\in N$ 交换同理。用 e) 即得。
+
 ---

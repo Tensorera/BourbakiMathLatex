@@ -14,4 +14,14 @@
 
 ## 解答
 
+**a)** 在特征 $p$ 的 Witt 环中 $p^i=V^iF^i$ 作为加法算子。因此
+$$
+\rho_i(a)=p^i\tau(a^{p^{n-i}})=V^i\tau(a^{p^n})
+$$
+对 $i\le n$ 成立，$i>n$ 时两边均零。$W_{n+1}(k^{p^n})$ 的每一元素均写为 $\sum_{i=0}^n V^i\tau(b_i)$，其中 $b_i\in k^{p^n}$，故恰为这些元素生成的子环。
+
+**b)** 对 $W_n(k)$ 取 Verschiebung 滤过，满足习题 4 的条件（见习题 7）。习题 4 给出指定提升元与剩余同态的唯一 $\varphi_n$。依习题 3，源的截断由各 $\rho_{n-1,i}(a)$ 和 $x_\lambda$ 生成。由 a) 知前一批像生成 $W_n(k^{p^{n-1}})$，后一批像为相应的 Teichmüller 元，所以像恰是 $C_n$。
+
+**c)** 截断后的同态保持指定的提升元和剩余同态，故由唯一性相容。$\varphi_n$ 的核恰为 $p^n\widetilde C$：$p^n$ 在目标为零，$p^{n-1}=V^{n-1}(1)$ 在目标非零，而 $\widetilde C$ 的每个非零理想是一个 $p$ 的幂理想。因此 $\widetilde C/p^n\widetilde C\simeq C_n$ 相容，取逆极限得所需的同构及商环描述。
+
 ---

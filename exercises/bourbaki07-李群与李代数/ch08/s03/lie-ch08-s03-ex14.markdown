@@ -14,4 +14,8 @@
 
 ## 解答
 
+**a)** 对 $\mathfrak g^\beta$，$\operatorname{ad}X_\alpha$ 若 $\alpha+\beta$ 为根就给至 $\mathfrak g^{\alpha+\beta}$ 的非零映射，否则为零。不同 $\beta$ 的非零像在不同权空间，故不能抵消，得到题给直和。
+
+**b)** $\mathfrak n$ 由简单正根向量生成，因此中心是 a) 的核对所有 $\alpha\in B$ 的交。在不可约根系中，不能再加简单正根的正根只有最高根（也可从伴随模简单性看：被所有简单上升算子消灭的权向量只能是最高权向量）。故只保留 $\mathfrak g^{\widetilde\alpha}$，维数为一。一般情形 $\mathfrak n$ 是各简单分量的相应正根代数的直和，中心也作直和，维数即分量数。
+
 ---

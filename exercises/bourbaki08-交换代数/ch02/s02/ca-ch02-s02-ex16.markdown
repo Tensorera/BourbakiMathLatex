@@ -14,4 +14,12 @@
 
 ## 解答
 
+若拓扑是左线性的，(1) 和 (2) 由加法群中开子群的性质立即成立。(3) 是连续右乘 $a$ 对开左理想的原像，仍为开左理想。
+
+反之，需把 $\mathcal F$ 理解为非空族（否则 (1)–(3) 为空真却不能给出邻域基）。取 $x+\mathfrak m$（$x\in A,\mathfrak m\in\mathcal F$）为基，(2) 保证可作交，加法与负号连续，因为各 $\mathfrak m$ 是加法子群。对任意 $a,b\in A$ 和 $\mathfrak m\in\mathcal F$，取 $y\in\mathfrak m$，$x\in(\mathfrak m:b)$。则
+$$
+(a+x)(b+y)-ab=ay+xb+xy\in\mathfrak m,
+$$
+其中 $ay,xy$ 用左理想性，$xb$ 用 (3)。故乘法连续。左理想开当且仅当含有某个基本邻域，由 (1) 其族恰为 $\mathcal F$。单位处邻域基确定全拓扑，故唯一。
+
 ---

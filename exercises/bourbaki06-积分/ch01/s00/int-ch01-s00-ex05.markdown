@@ -10,4 +10,10 @@ $$
 
 ## 解答
 
+若 $M(g)=+\infty$，按负幂的极限约定右边为零；若 $M(f^\alpha g^\beta)=+\infty$，结论也立即成立。其余情形用
+$f=(f^\alpha g^{1-\alpha})^{1/\alpha}g^{\,1-1/\alpha}$。
+对右式以 $1/\alpha$、$1-1/\alpha$ 为权应用 Hölder，得到
+$M(f)\le M(f^\alpha g^\beta)^{1/\alpha}M(g)^{1-1/\alpha}$。
+因 $0<M(g)<\infty$，取 $\alpha$ 次幂后除过即得。
+
 ---

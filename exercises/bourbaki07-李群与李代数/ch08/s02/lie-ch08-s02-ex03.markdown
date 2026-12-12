@@ -18,4 +18,10 @@ $$
 
 ## 解答
 
+根分解在 $\mathfrak h$ 上给
+$$
+K(h_1,h_2)=\sum_{\beta\in R}\beta(h_1)\beta(h_2),
+$$
+这正是 $B_{R^\vee}$。第 VI 章 §1 第 12 节的恒等式 $B_{R^\vee}=4\gamma(R^\vee)\Phi_{R^\vee}$，并有 $\gamma(R^\vee)=\gamma(R)$，给第二式。等长不可约时，典则根长平方为 $1/h$，$\gamma(R)=h^2$；对偶亦然，所以 $K(H_\alpha,H_\alpha)=4h$。可约时这最后一式逐不可约分量使用各自的 Coxeter 数。$E_6,E_7,E_8$ 的 Coxeter 数分别为 $12,18,30$，代入即得所列 $48,72,120$。
+
 ---

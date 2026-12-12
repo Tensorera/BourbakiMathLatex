@@ -4,4 +4,8 @@
 
 ## 解答
 
+任取该一致结构中的 Cauchy 滤子 $\mathfrak F$。其各坐标像是 Cauchy 滤子，由完备性在 $X_i$ 中有极限 $x_i$。令 $x=(x_i)$。对任一大小小于 $c$ 的坐标集 $H$ 及其邻近集 $V_i$，选对称 $W_i$ 满足 $W_i^2\subseteq V_i$。由 $\mathfrak F$ 为 Cauchy，取 $A\in\mathfrak F$，使 $A$ 的任意两点在 $H$ 每个坐标上都 $W_i$-接近。
+
+对每个 $i\in H$，因坐标滤子趋于 $x_i$，可选 $a^{(i)}\in A$，使其第 $i$ 坐标在 $W_i(x_i)$ 中。对所有 $a\in A$ 有 $a_i$ 与 $a^{(i)}_i$ 为 $W_i$-近，故 $a_i\in W_i^2(x_i)\subseteq V_i(x_i)$。因此同一个 $A$ 全部落入 $x$ 的所给基本邻域。对每个这样的邻域成立，故 $\mathfrak F$ 收敛于 $x$。
+
 ---

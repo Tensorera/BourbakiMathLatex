@@ -8,4 +8,12 @@ b) 设 $f$ 是 $\mathbf{X}$ 到拓扑空间 $\mathbf{X}'$ 中的一个映射。�
 
 ## 解答
 
+**(a)** 设 $x\in\overline M$。因为 $M=(M\cap Y)\cup(M\cap Z)$，有限并的闭包公式表明 $x$ 在其中至少一项的闭包内，不妨是 $\overline{M\cap Y}$。若 $x\in Y$，它就属于 $M\cap Y$ 在 $Y$ 内的闭包；否则 $x\in B$，且
+$$
+M\cap Y=(M\cap Y\cap Z)\cup(M\cap A).
+$$
+后一项闭包避开 $B$，故 $x\in\overline{M\cap Y\cap Z}$，从而属于 $M\cap Z$ 在 $Z$ 内的闭包。反方向交换 $Y,Z$ 同理。两个相对闭包均含于 $\overline M$，故等式成立。两截面闭时等式给 $M=\overline M$；两截面开时应用闭集结论于补集。
+
+**(b)** 对目标的任意开集 $U$，$f^{-1}(U)$ 的两截面相对开，故由 (a) 开。
+
 ---

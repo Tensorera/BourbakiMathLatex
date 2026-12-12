@@ -26,4 +26,20 @@ $(\gamma)\sum_{i=1}^{r}d_{i}=n.$
 
 ## 解答
 
+**(a)** 局部化 $A$ 于 $A\setminus\mathfrak p$，用 $A'_{\mathfrak p}$ 作其整扩张。其极大理想对应于位于 $\mathfrak p$ 上的 $\mathfrak p_i'$，其剩余域恰为 $\operatorname{Frac}(A'/\mathfrak p_i')$（该商倒置 $A/\mathfrak p$ 的非零元后为整于域的整环，故为域）。基环的剩余域为 $\operatorname{Frac}(A/\mathfrak p)$。因此习题 18 的上界给出 $\sum_i d_i\le n$。
+
+**(b)** $(\alpha)\Leftrightarrow(\gamma)$ 是习题 18 在这个局部化上的结论。若 $(\alpha)$ 成立，取 $A'_{\mathfrak p}$ 中单位判别式的 $K$ 基，用一个 $A\setminus\mathfrak p$ 的公共分母相乘，使基全部落入 $A'$。此操作只把判别式乘上一个在 $A_{\mathfrak p}$ 中可逆的因子。所得判别式由整性及 $A$ 整闭属于 $A$，在 $A_{\mathfrak p}$ 中可逆即不在 $\mathfrak p$ 中，故有 $(\beta)$。反之将 $(\beta)$ 的基直接局部化即得 $(\alpha)$。若 $r=n$，各 $d_i\ge1$，配合上界必全为 $1$，给出非分歧。
+
+取习题 9 的特征非二例，用其中的 $v_i,y_i$。$A$ 整闭（整闭整环在有限群下的不变量环整闭），而 $A'$ 不是有限 $A$-模。取 $\mathfrak p=(v_0)A'\cap A$；$y_0^2$ 和 $4$ 均不在 $\mathfrak p$ 中。$1,y_0$ 是 $K'/K$ 的一组基，判别式为 $4y_0^2\notin\mathfrak p$，故此非零素理想在 $A'$ 中非分歧。
+
+**(c)** 若每个 $\mathfrak p$ 非分歧，习题 18 (a) 给出 $(A')_{\mathfrak p}$ 为秩 $n$ 的自由 $A_{\mathfrak p}$-模，因此 $A'$ 平坦，且每一剩余纤维非零，故忠实平坦。
+
+对塔式扩张，固定 $\mathfrak p$，令 $\mathfrak p_i'$ 为上方素理想，$\mathfrak p_{ij}''$ 为 $\mathfrak p_i'$ 上方的素理想。以 $d_i$、$e_{ij}$ 分别记两级剩余域的可分次数。可分次数在域塔中相乘，故顶层可分次数之和为
+$$
+\sum_i d_i\sum_j e_{ij}\le n'\sum_i d_i\le n'n .
+$$
+两个不等式均由 (a)。因 $d_i>0$，链等号当且仅当 $\sum_i d_i=n$ 且每个 $\sum_j e_{ij}=n'$。由 (b)，这等价于 $\mathfrak p$ 在 $A'$ 非分歧且每个 $\mathfrak p_i'$ 在 $A''$ 非分歧。对所有 $\mathfrak p$ 应用即可。
+
+**(d)** 取 $k'/k$ 的本原元 $x$。假设张量积是域，其维数为 $n$，$1,x,\ldots,x^{n-1}$ 仍是基，且这些元在 $A$ 上整。基的判别式是常数域扩张的非零判别式在 $A$ 中的像，为 $k^\times$ 中的元，故是 $A$ 的单位。由 (b) 每个素理想非分歧。
+
 ---

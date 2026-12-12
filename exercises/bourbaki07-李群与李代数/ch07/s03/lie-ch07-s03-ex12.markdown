@@ -10,4 +10,14 @@ a) 设 g 是可解李代数，G 是 Aut(g) 的有限子群（若 k = R 或 C，�
 
 ## 解答
 
+对 $\dim\mathfrak g$ 同时归纳。可选一个极小的、受给定自同构群或导子代数保持的非零 $\mathfrak g$-理想 $A$，并使它交换：在最后一个非零导出理想中选择即可。商上的作用仍满足原假设，尤其在（b）中商模仍半单。在商上按归纳取不变 Cartan 子代数。其原像 $L$ 若真小于 $\mathfrak g$，则继续对 $L$ 归纳（（b）中的子模仍半单）。所得 Cartan 子代数 $\mathfrak h$ 在商中的像等于所选 Cartan 子代数，因为该像是幂零代数 $L/A$ 的 Cartan 子代数，故为 $L/A$ 全体。于是它在 $\mathfrak g$ 中的正规化子先投影至 $L/A$，故自身在 $L$ 中，从而为 $\mathfrak h$。此时已经得到所求。以下只需处理 $\mathfrak q=\mathfrak g/A$ 幂零的情形。
+
+$A$ 是 $\mathfrak q$-模，考虑其广义零部分 $A^0(\mathfrak q)$。它是 $\mathfrak g$-理想且在外部自同构群下稳定。它也在每个给定导子 $D$ 下稳定：若 $x_V^N a=0$ 对每个 $x\in\mathfrak q$（可统一取 $N=\dim A$），把 $x$ 换为 $x+tD_{\mathfrak q}x$ 并比较一次系数，可得在 $D(x_V^N a)$ 的展开中所有作用于 $x_V^N$ 的项之和为零，故 $x_V^N Da=0$。因此由 $A$ 的极小性，广义零部分或是 $A$，或为零。前者使任意 $\operatorname{ad}x$ 在 $A$ 与幂零商 $\mathfrak q$ 上都幂零，故整个代数幂零，唯一 Cartan 子代数是自身。
+
+在 $A^0(\mathfrak q)=0$ 的情形，§1 第 7 题给出 $H^2(\mathfrak q,A)=H^1(\mathfrak q,A)=0$。由 $H^2=0$，扩张有李截面；所有李截面是一个仿射空间，因为任意两个之差是一次上循环，且任意一次上循环都可以加到一个李截面上。每个截面的像 $H$ 是 Cartan 子代数：它幂零，而若 $a\in A$ 正规化 $H$，则 $[a,H]\subseteq A\cap H=0$，即 $a$ 是不变元，所以 $a=0$。一般正规化子元素减去它的 $H$ 分量即可如此处理。
+
+**(a)** 群在李截面的仿射空间上按 $\sigma\mapsto g\sigma(g_{\mathfrak q})^{-1}$ 作仿射作用，即限制了 $\operatorname{Hom}_k(\mathfrak q,\mathfrak g)$ 上的线性作用。取一截面轨道的重心，有限群取算术平均，实或复紧群取正规化 Haar 平均。它仍在此仿射空间且固定，因此像是群不变的 Cartan 子代数。
+
+**(b)** $\operatorname{Hom}_k(\mathfrak q,\mathfrak g)$ 是半单的 $\mathfrak s$-模，因为 $\mathfrak q,\mathfrak g$ 都半单且特征零下半单表示的对偶和张量积仍半单。导子作用 $D\cdot\sigma=D\sigma-\sigma D_{\mathfrak q}$ 把每个李截面送到其仿射空间的方向子空间：其商分量为零，把导子法则应用于 $\sigma([x,y])=[\sigma(x),\sigma(y)]$ 便得到该差的一次上循环条件。方向本身稳定，故由李截面及方向张成的线性空间也是稳定子空间。模去方向空间是平凡的一维模，用半单性选一个不变提升，归一化至李截面的陪集，得固定李截面。其像为所求。
+
 ---

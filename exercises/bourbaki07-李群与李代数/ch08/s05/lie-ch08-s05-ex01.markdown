@@ -10,4 +10,6 @@ $\operatorname{Aut}_{0}(\mathfrak{g})$ 在 $\operatorname{Aut}(\mathfrak{g})$ �
 
 ## 解答
 
+过到代数闭包后，$\operatorname{Aut}(\overline{\mathfrak g})/\operatorname{Aut}_0(\overline{\mathfrak g})$ 是有限的 Dynkin 图自同构群（带标架的自同构分解）。$\operatorname{Aut}_0(\mathfrak g)$ 正是 $\operatorname{Aut}(\mathfrak g)$ 中扩域落在前述内型分支的原像。故其商自然嵌入该有限群，指数有限。
+
 ---

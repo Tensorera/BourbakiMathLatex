@@ -30,4 +30,16 @@ d) 若 A/pA 是完满的，证明 $t_{\sigma,n}$ 是同构。（给 A 赋以理�
 
 ## 解答
 
+**a)** 对 $a\in A$，把习题 2 的递推判据用于序列 $(a,\sigma(a),\sigma^2(a),\ldots)$，得到唯一的 $s_\sigma(a)$。由于鬼映射是单射的环同态，且每个 $\sigma^i$ 保持环运算，$s_\sigma$ 是环同态。Frobenius 在鬼分量上移位，故 $F s_\sigma=s_\sigma\sigma$；首分量为 $a$。反过来，这两条性质递推给每个 $i\ge0$ 的鬼分量为 $\sigma^i(a)$，故唯一。
+
+末句的鬼分量条件须包含 $i=0$，或另保留 $\Phi_0s_\sigma=\operatorname{Id}$。若严格只规定 $i\ge1$，取 $A=\mathbf Z[X]$、$\sigma(X)=X^p$，及 $\eta(X)=X+p$。序列 $(\eta(a),\sigma(a),\sigma^2(a),\ldots)$ 也符合递推判据，因为 $\eta$ 与恒等映射模 $p$ 相同。这同样给环同态，却有不同的零次鬼分量。
+
+**b)** 两个复合的第 $i$ 鬼分量分别是 $u\sigma^i$ 和 $(\sigma')^i u$，由假设相同，鬼映射单射即得等式。
+
+**c)** 令 $k=A/pA$。在 $W(k)$ 中 $p^nW(k)\subseteq V^nW(k)$，故 $p^n$ 在 $W_n(k)$ 中为零。于是指明的复合经 $A/p^nA$ 因子分解，且在第零坐标是规范商映射。
+
+**d)** 无 $p$-挠使 $p^iA/p^{i+1}A$ 由 $a\mapsto p^ia$ 识别为 $k$。根据习题 13，$t_\sigma(p^ia)=V^i F^i t_\sigma(a)$ 的第 $i$ 坐标为 $\bar a^{p^i}$。故其分次映射是 Frobenius 的 $i$ 次幂（标量结构在靶的第 $i$ 项相应扭转）。$k$ 完满则各次双射。对有限的截断滤链逐次用短正合列，得 $t_{\sigma,n}$ 双射。
+
+**e)** $t_{\sigma,n}$ 与截断相容，按假设 $A=\varprojlim A/p^nA$，而 Witt 环由坐标截断定义为 $\varprojlim W_n(k)$。取极限即得 $t_\sigma$ 同构。
+
 ---

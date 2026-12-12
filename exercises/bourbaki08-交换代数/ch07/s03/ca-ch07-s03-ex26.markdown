@@ -6,4 +6,8 @@
 
 ## 解答
 
+若 $(f_1,\ldots,f_r)=B$，选取 $v_i\in B$ 使 $\sum v_if_i=1$，可用 $d=1$ 作为公分母。全部 $v_i$ 的系数若有一个非单位公因子，则它还整除上式左边的每个系数，因而整除 $1$，矛盾。
+
+反过来，记 $I=(f_1,\ldots,f_r)$。将题给恒等式清分母，得 $d=\sum_i w_i f_i\in I$。若 $I$ 为真理想，取包含它的极大理想 $\mathfrak m$，则 $d\in\mathfrak m$。若 $d$ 是单位已矛盾，否则由唯一分解和 $\mathfrak m$ 的素性，存在整除 $d$ 的不可约元 $p\in\mathfrak m$。题设要求 $f_i$ 的像在 $B/(p)$ 中生成单位理想，即 $I+pB=B$，与 $I+pB\subseteq\mathfrak m$ 矛盾。故 $I=B$。
+
 ---

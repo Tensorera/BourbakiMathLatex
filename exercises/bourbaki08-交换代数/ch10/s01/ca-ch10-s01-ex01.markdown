@@ -6,4 +6,11 @@
 
 ## 解答
 
+对 $0\to J\to A\to A/J\to0$ 应用 $\operatorname{Hom}_A(-,M)$。由于 $A$ 自由，得到
+$$
+0\to \operatorname{Hom}(A/J,M)\to M\to \operatorname{Hom}(J,M)
+\to \operatorname{Ext}^1(A/J,M)\to0.
+$$
+所问映射为同构恰当两端群为零，即同调深度至少二。
+
 ---

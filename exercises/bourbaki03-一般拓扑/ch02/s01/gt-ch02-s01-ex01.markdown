@@ -4,4 +4,8 @@
 
 ## 解答
 
+每个 $V_A$ 都是一个等价关系的图：$A$ 构成一个类，其余各点各自成类。因此它含对角线，对称，且 $V_A^2=V_A$。又 $V_A\cap V_B=V_{A\cap B}$，而 $A\cap B\in\mathfrak F$。故这些关系构成一致结构的基本邻近集系。
+
+对每个 $x\in X$，由 $\bigcap\mathfrak F=\varnothing$ 可取 $A\in\mathfrak F$ 不含 $x$。于是 $V_A(x)=\{x\}$，单点都是邻域，故诱导拓扑离散。
+
 ---

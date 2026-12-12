@@ -8,4 +8,22 @@
 
 ## 解答
 
+**a)** 非负、有限的下半连续凹函数 $f$ 在 $K$ 上有界。事实上，闭集 $\{f\le n\}$ 覆盖 $K$，由 Baire 定理某一个含有相对内点 $x_0$。紧性给出充分小的 $t>0$，使 $(1-t)x_0+tK$ 都落入该内点邻域。凹性及 $f(x_0)\ge0$ 就给出 $tf\le n$。
+
+取任意连续函数 $u\le f$ 和 $\varepsilon>0$。对每个 $x\in K$，由 $f$ 的下半连续性及 $u$ 的连续性，选取 $x$ 的凸邻域 $V_x$，使 $\overline V_x\cap K$ 上有 $f\ge u(x)-\varepsilon$ 且 $|u-u(x)|\le\varepsilon$。从 $V_x\cap K$ 中取有限覆盖并逐次作差，得到 Borel 分割 $B_i\subset V_{x_i}$。对正质量部分 $\mu_i=\mu(B_i)$，令 $b_i$ 是归一化限制测度的重心。由闭凸性，$b_i\in\overline V_{x_i}\cap K$；且 $b_\mu=\sum_i\mu_i b_i$。故
+$$
+f(b_\mu)\ge\sum_i\mu_i f(b_i)\ge\sum_i\mu_i(u(x_i)-\varepsilon)\ge\int u\,d\mu-2\varepsilon.
+$$
+令 $\varepsilon\downarrow0$，再对连续下界 $u$ 取上确界，便得所求，因为下半连续函数的积分由这些连续下界给出。
+
+若 $f$ 既凸又凹且下半连续，则其在紧集上有下界，平移后可用刚证的不等式。另一方面，其凸性和下半连续性给出通常的 Jensen 下界：以仿射连续下界逼近 $f$ 在重心处的值，这是对闭凸上图作分离的结果。合起来即等号。上半连续时改用 $-f$。
+
+**b)** 原子总质量对非负线性组合可加且齐次，因此 $g$ 为仿射函数。把至多 $n$ 个点组成的集合用 $I^n$ 中允许重复的点来表示。映射
+$$
+(\nu,x_1,\ldots,x_n)\longmapsto\nu(\{x_1,\ldots,x_n\})
+$$
+联合上半连续。给定右方值以上的界，先由外正则性取包含这有限集的开集 $U$，使 $\nu(U)$ 仍小于该界。取连续 $0\le v\le1$ 支于 $U$，在各 $x_i$ 的某闭邻域上等于 $1$。当各点仍在这些邻域内，且 $\nu'(v)$ 与 $\nu(v)$ 足够接近时，$\nu'$ 对各点组成之集的质量不超过 $\nu'(v)$，遂得所称上半连续性。对紧参数空间 $I^n$ 取最大值，仍上半连续，故 $g_n$ 上半连续。$g_n\uparrow g$，所以 $g$ 为有界 Borel 函数，可对每个 Radon 测度积分。
+
+题中的 $\mu$ 是 Lebesgue 测度经 $j$ 的像。对任意 $v\in C(I)$，连续线性坐标 $\nu\mapsto\nu(v)$ 在 $b_\mu$ 的值为 $\int_I j(x)(v)\,dx=\int_Iv\,dx$，故 $b_\mu$ 是 Lebesgue 测度。$g(b_\mu)=0$，但 $g(j(x))=1$，所以 $\int g\,d\mu=1$。
+
 ---

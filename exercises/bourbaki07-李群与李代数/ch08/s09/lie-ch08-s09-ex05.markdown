@@ -78,4 +78,28 @@ $$
 
 ## 解答
 
+**a)** 算子 $y$ 把 $E_{\lambda+\alpha}$ 送到 $E_\lambda$，$x$ 反向。矩形矩阵的两个乘积迹相同，故 $\operatorname{Tr}(yx|E_\lambda)=\operatorname{Tr}(xy|E_{\lambda+\alpha})$。加上括号 $[x,y]$ 在 $E_\lambda$ 上的标量，得到第一式。用 $e^\lambda$ 加总并在第二个迹换指标，得第二式。
+
+**b)** $J$ 是带符号的 Weyl 和，$\Delta$ 因二次型 Weyl 不变而与之交换。对两个单项式，展开 $\|\lambda+\mu\|^2-\|\lambda\|^2-\|\mu\|^2$ 得 $2\langle\lambda,\mu\rangle$。对第三个乘积用该双线性式，对基单项式得 Leibniz 恒等式，再双线性延拓。
+
+**e)** 沿 $\lambda+i\alpha$ 从任一项向上把 a) 的迹差式相加，末尾为零，得到第一式。由足够负的起点再加，即得到整个双向权串的和为零。
+
+**f)** 取相互对偶的 Cartan 基，并取互对偶的根向量 $x_\alpha,y_{-\alpha}$。不变型给 $[x_\alpha,y_{-\alpha}]$ 对应于 $\alpha$。于是 Casimir 在 $E_\lambda$ 上取迹时，Cartan 项为 $\|\lambda\|^2m(\lambda)$，每条根的项由 e) 给出，得第一个公式。用双向串和为零把负根项改写为同一正根上从 $i=1$ 开始的和。将 $i=0$ 项对所有正根相加，等于 $\langle\lambda,2\rho\rangle m(\lambda)$，即第二、三式。
+
+**g)** 在最高权 $\omega$ 处，f) 的末项为零，故 $\gamma=\|\omega+\rho\|^2-\|\rho\|^2$。代回 f) 即为递推。对正定型，若 $\lambda\ne\omega$ 是权，则 $\lambda$ 位于 $W\omega$ 的凸包。二次型在全凸包的最大值只能在极点取得，且占优的严格正 $\rho$ 使 $\|\lambda+\rho\|^2$ 在 Weyl 轨道中只于 $\omega$ 达到最大。因此其余权可按下降高度逐步求出重数。
+
+**c)** 写 $\nabla(e^\mu)=\mu e^\mu$，于是 $\Delta'(a,b)=2\langle\nabla a,\nabla b\rangle$。由分母公式，
+$$
+\frac{\nabla d}{d}=\rho+\sum_{\alpha>0}\frac{e^{-\alpha}}{1-e^{-\alpha}}\alpha,
+\qquad
+\Delta(d)=\|\rho\|^2d.
+$$
+在逐正根向下的形式展开中，f) 的最后一式等价于
+$$
+\Delta c_\lambda+2\left\langle\nabla c_\lambda,\frac{\nabla d}{d}\right\rangle=\gamma c_\lambda,
+$$
+因为 $\sum_{i\ge1}e^{-i\alpha}\langle\nabla c_\lambda,\alpha\rangle$ 在 $e^\mu$ 的系数正是 f) 的内和。乘 $d$，由 b) 与 g) 的 Casimir 标量得 $\Delta(c_\lambda d)=\|\lambda+\rho\|^2c_\lambda d$。
+
+**d)** 取正定 Weyl 型检验。$c_\lambda d$ 是交替元，最高项 $e^{\lambda+\rho}$ 系数一，全部指数都在 $\lambda+\rho-Q_+$ 内。交替元按正则占优权的 $J(e^\eta)$ 唯一展开。若 $\eta$ 是其中另一正则占优权，则 $\lambda+\rho-\eta$ 是非零正根和，且 $\lambda+\rho+\eta$ 严格占优，所以 $\|\eta\|^2<\|\lambda+\rho\|^2$。c) 的特征值方程排除了它。于是 $c_\lambda d=J(e^{\lambda+\rho})$。
+
 ---

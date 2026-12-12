@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 对任意 $u\notin Z$，交换子域 $Z(u)$ 为二次扩张。减去 $u$ 的二次最小多项式的迹系数的一半，得到 $a\notin Z$ 且 $a^2\in Z^\times$。内自同构 $\sigma(x)=axa^{-1}$ 满足 $\sigma^2=1$，故利用投影 $(1\pm\sigma)/2$ 得 $D=D_+\oplus D_-$。$D_+$ 是 $a$ 的中心化除环。若 $x\in D_+$，因 $a$ 与 $x$ 交换，$Z(a,x)$ 是交换子域，包含次数已为二的 $Z(a)$，必等于 $Z(a)$，故 $D_+=Z(a)$。
+
+由于 $\sigma\ne1$，取 $0\ne b\in D_-$。每个 $y\in D_-$ 满足 $\sigma(yb^{-1})=yb^{-1}$，所以 $D_-=D_+b$，从而 $[D:Z]=2+2=4$。
+
+**(b)** $b$ 非中心，其最小多项式给出 $b^2=\lambda+\mu b$，其中 $\lambda,\mu\in Z$。施加 $\sigma$ 得 $b^2=\lambda-\mu b$，故 $\mu=0$，且 $\lambda\ne0$。又 $ab=-ba$。基 $1,a,b,ab$ 与关系 $a^2\in Z^\times,\ b^2\in Z^\times,\ ab=-ba$ 给出 $D$ 为相应的四元数代数。
+
 ---

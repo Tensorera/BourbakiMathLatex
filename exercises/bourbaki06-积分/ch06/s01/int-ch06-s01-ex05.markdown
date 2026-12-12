@@ -4,4 +4,17 @@
 
 ## 解答
 
+对 $\sigma(\mathcal C,\mathcal C')$，以 $\varepsilon_0$ 测试即得常数 $1$，它不可积。对 $\sigma(\mathcal C,\mathcal K)$，在一致范数 Banach 空间 $C_0((-1,1))$ 上考察连续线性泛函
+$$
+L_R(\varphi)=\int_{-R}^R\widehat\varphi(t)\,dt
+ =\int_{-1}^1\varphi(x)\frac{\sin(2\pi R x)}{\pi x}\,dx .
+$$
+其范数为右端核的绝对积分（用连续函数逼近核的符号）。代换 $u=2\pi R x$ 后，在各整周期中取 $|\sin u|\ge 1/2$ 的固定比例子区间，得范数至少按调和级数增长。一致有界原理给出某个 $\varphi$ 使 $\{L_R(\varphi)\}_R$ 无界；延拓为零后它属于 $\mathcal K$，而 $\widehat\varphi$ 不可积。
+
+对 $\varphi\in\mathcal D$，分部积分给出 $\widehat\varphi$ 的快速衰减，Fourier 反演给出 $\int\widehat\varphi(t)dt=\varphi(0)$，即题称 $\varepsilon_0$。对紧 $K\subset\mathbf R$，$K$ 上总变差不超过 $1$ 的复测度构成弱星紧绝对凸集。映射
+$$
+m\longmapsto\left(x\mapsto\int_K e^{-2\pi itx}\,dm(t)\right)
+$$
+取值于 $\mathcal C$，且其 $\varphi$-测试为 $m(\widehat\varphi|_K)$，故到 $\sigma(\mathcal C,\mathcal D)$ 连续。像为包含 $f(K)$ 的紧绝对凸集，正是命题 7 所需条件。
+
 ---

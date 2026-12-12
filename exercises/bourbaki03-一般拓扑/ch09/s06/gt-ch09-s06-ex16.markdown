@@ -12,4 +12,22 @@ d) 对每个可数的偶（相应地，奇）序数 $\alpha$，设 $(\mathbf{A}_
 
 ## 解答
 
+记 $\mathcal P_\alpha$ 为 $\alpha$ 偶时的 $\mathfrak F_\alpha$、奇时的 $\mathfrak G_\alpha$，记 $\mathcal S_\alpha$ 为相反的一侧。它们互为补集对偶，分别为类 $\alpha$ 映射的闭、开集逆像类。由习题 4 d)，同一侧 $\mathfrak F,\mathfrak G$ 的低阶成员均进入较高阶，且严格低阶成员也进入较高阶的两侧。于是对 $\gamma>0$，$\mathcal P_\gamma$ 恰为低阶 $\mathcal S_\xi$ 成员的可数交，$\mathcal S_\gamma$ 恰为低阶 $\mathcal P_\xi$ 成员的可数并。核对这一等价时，若某低阶成员的字母或奇偶类型不合，可提高一阶而保持低于 $\gamma$；唯一不能提高的是后继阶 $\gamma$ 的直接前驱，该阶奇偶恰相反，类型已经吻合。特别地，$\mathcal P_\alpha$ 对可数交封闭，$\mathcal S_\alpha$ 对可数并封闭，且两类都对有限并、交封闭（秩零也如此）。
+
+**a)** 特征函数所有闭集逆像只可能为 $\varnothing,X,A,X\setminus A$。故它为 $\alpha$ 类恰要求 $A$ 及其余集均在 $\mathcal P_\alpha$，即 $A\in\mathfrak F_\alpha\cap\mathfrak G_\alpha$。
+
+**b)** 原题若要求在 $\alpha$ 奇时仍保持 $\mathfrak F,\mathfrak G$ 的字母，则不成立。取 Thomae 函数 $f(x)=1/q$ 若 $x=p/q$ 为既约有理数，$f(x)=0$ 若 $x$ 无理。对闭集 $C$，若 $0\in C$，$f^{-1}(C)$ 的余集可数，故该逆像为 $G_\delta$；若 $0\notin C$，仅有限种分母可能出现，逆像是若干闭离散网格的闭子集的有限并，仍为 $G_\delta$。故 $f$ 是类 $1$。但 $f^{-1}(\{0\})$ 是无理数集，非 $F_\sigma$：若它是闭集的可数并，每一项因避开稠密的有理数而无处稠密，与贝尔定理矛盾。这否定 $\alpha=1,\beta=0$ 的字面表述。
+
+正确的转移是
+\[
+f^{-1}(\mathcal P_\beta)\subset\mathcal P_{\alpha+\beta},
+\qquad
+f^{-1}(\mathcal S_\beta)\subset\mathcal S_{\alpha+\beta}.
+\]
+对 $\beta=0$ 正是定义。若 $\beta>0$，把成员按开头所述的正规形式表达为低阶成员的可数交或并，逐项应用归纳，并用 $\alpha+\xi<\alpha+\beta$ 对 $\xi<\beta$ 成立，便得到上式。对字母 $\mathfrak F,\mathfrak G$ 而言，若 $\beta$ 与 $\alpha+\beta$ 奇偶相同则保持，奇偶不同时则互换。
+
+**c)** 对末空间闭集，先由 $g^{-1}$ 得 $\mathcal P_\beta$ 成员，再由 b) 得 $\mathcal P_{\alpha+\beta}$ 成员。因此 $g\circ f$ 为所述类。
+
+**d)** 相对类别的任一成员可表示为某个同类别环境集与子空间的交：对相对开、闭集显然，按秩归纳用交、并运算与取迹交换即可。若 $A_n\in\mathcal S_\alpha$ 为可数覆盖，给定值域开集 $O$，各 $(f|_{A_n})^{-1}(O)$ 可写成 $A_n\cap B_n$，其中 $B_n\in\mathcal S_\alpha(X)$。这些交及其可数并仍在 $\mathcal S_\alpha$，故 $f$ 为类 $\alpha$。若是有限个 $\mathcal P_\alpha$ 成员覆盖，改用闭集逆像，由 $\mathcal P_\alpha$ 对有限交、并封闭，得到同样结论。
+
 ---

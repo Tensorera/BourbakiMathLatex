@@ -6,4 +6,6 @@
 
 ## 解答
 
+因 $\mathfrak p$ 为理想，$a\mathfrak p\subseteq\mathfrak p$。若 $x\in\mathfrak p$，由 $\mathfrak p\subseteq Aa$ 可写 $x=ba$。因 $\mathfrak p$ 素且 $a\notin\mathfrak p$，须 $b\in\mathfrak p$，故 $x\in a\mathfrak p$。
+
 ---

@@ -4,4 +4,9 @@
 
 ## 解答
 
+由本节命题 3，假设保证 $j$ 为 $\lambda$-适当映射，且 $\nu_X=\lambda$。若另一正测度 $\rho$ 满足 $\rho_X=\lambda$，则该命题还给出 $\nu=j_*\rho_X=\mathbf1_X\rho\le\rho$，故 $\nu$ 为最小者。
+
+对开集 $G\subset T$，如习题 1 中所证，$\nu(G)=\lambda(G\cap X)$，而此值为正恰当 $G\cap X$ 遇到 $\operatorname{supp}(\lambda)$。因此 $T$ 中不遇到 $\operatorname{supp}(\lambda)$ 的所有开集都为 $\nu$ 零，且任何 $\operatorname{supp}(\lambda)$ 的闭包中点的每个开邻域均为 $\nu$ 正，故
+$\operatorname{supp}\nu=\overline{\operatorname{supp}\lambda}^{\,T}$。
+
 ---

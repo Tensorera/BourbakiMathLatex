@@ -4,4 +4,6 @@
 
 ## 解答
 
+$E=\bigcup_{m\ge0}p^{-m}P$。令 $P$ 为开子群，在每个陪集上平移 $P$ 的积拓扑，就得到题给加法群拓扑。若 $x\in p^{-m}P$，当 $\lambda\in p^m\mathbf Z_p$ 时 $\lambda x\in P$，并且 $\lambda\to0$ 时在每个坐标趋零，故满足 $(\mathrm{EVT}'_{\mathrm I})$。$P$ 的基本邻域只对有限个坐标施加条件 $x_j\in p^{n_j}\mathbf Z_p$，因此对 $\lambda\in\mathbf Z_p$ 稳定。这给出原点的联合连续性 $(\mathrm{EVT}'_{\mathrm{III}})$。但 $x/p\in P$ 要求所有坐标均在 $p\mathbf Z_p$，而 $pP$ 不是积拓扑邻域。故 $x\mapsto x/p$ 不连续。
+
 ---

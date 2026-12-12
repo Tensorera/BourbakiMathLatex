@@ -8,4 +8,12 @@
 
 ## 解答
 
+**a)** 递归构造 $e_n$ 和连续线性型 $\ell_n$，使 $\operatorname{span}(e_1,\ldots,e_n)=\operatorname{span}(a_1,\ldots,a_n)$ 且 $\ell_i(e_j)=\delta_{ij}$。若已构造前 $n-1$ 项，令 $e_n=a_n-\sum_{i<n}\ell_i(a_n)e_i$，它非零并在所有旧 $\ell_i$ 的核中。有限维空间上令 $\ell_n(e_n)=1$、$\ell_n(e_i)=0$（$i<n$），再由 Hahn–Banach 连续延拓。未来的构造自动使 $\ell_n(e_j)=0$ 对 $j>n$ 成立。于是每个坐标泛函连续，这就是拓扑无关性。
+
+**b)** 给任意正 $\lambda_n$，$\{\lambda_ne_n\}$ 的凸均衡包为
+$$
+B_\lambda=\left\{x:\sum_n|\ell_n(x)|/\lambda_n\le1\right\}.
+$$
+它是由各有限部分和不等式定义的闭集，并且吸收每个有限支撑向量，故为桶。若允许某个 $\lambda_n=0$，加上对应坐标为零，闭性仍成立。若 $E$ 桶型，各 $B_\lambda$ 都是零邻域。对任意代数半范数 $p$，选 $\lambda_n>0$ 使 $\lambda_np(e_n)\le1$，则 $p$ 在 $B_\lambda$ 上至多为 $1$，故 $p$ 连续。因此拓扑是最细局部凸拓扑。反向由练习 2。若原拓扑可度量，则由练习 2 中线性无关零序列的反证法，它不可能为最细拓扑，故不桶型。
+
 ---

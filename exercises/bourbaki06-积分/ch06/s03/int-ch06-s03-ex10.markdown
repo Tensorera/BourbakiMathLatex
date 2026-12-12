@@ -12,4 +12,10 @@
 
 ## 解答
 
+**a)** 取递增的 Lusin 紧片 $K_n$，其并 $F$ 的余集 $N$ 为零测。对 $k\ge1$，$F$ 内至少有 $k$ 个原像点的标签集 $B_k$ 是在各 $K_n$ 作同样定义所得集合的并，依习题 9 为可数紧集并。于是 $A=F\cap f^{-1}(\bigcap_kB_k)$ 可测。取 $H=A\cup(N\cap f^{-1}(I))$。若纤维在 $F$ 内已无穷，所有 $F$ 内的点都在 $A$；若其在 $F$ 内有限而纤维无穷，$N$ 内的点都由第二项收集。故 $f(H)=I$，且每个纤维在 $K\setminus H$ 中仅余有限点。
+
+**b)** 以集合的有限并使逼近上确界的序列 $M_n$ 递增，令 $P=\bigcup_n M_n$。$H\setminus P$ 的截面可由定理 3（用该子集中的可数 Lusin 紧片，再在零测余集内补遗漏的类）取得。设为 $S$。$S$ 每个纤维至多取一点，故 $M_n\cup S$ 仍属于 $\mathfrak F$，且 $\mu(M_n)+\mu(S)\le\alpha$，取极限得 $\mu(S)=0$。
+
+**c)** $K\setminus H$ 在各纤维内有限，$P$ 在各纤维内至多可数。因此每个不可数纤维都与 $H\setminus P$ 交，取 $Z=S\cap f^{-1}(U)$ 即得 $f(Z)=U$，且 $Z$ 零测。给定 $\varepsilon$，取 $n$ 使 $\mu(P\setminus M_n)\le\varepsilon$，并令 $L=S\cup(P\setminus M_n)$。每个无穷纤维若与 $H\setminus P$ 相交则已由 $S$ 代表；其余纤维在 $H$ 中仍无穷且全在 $P$ 中，去掉有限个 $M_n$ 点后仍有代表。因此 $f(L)=I$。
+
 ---

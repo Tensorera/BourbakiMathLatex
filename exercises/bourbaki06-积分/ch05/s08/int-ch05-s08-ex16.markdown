@@ -8,4 +8,17 @@
 
 ## 解答
 
+**a)** 记 $P_Lf=f_L$。若 $G$ 是（允许局部零修改的）$L$ 坐标可测柱集，则 Fubini 给出 $\int_G P_Lf\,d\mu=\int_G f\,d\mu$。对 $A_\alpha$ 取首次越界的分解
+\[
+G_j=\{P_{L_j}f>\alpha\}\setminus\bigcup_{i<j}\{P_{L_i}f>\alpha\}.
+\]
+因 $L_i\subset L_j$，每个 $G_j$ 在 $L_j$ 坐标下可测，故 $\alpha\mu(G_j)\le\int_{G_j}f$，求和即证。对 $B_\alpha$ 先只取 $1,\ldots,N$ 各项，以倒序 $N,\ldots,1$ 作首次越界分解；因 $M_N\subset\cdots\subset M_1$，同一证明适用。最后令 $N\to\infty$。
+
+**b)** 对给定 $\varepsilon>0$，由习题 15 的稠密性取有限坐标连续 $g$，使 $\|f-g\|_1<\varepsilon$。自某个 $n$ 起，$P_{L_n}g=g$ 及 $P_{M_n}g=\int g$，所以
+\[
+\limsup_n|P_{L_n}f-f|\le \sup_nP_{L_n}|f-g|+|f-g|,\qquad
+\limsup_n|P_{M_n}f-\textstyle\int f|\le \sup_nP_{M_n}|f-g|+\varepsilon.
+\]
+对固定 $\delta>0$ 和 $\varepsilon<\delta/2$，用 **a)** 及 Markov 不等式，左边各超过 $\delta$ 的集合测度至多 $4\varepsilon/\delta$。令 $\varepsilon\to0$，再取 $\delta$ 的可数序列趋零，便得到两项几乎处处收敛。
+
 ---

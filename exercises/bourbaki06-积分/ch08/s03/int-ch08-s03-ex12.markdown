@@ -8,4 +8,13 @@
 
 ## 解答
 
+**a)** 非幺模时可取 $g$ 使 $q=\Delta_G(g)>1$。令 $\mu=\sum_{n\ge1}q^{-n}(\varepsilon_{g^n}+\varepsilon_{g^{-n}})$。它是有界正测度，而 $\int\Delta_G\,d\mu=\infty$，并且 $\int\Delta_G^{-1}\,d\mu=\infty$。
+
+**b)** 记左 Haar 测度为 $\alpha=\mu'$。$\mu*\alpha=\mu(G)\alpha$。对于 $f\in\mathcal K_+(G)$ 且 $\alpha(f)>0$，右平移换元给出
+$$
+\iint f(st)\,d\alpha(s)d\mu(t)
+=\alpha(f)\int\Delta_G(t)^{-1}\,d\mu(t)=+\infty .
+$$
+故 $\alpha,\mu$ 不可卷积。这里按本书的约定，右乘 $t$ 对 Haar 测度的推前因子是 $\Delta_G(t)^{-1}$，所以 **a)** 中同时令两个方向的积分发散。只知 $\int\Delta_G\,d\mu=\infty$ 对任意给定的 $\mu$ 并不足以推出 **b)**，例如只保留上式的正幂点质量时，反幂积分有限。
+
 ---

@@ -14,4 +14,14 @@
 
 ## 解答
 
+所列的极小性归约可分别取含 $\mathfrak p_1+(x_2)$ 且包含于原 $\mathfrak p_2$ 的极小素，再取含新 $\mathfrak p_2+(x_3)$ 且包含于原 $\mathfrak p_3$ 的极小素。
+
+**(a)** 模 $\mathfrak p_1$ 后可在整环中消去非零的 $x_2$。若 $x_2\in\mathfrak a$，消去它将得 $1\in\mathfrak p_3$，矛盾。又 $\mathfrak a\subseteq\mathfrak p_2$ 而 $x_3\notin\mathfrak p_2$，故任何 $x_3^k$ 都不在 $\mathfrak a$。$x_2x_3$ 却在 $\mathfrak a$，故它非准素。若 $\mathfrak a\subseteq\mathfrak p\subseteq\mathfrak p_2$ 且 $\mathfrak p$ 素，则 $x_3\notin\mathfrak p$，从 $x_2x_3\in\mathfrak a$ 得 $x_2\in\mathfrak p$。所选极小性给 $\mathfrak p=\mathfrak p_2$，故 $\mathfrak p_2$ 为 $V(\mathfrak a)$ 的极小点，也为弱伴随集合的极小点。
+
+**(b)** 对每个不包含 $\mathfrak p_3$ 的根 $\mathfrak p_i'$，取 $y_i\in\mathfrak p_3\setminus\mathfrak p_i'$。由 $x_2y_i\in\mathfrak a\subseteq\mathfrak q_i$ 和准素性得 $x_2\in\mathfrak q_i$。因为 $x_2\notin\mathfrak a$，至少一个根包含 $\mathfrak p_3$。若所有这些根都严格大于 $\mathfrak p_3$，可对每项取根中在 $\mathfrak p_3$ 外的一个元素，取幂令其落入相应 $\mathfrak q_i$，再把它们相乘得到 $y\notin\mathfrak p_3$ 且属于所有这些分量。于是 $x_2y\in\mathfrak a$，模 $\mathfrak p_1$ 消去 $x_2$ 给 $y\in\mathfrak p_3$，矛盾。故有根恰为 $\mathfrak p_3$ 的分量 $\mathfrak q_3'$，给非极小弱伴随素。还可见 $x_2\notin\mathfrak q_3'$：否则同样方法只对根严格大于 $\mathfrak p_3$ 的分量取上述乘积（允许空积），仍会得到同一矛盾。
+
+**(c)** $\sqrt{\mathfrak b}=\mathfrak p_2$，所以 $\sqrt{\mathfrak c}=\sqrt{\mathfrak p_2+(x_3)}$。在 $\mathfrak p_3$ 处局部化，按所选极小性后者是唯一极大素，故 $\mathfrak c_\mathfrak p_3$ 准素。收缩即得 $\mathfrak q_3''$ 为 $\mathfrak p_3$-准素。若 $x_3^m\in\mathfrak q_3''$，则有 $s\notin\mathfrak p_3$ 与 $d\in A$ 使 $s x_3^m-d x_3^{2m}\in\mathfrak b$。模 $\mathfrak p_2$ 消去 $x_3^m$ 得 $s-d x_3^m\in\mathfrak p_2$，矛盾。
+
+若 $z\in\mathfrak p_2\cap\mathfrak q_3''$，取 $s\notin\mathfrak p_3$ 使 $s z-b_0=d x_3^{2m}$，其中 $b_0\in\mathfrak b$。模 $\mathfrak p_2$ 得 $d\in\mathfrak p_2$，而 $x_3^{2m}\in\mathfrak q_3'$，故右边在 $\mathfrak b$，所以 $s z\in\mathfrak b$。$\mathfrak p_2$ 与 $\mathfrak q_3'$ 都对 $A\setminus\mathfrak p_3$ 饱和，故 $z\in\mathfrak b$，得到等式。两分解均既约：$x_2\in\mathfrak p_2\setminus\mathfrak b$，而对应两准素分量都含一个 $x_3$ 的幂、并非包含于 $\mathfrak p_2$。它们由是否含 $x_3^m$ 区分。
+
 ---

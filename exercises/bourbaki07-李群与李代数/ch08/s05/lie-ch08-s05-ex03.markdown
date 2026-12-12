@@ -16,4 +16,6 @@ $$
 
 ## 解答
 
+任取 $s\in\operatorname{Aut}(\mathfrak g)$。由 §3 命题 10，$\mathfrak b\cap s\mathfrak b$ 含有分裂 Cartan $\mathfrak t$。在 $\mathfrak b$ 中，$\mathfrak t,\mathfrak h$ 可由其幂零根基的指数共轭，故取 $n_1\in N$ 使 $n_1\mathfrak t=\mathfrak h$。同样 $s^{-1}\mathfrak t,\mathfrak h$ 均在 $\mathfrak b$，取 $n_2\in N$ 使 $n_2\mathfrak h=s^{-1}\mathfrak t$。于是 $n_1sn_2$ 保持 $\mathfrak h$，写回 $s$ 即所求乘积分解。反向包含显然。
+
 ---

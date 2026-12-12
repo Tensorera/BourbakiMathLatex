@@ -6,4 +6,6 @@
 
 ## 解答
 
+取 $M=\mathbb Q$。对任意素数 $p$，$M_{(p)}=\mathbb Q\ne0$，故 $(p)$ 在支撑中。然而 $M=pM$，所以任一同态 $f:M\to\mathbb Z/p\mathbb Z$ 都有 $f(x)=f(py)=p f(y)=0$，故没有非零同态。
+
 ---

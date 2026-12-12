@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 选 $a\in\mathfrak a,b\in\mathfrak b$ 使 $a+b=1$。若 $x\mathfrak b\subseteq\mathfrak a$，则 $x=ax+bx\in\mathfrak a$，故 $\mathfrak a:\mathfrak b=\mathfrak a$，反向包含由理想性得到。互换两者得另一个等式。若 $\mathfrak a\mathfrak c\subseteq\mathfrak b$，则 $\mathfrak c\subseteq\mathfrak b:\mathfrak a=\mathfrak b$。
+
+**(b)** 取 $b\in\mathfrak q\setminus\mathfrak p$。若 $x\mathfrak q\subseteq\mathfrak p$，由 $xb\in\mathfrak p$ 和素性得 $x\in\mathfrak p$；反向显然。交换两者即得另式。取 $K[X,Y]$ 中的 $(X)$、$(Y)$；对各自取商得到整环，故两者均素，彼此不包含，但和为真理想 $(X,Y)$。
+
+**(c)** 若 $\mathfrak b\mathfrak c=(a)=\mathfrak p$，由素性，至少一个因子包含于 $\mathfrak p$，而两者都包含 $\mathfrak p$。若 $\mathfrak b=\mathfrak p$，则 $a\in a\mathfrak c$，可写 $a=ac$，$c\in\mathfrak c$；消去非零因子 $a$ 得 $c=1$，故 $\mathfrak c=A$。若 $\mathfrak c=\mathfrak p$，互换两者即可。
+
 ---

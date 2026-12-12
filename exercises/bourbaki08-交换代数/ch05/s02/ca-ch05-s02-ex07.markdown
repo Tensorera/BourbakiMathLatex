@@ -6,4 +6,10 @@
 
 ## 解答
 
+以下论证同时适用于一般 Noether 环 $A$ 在其全分式环中的整闭包。设 $S$ 是 $A$ 的非零因子乘性集。固定 $\mathfrak p$，局部化于 $A\setminus\mathfrak p$ 后记 $R=A_{\mathfrak p}$，$\mathfrak m=\mathfrak p R$。所考察的素理想成为位于 $\mathfrak m$ 上的极大理想，整闭包的局部化嵌入 $S^{-1}R$（这里 $S$ 取其像，仍由非零因子组成）。
+
+若选出了 $N$ 个互异的此类极大理想，从每对中选一个区别它们的元素。有限多个元素都整于 $R$，故生成有限 $R$-代数 $C\subset S^{-1}R$，而这 $N$ 个理想在 $C$ 上收缩互异。令 $\widehat R$ 为 $\mathfrak m$-进完备化。由其平坦性，$C\otimes_R\widehat R$ 嵌入 $S^{-1}\widehat R$。又 $\widehat R$ 中 $S$ 的元素仍是非零因子，因此后环嵌入 $\widehat R$ 的全分式环 $D$。由于 $C$ 有限，$C\otimes_R\widehat R$ 是 $C$ 的 $\mathfrak mC$-进完备化。
+
+$C/\mathfrak mC$ 是 Artin 环，故 $C$ 的极大理想有限，其交的某个幂包含在 $\mathfrak mC$ 中。相应拓扑等价，按中国剩余定理，$C\otimes_R\widehat R$ 等于各极大理想处完备局部环的有限直积。于是 $D$ 中至少有 $N$ 个两两正交的非零幂等元。另一方面 $D$ 是 Noether 环，只有有限个极小素理想。每个非零幂等元的开闭支集至少包含一个极小素理想，而两两正交者支集互不相交，故 $N$ 由这个固定的有限数约束。这就证明纤维有限，且无需假设原环约化。
+
 ---

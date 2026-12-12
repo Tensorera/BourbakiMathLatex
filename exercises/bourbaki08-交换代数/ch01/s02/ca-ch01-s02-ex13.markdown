@@ -12,4 +12,6 @@ $$
 
 ## 解答
 
+若 $E'\hookrightarrow E$ 是右 $A$ 模单射，$F$ 的左平坦性使 $E'\otimes_A F\hookrightarrow E\otimes_A F$ 为右 $B$ 模单射。由 $G$ 内射，任一 $E'\otimes_A F\to G$ 延拓到 $E\otimes_A F$。题给张量–Hom 伴随是自然的，故这正表示任一 $E'\to\operatorname{Hom}_B(F,G)$ 延拓到 $E$，所求右 $A$ 模内射。
+
 ---

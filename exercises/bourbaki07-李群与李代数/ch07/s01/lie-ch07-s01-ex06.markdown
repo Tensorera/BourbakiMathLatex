@@ -28,4 +28,10 @@ $$
 
 ## 解答
 
+**(a)** 上链微分 $d$ 与 $\theta(x)$ 交换（第一章 §3 第 12 题），故其核和像稳定，得到上同调上的作用。若 $df=0$，则 Cartan 恒等式给 $\theta(x)f=(d i_x+i_xd)f=d i_x f$，所以作用在上同调中为零。
+
+**(b)** 延拓到 $\bar k$，把 $\operatorname{ad}x$ 与 $x_M$ 分别上三角化。通过 $C^p\simeq M\otimes\bigwedge^p\mathfrak g^*$，对偶作用在外幂的三角基上的对角项为 $-(\lambda_{i_1}+\cdots+\lambda_{i_p})$，再加上值空间的 $\mu_j$，就是所列各本征值。若这些值均非零，则 $\theta(x)$ 在上链空间可逆，故在其不变子商 $H^p$ 上也可逆。由（a）它又在该子商上为零，因此子商为零。
+
+**(c)** 忠实性给出 $\mathfrak g\hookrightarrow\operatorname{End}(M)$，且伴随作用对应于 $[x_M,-]$。后者的本征值为 $\mu_j-\mu_k$，由 $M\otimes M^*$ 上三角化即见。因此若（b）中有零本征值，改写得到一个 $p$ 项的 $\mu$ 和等于一个 $p+1$ 项的 $\mu$ 和，违反 $S_p$，可应用（b）。
+
 ---

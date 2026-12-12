@@ -8,4 +8,12 @@
 
 ## 解答
 
+令 $S=\mathfrak{sl}_2(K)$，$V=K^2$。特征二下 $I\in S$，且 $\mathcal D S=KI$（§4 第 9 题）；$I$ 在 $V$ 上为恒等，所以 $[S,V]=V$。因此
+$$
+\mathcal D\mathfrak h=KI\ltimes V,\qquad
+\mathcal D^2\mathfrak h=V,\qquad
+\mathcal D^3\mathfrak h=0.
+$$
+这证明可解性，但 $[KI,V]=V$ 使 $\mathcal D\mathfrak h$ 的下中心列稳定于非零 $V$，故它不幂零。若有忠实三角表示，其导出代数的像由严格三角矩阵组成，必幂零，矛盾。最后在第 5 题取 $n=3,i=1$，此处 $\dim(\mathcal D\mathfrak h/\mathcal D^2\mathfrak h)=1<2$，得到反例。
+
 ---

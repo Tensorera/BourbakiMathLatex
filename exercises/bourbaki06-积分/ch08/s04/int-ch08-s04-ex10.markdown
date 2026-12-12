@@ -10,4 +10,16 @@
 
 ## 解答
 
+**a)** $\rho(xA,A)=\|1_A(x^{-1}\cdot)-1_A\|_1$，由左平移在 $L^1$ 中连续即得。
+
+**b)** 取紧单位邻域 $A$ 使 $AA^{-1}\subset U$，令 $\varepsilon=2\beta(A)>0$。若 $x\notin U$，则 $xA\cap A=\varnothing$，故 $\rho(xA,A)=\varepsilon$。
+
+**c)** 若 $C$ 相对紧，取紧单位邻域 $V$，令 $A=V\cup\overline C V$。对 $x\in C$，$xV\subset xA\cap A$，故 $\rho(xA,A)\le2(\beta(A)-\beta(V))$，可将 $a$ 取在此上界和 $2\beta(A)$ 之间。
+
+反过来，条件给出 $\beta(xA\cap A)\ge\beta(A)-a/2=b>0$。取紧集 $K\subset A$ 使 $\beta(A\setminus K)<b/2$。对所有 $x$，
+$$
+\beta(xK\cap K)\ge\beta(xA\cap A)-2\beta(A\setminus K).
+$$
+故 $x\in C$ 时 $xK\cap K\ne\varnothing$，于是 $C\subset KK^{-1}$，相对紧。
+
 ---

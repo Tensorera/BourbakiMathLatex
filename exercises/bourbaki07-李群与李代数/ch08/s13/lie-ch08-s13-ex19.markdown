@@ -28,4 +28,21 @@ $$
 
 ## 解答
 
+**a)** 在两块上计算，$u\mapsto\tilde u$ 保括号且满足正交斜条件。第二句须加标量修正。记 $D_u$ 为延拓 $u$ 的外代数导子。对基 $e_i$ 和对偶基 $e_i^*$，习题 18 的公式给
+$$
+\rho(\tilde u)=\sum_i L_{u e_i}\iota_{e_i^*}-\tfrac12\operatorname{Tr}(u)I
+              =D_u-\tfrac12\operatorname{Tr}(u)I.
+$$
+这里 $L$ 为左外乘，$\iota$ 为收缩，等式用 $\iota_{e_i^*}L_v+L_v\iota_{e_i^*}=e_i^*(v)I$。例如 $u=I$ 时，算子在 $1$ 上为 $-\tfrac12\dim V$，而导子在 $1$ 上为零。
+
+**b)** $\gamma$ 及 $\gamma^{-1}$ 都是斜对称的，故题中两个非对角块矩阵满足正交斜条件。按题写的符号实际给
+$$
+[\tilde H,\tilde X_+]=-2\tilde X_+,\quad
+[\tilde H,\tilde X_-]=2\tilde X_-,\quad
+[\tilde X_+,\tilde X_-]=\tilde H.
+$$
+交换两个算子并各取负后，$(\tilde H,-\tilde X_-,-\tilde X_+)$ 符合本章 $[X_+,X_-]=-H$ 的三元组约定。
+
+**c)** 取辛基 $a_i,b_i$，$\Psi(a_i,b_i)=1$。由定义，$\gamma(a_i)=-b_i^*,\gamma(b_i)=a_i^*$。用习题 18(a)，$\tilde X_+=-\sum_i\theta(a_i\wedge b_i)$，$\tilde X_-=-\sum_i\theta(a_i^*\wedge b_i^*)$。因此前者的像是 $-L_\Gamma=-X_-$，后一像为 $-\sum_i\iota_{a_i^*}\iota_{b_i^*}=-X_+$，其中 $X_\pm$ 正是第 3 段 IV 的算子。由 a)，$\rho(\tilde H)$ 在 $r$ 次外幂上为 $\frac12\dim V-r$，即该段的 $H$。因此 b) 的修正三元组映到 $(H,X_+,X_-)$，并给出所需括号关系。
+
 ---

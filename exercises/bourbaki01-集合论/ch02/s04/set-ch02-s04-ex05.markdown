@@ -8,4 +8,6 @@ $$
 
 ## 解答
 
+若 $(x,z)\in(\bigcup_i G_i)\circ H$，存在 $y$ 使 $(x,y)\in H$ 且 $(y,z)\in\bigcup_iG_i$。后一个条件等价于某个 $i$ 的 $G_i$ 含 $(y,z)$，故等价于 $(x,z)\in\bigcup_i(G_i\circ H)$。对 $H\circ(\bigcup_iG_i)$，同样将 $i$ 的存在条件放到复合外即可。
+
 ---

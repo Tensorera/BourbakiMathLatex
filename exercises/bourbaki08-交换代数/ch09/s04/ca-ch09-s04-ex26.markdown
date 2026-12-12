@@ -16,4 +16,14 @@ $d)$ 令 $\mathfrak{p} \in \operatorname{Spec}(\mathbf{A})$。则对于充分大
 
 ## 解答
 
+**a)** $A_j$ 为有限 $A$-代数，故 Noether。由于在 $f$ 处局部化后 $A[1/f]$ 已整闭，$A_j[1/f]=A[1/f]$。由习题 25，$\operatorname{Nor}(X_j)$ 开。
+
+**b)** 有限整态射是闭映射，故 $G_j$ 为闭集。
+
+**c)** 这些闭集随 $j$ 递减。确实，若 $\mathfrak p\notin G_j$，则 $(A\setminus\mathfrak p)^{-1}A_j$ 在每个极大理想处整闭（各极大理想都在 $\mathfrak p$ 上），于是本身整闭，已等于 $(A\setminus\mathfrak p)^{-1}\overline A$。故同样适用于包含 $A_j$ 的每个 $A_i$。Noether 空间的闭集满足降链条件，取此滤过族的一个极小项；由滤过性它就是全体之交。
+
+**d)** 取包含 $\mathfrak p$ 的极大理想 $\mathfrak m$。按假设 $\overline A_{\mathfrak m}$ 的有限个 $A_{\mathfrak m}$-模生成元的分子可全部取在某个 $A_j$ 中。故 $(A_j)_{\mathfrak m}=\overline A_{\mathfrak m}$，再局部化得 $(A_j)_{\mathfrak p}=\overline A_{\mathfrak p}$，因而 $\mathfrak p\notin G_j$。此结论随 $j$ 增大保持。
+
+**e)** 由 c), d)，有 $G_{j_0}=\varnothing$。故 $A_{j_0}$ 在所有素理想处正规，从而它是整闭整环。它和 $A$ 有相同分式域，且位于 $A$ 与 $\overline A$ 之间，所以 $A_{j_0}=\overline A$。这是有限 $A$-代数。
+
 ---

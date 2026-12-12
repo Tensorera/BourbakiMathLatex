@@ -60,4 +60,30 @@ $$
 
 ## 解答
 
+**a)** 假设 $s>0$；若 $s=0$，题设给 $u=0$ 几乎处处，取空族，条件 $3^\circ$ 按等价形式 $s\sum_k\lambda(I_k)\le\int|u|$ 成立。逐级等分 $C_0$ 的边长，弃去所有网格边界（其可数并是零集）。在每一层选出此前未被选中立方体覆盖且 $|u|$ 平均值首次严格大于 $s$ 的开立方体 $I_k$。题目提示在第二层写的“$\le s$”应改为“$>s$”（或每层统一采用“$\ge s$”）。这些开立方体两两不交。每个被选中的立方体的父立方体平均不超过 $s$，而父立方体体积是其 $2^n$ 倍，故 $u_k\le2^ns$。由 $u_k>s$ 并将各积分相加，得到 $3^\circ$。
+
+在余集上，各层含该点的二进立方体上的平均都是 $\le s$。这些平均几乎处处趋于 $|u|$，可用二进微分定理，或如下直接证明它。对任意可积 $h$，二进平均 $D_j|h|$ 由首次越过门槛的互不交二进立方体满足
+\[
+\lambda\{\sup_jD_j|h|>\alpha\}\le \alpha^{-1}\int_{C_0}|h|.
+\]
+连续函数的二进平均由于一致连续而逐点收敛。取连续 $g$ 以 $L^1$ 逼近 $|u|$，用上述极大估计及 Markov 控制 $\sup_jD_j||u|-g|+||u|-g|$；让逼近的 $L^1$ 误差趋零，得对任意正门槛，平均值与 $|u|$ 的极限上误差超过门槛的集合为零。于是 $1^\circ$ 成立。
+
+**b)** Chebyshev 给出 $G(\sigma)\le1/\sigma$。对任意子立方体 $C$，令 $v=u-m_C(u)$，仍有 $\int_C|v|\le\lambda(C)$，可对 $v$ 以 $s\ge1$ 应用 **a)**。由于 $\sigma>2^ns\ge s$，$S(\sigma,u,C)$ 几乎处处位于所选 $I_k$ 的并内。且 $|m_{I_k}(v)|\le2^ns$，所以在 $S\cap I_k$ 上，
+$|v-m_{I_k}(v)|\ge\sigma-2^ns$。定义 $G$ 所给的上界和 $u\in\mathcal F$ 的振荡条件遂给出
+\[
+\begin{aligned}
+\lambda(S(\sigma,u,C))
+&\le G(\sigma-2^ns)\sum_k\int_{I_k}|v-m_{I_k}(v)|\\
+&\le G(\sigma-2^ns)\sum_k\lambda(I_k)
+\le s^{-1}G(\sigma-2^ns)\int_C|u-m_C(u)|.
+\end{aligned}
+\]
+对全部 $u,C$ 成立即得递推。
+
+**c)** 取 $s=e$，写 $d=2^ne$。对于 $\sigma\ge d$，取 $\ell=\max(0,\lfloor\sigma/d\rfloor-1)$，迭代 $\ell$ 次有
+\[
+G(\sigma)\le e^{-\ell}G(\sigma-\ell d)\le d^{-1}e^2e^{-\sigma/d}.
+\]
+因为剩余参数至少为 $d$，且 $\ell\ge\sigma/d-2$，后一个估计成立。再用 $\int_{C_0}|u-m_{C_0}(u)|\le\lambda(C_0)$。当 $0<\sigma<d$ 时，用 $\lambda(S)\le\lambda(C_0)$ 即足够。因此可取 $b=1/d$，$B=e^2$。
+
 ---

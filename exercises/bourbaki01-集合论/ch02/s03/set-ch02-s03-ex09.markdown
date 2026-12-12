@@ -4,4 +4,10 @@
 
 ## 解答
 
+$g\circ f$ 满射使 $g$ 满射，$h\circ g$ 单射使 $g$ 单射，所以 $g$ 双射。再写
+$$
+f=g^{-1}\circ(g\circ f),\qquad h=(h\circ g)\circ g^{-1},
+$$
+便得 $f,h$ 也为双射。
+
 ---

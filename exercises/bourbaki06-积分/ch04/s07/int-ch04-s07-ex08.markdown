@@ -32,4 +32,14 @@
 
 ## 解答
 
+**a)** 由习题 6(b)，$\{\mu(f):\mu\in\mathcal M_x^S\}$ 是以两个包络为端点的闭区间，所以 (ii) 等价于 (iii)。若 $f=g|S$ 且 $g$ 调和，则该区间退化为 $g(x)$，故 (i) 蕴含 (ii)。反之令 $g(x)$ 为两个包络的公共值。上包络的定义是连续函数的下包络，所以 $g$ 上半连续；下包络给出下半连续，所以 $g$ 连续。对 $s\in S$，可用 $\varepsilon_s$ 表示 $s$，故 $g(s)=f(s)$。对每个 $x$ 及任一 $\mu\in\mathcal M_x^S$，有 $\mu(g)=\mu(f)=g(x)$，由习题 6(c) 得 $g$ 调和。该解的唯一性也由该题的限制等距性给出。
+
+**b)** (i) 与 (ii) 由 a) 等价，且由连续函数分离 Radon 测度与 $\mathcal M_x^S$ 的非空性，(iii) 等价于对所有 $x,f$ 的 (iii) 条件，也即 (i)。若 $\mathcal H^c$ 格序，则由习题 6(c) 两者有相同的 $S$，再由习题 7(d)，每个 $s\in S$ 的点评价在 $\mathcal H^c$ 中都是格同态。因此 $\mathcal H^c|S$ 是含常数且分点的逐点子格，又为闭子空间，故由格型 Stone–Weierstrass 定理它等于 $C(S)$，即 (iv) 蕴含 (i)。
+
+若 (i) 成立，对 $u\in\mathcal E_{\mathcal H}$，令 $h_u$ 为 $u|S$ 的调和延拓。对每个 $x$ 取 $\mu\in\mathcal M_x^S$，由习题 6(g)，$h_u(x)=\mu(u)\le u(x)$。若 $h\le u$ 且 $h$ 调和，则 $h|S\le h_u|S$，由调和空间的限制反映次序得到 $h\le h_u$，故 (v)。若 (v) 成立，对任意 $h,k\in\mathcal H^c$，函数 $\min(h,k)$ 属于 $\mathcal E_{\mathcal H}$，其在 $\mathcal H^c$ 中的最大下界正是 $h,k$ 的格下确界。再取负值即可得到上确界，故 (iv)。
+
+**c)** 若 $x_i\to x$，由支于 $S$ 的概率测度空间的淡紧性，$\gamma_{x_i}$ 的每个淡聚点 $\rho$ 都是支于 $S$ 的概率测度。对每个 $h\in\mathcal H$，由连续性有 $\rho(h)=h(x)$，故 $\rho=\gamma_x$。因聚点唯一，网收敛，得到连续性。于是 $\{x:\gamma_x=\varepsilon_x\}$ 为闭集，由习题 6 的题首断言它恰为 $\operatorname{Ch}_{\mathcal H}(X)$，从而等于其闭包 $S$。
+
+**d)** 若每个 $f\in C(S)$ 都来自 $\mathcal H$，则限制给出等距保序且反映次序的同构 $\mathcal H\simeq C(S)$，所以 $\mathcal H$ 完备，因而在 $C(X)$ 中闭，并且格序。反之若它闭而格序，习题 7(d) 令其在 $S$ 上的像为逐点子格，格型 Stone–Weierstrass 定理使像稠密，等距性和完备性使像闭，故像就是 $C(S)$。
+
 ---

@@ -4,4 +4,6 @@
 
 ## 解答
 
+错误在于把 $f$ 在一个元素上的值同一个子集的像混在一起。即使 $A=\varnothing$，定义域仍是非空的单点集 $\{\varnothing\}$，而 $f(\varnothing)=\mathbb N$ 恰是这一个元素的值。恒为 $\varnothing$ 的是子集 $\varnothing\subset\{\varnothing\}$ 的像 $f\langle\varnothing\rangle$，其中没有任何元素可取值。原论证把 $f(\varnothing)$ 换成了 $f\langle\varnothing\rangle$。
+
 ---

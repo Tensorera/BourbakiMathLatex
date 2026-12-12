@@ -6,4 +6,6 @@
 
 ## 解答
 
+在整环 $A$ 中，$\operatorname{ht}(\mathfrak p)=1$ 意味着严格包含在 $\mathfrak p$ 内的素理想只有 $(0)$。所以取任意 $0\ne x\in\mathfrak p$，无较小素能包含 $x$，即 $\mathfrak p$ 是 $(x)$ 的极小素。于是 $V(\mathfrak p)$ 是 $V(x)$ 的一个闭不可约分支（不可约分支由极小素对应），且 $\dim V(\mathfrak p)=\dim(A/\mathfrak p)=1$。
+
 ---

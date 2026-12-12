@@ -10,4 +10,8 @@
 
 ## 解答
 
+令 $\rho$ 为 $T^m(V)\otimes T^n(V^*)$ 的自然表示。对 $x\in\mathfrak g$，其矩阵 Jordan 分量满足 $\rho(x_s)=\rho(x)_s,\ \rho(x_n)=\rho(x)_n$（第一章 §3 第 3 题）。右侧是 $\rho(x)$ 的多项式，所以保持 $W,W'$。由本节定理 1 推论 3，$e(\mathfrak g)$ 由这些分量生成，故 $W,W'$ 对其稳定。
+
+Jordan 分解与稳定子空间限制及商相容，因为一个交换的半单、幂零分解在限制和商上仍具同样性质。因此在 $W/W'$ 上，$\pi(x_s),\pi(x_n)$ 正是 $\pi(x)$ 的两个分量。再次用包络的生成描述，$\pi(e(\mathfrak g))=e(\pi(\mathfrak g))$。最后取 $m=n=1$，将混合张量空间识别为 $\operatorname{End}(V)$，取 $W=\mathfrak g,\ W'=0$。其作用为交换子，所得即为 $\operatorname{ad}(e(\mathfrak g))|_{\mathfrak g}$ 是 $\operatorname{ad}\mathfrak g$ 在 $\mathfrak{gl}(\mathfrak g)$ 中的可分解包络。
+
 ---

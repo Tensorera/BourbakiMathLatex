@@ -10,4 +10,11 @@ $$
 
 ## 解答
 
+对 $f\in C_c(B\times H)$，选代表 $(b,e)$ 计算轨道平均，即 $f^b(b)=\int_H f(b,\xi)\,d\beta(\xi)$。由提升测度定义及 Fubini，
+\[
+\lambda^\sharp(f)=\int_Bd\lambda(b)\int_Hf(b,\xi)\,d\beta(\xi)
+=(\lambda\otimes\beta)(f).
+\]
+两测度在全部紧支连续函数上相同，故相等。这对实、复测度也可分别按其线性分解处理。
+
 ---

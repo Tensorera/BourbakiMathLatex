@@ -30,4 +30,12 @@ $$
 
 ## 解答
 
+a) 多项式环是 Cohen–Macaulay 环，因而 \(n\) 个齐次正次数元为正则序列，当且仅当它们是齐次参数系，即商有限维，这给 (i)\(\Leftrightarrow\)(iii)。在代数闭包上，有限维的齐次商恰当零点集只有原点：此时由零点定理，各 \(X_i\) 的某个幂在理想中；反之若商有限维，高次齐次分量为零，同样各 \(X_i\) 幂为零。向域扩张保持维数有限性，给 (iii)\(\Leftrightarrow\)(iv)。
+
+若 \(S\) 在 \(R\) 上整，则由有限生成得 \(S\) 是有限 \(R\)-模，模去所有 \(Y_i\) 后得到有限维 \(K\)-空间。反过来，从有限维商取齐次基的代表，在 \(S\) 内按次数归纳：扣去同次数代表的 \(K\)-线性组合后，元素属于 \((Y_1,\ldots,Y_n)\)，其各系数次数更低，故代表生成 \(S\) 为有限 \(R\)-模，得到整性。这证明余下等价。整性还使两分式域超越次数相同，由 \(S\) 的超越次数 \(n\) 得 \(Y_i\) 代数无关。
+
+令 \(d_i=\deg Y_i,\ e_i=\deg X_i\)。正则序列的逐项乘法正合列给商 \(S/(Y)\) 的 Hilbert 级数 \(\prod(1-t^{d_i})/\prod(1-t^{e_i})\)。用上面选的齐次代表构成自由分次 \(R\)-模满射到 \(S\)。源的 Hilbert 级数为该商级数再乘 \(\prod(1-t^{d_i})^{-1}\)，恰等于 \(S\) 的，故满射在每次分量上同构。秩是商的维数，令 \(t\to1\) 即得 \(\prod d_i/\prod e_i\)。
+
+b) \(\operatorname{Frac}(S^G)=\operatorname{Frac}(S)^G\)：不变分式可乘分母的群范数使分子分母都不变。由有限群的域不动点定理，\([\operatorname{Frac}S:\operatorname{Frac}(S^G)]=|G|\)。a) 则给 \([\operatorname{Frac}S:\operatorname{Frac}R]=\prod d_i/\prod e_i\)。若 \(R=S^G\)，两数相同。若两数相同，\(\operatorname{Frac}R=\operatorname{Frac}(S^G)\)，且 \(S^G\) 在 \(R\) 上整；因多项式环 \(R\) 整闭，得到 \(S^G=R\)。
+
 ---

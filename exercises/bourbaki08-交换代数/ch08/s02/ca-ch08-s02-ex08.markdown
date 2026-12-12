@@ -6,4 +6,10 @@
 
 ## 解答
 
+$A[X]$ 以 $1,X,X^2,\ldots$ 为 $A$-模的基，故平坦且包含 $A$ 为直和项，所以忠实平坦。取 $A[X]$ 自身为见证模，得到 $A\to A[X]$ 满足 (PM)。对每个极大理想 $\mathfrak m$，有
+\[
+A[X]/\mathfrak m A[X]\simeq (A/\mathfrak m)[X],
+\]
+维数一。由第 7 题取 $\dim A=1$ 且 $\dim A[X]=3$ 的例子，令 $B=A[X]$，便有 $\dim B=3>1+1=\dim A+\inf_{\mathfrak m}\dim(B/\mathfrak m B)$。
+
 ---

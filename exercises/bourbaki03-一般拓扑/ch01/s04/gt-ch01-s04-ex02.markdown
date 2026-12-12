@@ -16,4 +16,6 @@ $$
 
 ## 解答
 
+写 $A(V)=\{y:\exists t\in V,\ (t,y)\in A\}$。由于 $x\in V$，$A(x)$ 包含于所有 $\overline{A(V)}$。反之若 $y$ 在交中，则每个含 $(x,y)$ 的基本邻域 $V\times W$ 都遇 $A$，因为 $W$ 既是 $y$ 的邻域又必遇 $A(V)$。故 $(x,y)\in\overline A=A$。取 $B=\mathbb R\times(0,1)$，任一 $x$ 处的右侧交为 $[0,1]$，而截面为 $(0,1)$。
+
 ---

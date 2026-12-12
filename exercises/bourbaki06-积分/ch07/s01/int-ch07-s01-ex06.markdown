@@ -4,4 +4,12 @@
 
 ## 解答
 
+令 $L=H\cap\varphi(H)$。它在两边都开，而两边紧，故各自的陪集数都有限。对左 Haar 测度 $\mu$，由各陪集等测度，
+\[
+\operatorname{mod}\varphi
+=\frac{\mu(\varphi(H))}{\mu(H)}
+=\frac{[\varphi(H):L]}{[H:L]}\in\mathbf Q_+^*.
+\]
+$\Delta_G$ 在紧子群 $H$ 上是到 $\mathbf R_+^*$ 的连续同态，故恒为 $1$。因此其核是包含开子群 $H$ 的子群，也开，因它是所含 $H$ 陪集的并。
+
 ---

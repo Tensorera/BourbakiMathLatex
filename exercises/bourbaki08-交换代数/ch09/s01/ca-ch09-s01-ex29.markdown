@@ -8,4 +8,11 @@ $\Phi_{pn}(\boldsymbol{a}) \equiv \Phi_n(\boldsymbol{a}^p) \bmod p^{w_p(pn)}\mat
 
 ## 解答
 
+把 $\Phi_{pn}(a)$ 按 $d\mid n$ 与 $d\nmid n$ 分组。前组是 $\sum_{d\mid n} d(a_d^p)^{n/d}=\Phi_n(a^p)$。余下的因子恰为 $d=p^w e$，$e\mid m$，故第二组是
+$$
+\sum_{e\mid m}p^w e\,a_{p^w e}^{m/e}
+=p^w\Phi_m(f_{p^w}(a)).
+$$
+这给第一项同余。模 $p$ 后，Frobenius 保求和，且 $d^p=d$，故 $\Phi_n(a^p)\equiv\Phi_n(a)^p\bmod pA$，得第二式。
+
 ---

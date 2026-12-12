@@ -18,4 +18,10 @@ $$
 
 ## 解答
 
+所求多项式是
+$$
+d(\lambda)=\prod_{\alpha>0}\frac{(\lambda+\rho)(H_\alpha)}{\rho(H_\alpha)}.
+$$
+占优整格点稠密，故唯一。用 Weyl 群置换全部逆根，正根乘积每经过一个单反射变号，故 $d(w\lambda-\rho)=\epsilon(w)d(\lambda-\rho)$。平方后不变，由 Harish–Chandra 同构存在唯一题述中心元。对秩一，令 $m=\lambda(H)$，则 $d(\lambda)^2=(m+1)^2$；§1 习题 1 的 $C$ 的标量是 $m(m+2)$，所以该元为 $C+1$。
+
 ---

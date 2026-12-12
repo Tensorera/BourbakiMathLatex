@@ -10,4 +10,15 @@
 
 ## 解答
 
+取 $\mathfrak m_A$ 的有限生成组 $\mathbf x$，用习题 7、8 的增广 Čech 复形 $\mathcal C_A(\mathbf x)$。
+
+**a)** 作为复形，有规范识别
+$$
+\mathcal C_A(\mathbf x)\otimes_A N
+\simeq \mathcal C_B(\rho(\mathbf x))\otimes_B N,
+$$
+因为逐项均是把相同乘法元在 $N$ 中倒置。$\rho(\mathbf x)$ 在 $B$ 中生成定义理想，其幂与 $\mathfrak m_B$ 的幂共尾。故两边的上同调分别计算 $H_A(N)$ 和 $H_B(N)$，同构自然且 $A$-线性。
+
+**b)** 由平坦性，$B\otimes_A H^i(\mathcal C_A(\mathbf x)\otimes_A M)$ 等于张量后复形的第 $i$ 上同调。而后者逐项正是 $\mathcal C_B(\rho(\mathbf x))\otimes_B(B\otimes_A M)$，其上同调为 $H_B^i(B\otimes_A M)$，得到自然 $B$-线性同构。
+
 ---

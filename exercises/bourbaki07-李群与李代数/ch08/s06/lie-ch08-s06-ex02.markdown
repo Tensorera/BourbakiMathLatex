@@ -10,4 +10,6 @@
 
 ## 解答
 
+$Z(\lambda)$ 和 $E(\lambda)$ 都由最高权向量经负单根向量的字生成。取权为 $\mu$ 的非零向量并按权分解，在展开中必有同权的一个非零字 $X_{-\alpha_n}\cdots X_{-\alpha_1}v_\lambda$。该字每一个从右边开始的中间结果都非零，权依次为 $\mu_i=\lambda-\alpha_1-\cdots-\alpha_i$。
+
 ---

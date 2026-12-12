@@ -8,4 +8,13 @@
 
 ## 解答
 
+若 $x\in\mathfrak n'$ 而 $y\in\mathfrak g$，对 $u\in E$ 有
+$$
+\operatorname{Tr}(\rho([y,x])u)
+=\operatorname{Tr}(\rho(x)[u,\rho(y)])=0,
+$$
+因为 $[u,\rho(y)]\in E$。故 $\mathfrak n'$ 是理想。取 $u=\rho(x)^{m-1}$，则 $\rho(x)$ 的所有正次迹都为零。特征零下 Newton 恒等式给出其特征多项式为 $T^{\dim V}$，所以 $\rho(x)$ 幂零，得到 $\mathfrak n'\subseteq\mathfrak n$。
+
+反过来，$\mathfrak n$ 在 $V$ 的任一简单 $\mathfrak g$-次商上仍由幂零算子作用，Engel 定理给出非零共同零空间。因 $\mathfrak n$ 是理想，共同零空间是 $\mathfrak g$-子模，于是该次商被 $\mathfrak n$ 消去。故在 $V$ 的一条组成列中，$\rho(x)$（$x\in\mathfrak n$）严格降低滤过，而任意 $u\in E$ 保持滤过。由此 $\rho(x)u$ 的迹为零，得反向包含。
+
 ---

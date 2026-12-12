@@ -4,4 +4,12 @@
 
 ## 解答
 
+取递降开集 $\Omega_n$，使 $\mu(\Omega_n)\to0$ 且 $f=0$ 于 $\bigcap_n\Omega_n$ 外。函数 $1_{\Omega_n}(x)h(x\xi)$ 非负下半连续，由下半连续函数的 Tonelli 公式及 $h^b=1$，
+\[
+\int^{*}1_{\Omega_n}(x)h(x\xi)\,d(\mu\otimes\beta)(x,\xi)
+=\int_{\Omega_n}\left(\int_H h(x\xi)\,d\beta(\xi)\right)d\mu(x)
+=\mu(\Omega_n).
+\]
+若用外积分定义，上式的上界已足够。令 $M=\bigcap_n\Omega_n$，则 $0\le1_M(x)h(x\xi)\le1_{\Omega_n}(x)h(x\xi)$ 对每个 $n$ 成立，故其外积分为零。因此 $\{(x,\xi):x\in M,\ h(x\xi)>0\}$ 是积测度零测，所求 $f(x)h(x\xi)$ 在此集外为零（约定 $0\cdot+\infty=0$），因而零测。
+
 ---

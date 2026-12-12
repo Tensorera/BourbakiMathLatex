@@ -8,4 +8,13 @@
 
 ## 解答
 
+**a)** 令 $d=\dim A$。重数的结合公式给出
+$$
+1=e(A)=\sum_{\substack{\mathfrak q\in\operatorname{Min}(A)\\ \dim A/\mathfrak q=d}}
+\ell_{A_{\mathfrak q}}(A_{\mathfrak q})\, e(A/\mathfrak q).
+$$
+每一项是正整数的乘积，因此指标恰有一个 $\mathfrak p$，且两个因子都等于 $1$。
+
+**b)** 等维性说明 $\mathfrak p$ 是唯一的极小素理想。又没有嵌入素理想，故 $\operatorname{Ass}_A(A)=\{\mathfrak p\}$，从而 $A\to A_{\mathfrak p}$ 单射（相关素理想的局部化检测）。由 a)，$A_{\mathfrak p}$ 长度为 $1$，所以是域。因此其子环 $A$ 为整环。
+
 ---

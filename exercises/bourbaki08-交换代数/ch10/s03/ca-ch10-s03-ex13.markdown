@@ -22,4 +22,12 @@ $$
 
 ## 解答
 
+**a)** (GM) 给 $\mathfrak m_A M\ne M$ 的深度 $\dim A$ 的模。用 §1 习题 6，得 $\ell\ge\dim A$。
+
+**b)** 若 $\operatorname{pd}M=\infty$ 无需证明。否则取长度 $d$ 的自由分解 $L$（局部情形下有限投射模自由），对逆像的任一极小素点 $\mathfrak q$ 用 $L\otimes_A B_\mathfrak q$。其零阶非零（在该点用剩余域和 $M$ 的有限生成性检验）。全部同调支撑只在闭点，因为在逆像以外，$L$ 在 $A$ 的相应素点上分解零模，故局部为分裂正合，任意基变换后仍正合。用 (GM) 在 $B_\mathfrak q$ 上和 a)，得 $\dim B_\mathfrak q\le d$。
+
+**c)** 设 $N\ne0$，令 $e=\dim(M\otimes_A N)$。在该张量模上取 $e$ 个参数 $y_1,\ldots,y_e$，置 $B=A/(\operatorname{Ann}N+(y_1,\ldots,y_e))$。$M$ 的支撑在 $\operatorname{Spec}B$ 中的逆像只剩闭点，按 b) 得 $\dim B\le\operatorname{pd}M$。另一方面模掉 $e$ 个元素最多降低 $e$ 维，故 $\dim B\ge\dim N-e$，合起来即所求。这也说明 $e=0$ 时应用 b) 的环应取 $A/\operatorname{Ann}N$。
+
+**d)** 指非零有限长度模。若有这种有限投射维数的模，按 c) 取 $N=A$，得 $\dim A\le\operatorname{pd}M=\operatorname{prof}A$，于是 $A$ Macaulay。反方向取极大正则序列的商，Koszul 分解给有限投射维数且余模有限长度。
+
 ---

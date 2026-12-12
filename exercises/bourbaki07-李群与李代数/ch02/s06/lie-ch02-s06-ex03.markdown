@@ -66,4 +66,29 @@ $$
 
 ## 解答
 
+**(a)** 取 $e^{-U}e^{U+tV}$ 中 $t$ 的一次项。由逐项展开指数，该项为
+$$
+e^{-U}\int_0^1 e^{(1-s)U}V e^{sU}\,ds
+=\int_0^1 e^{-sU}Ve^{sU}\,ds.
+$$
+这里积分是对形式系数逐项作有理多项式积分；第一式由 $\int_0^1(1-s)^a s^b ds=a!b!/(a+b+1)!$ 可直接核对。因为 $M(U,0)=0$，$e^{M(U,tV)}$ 的 $t$ 一次项就是 $M_1(U,V)$。再应用第 1 题的共轭公式并逐项积分，得到
+$M_1=\sum_{n\ge0}(-1)^n(\operatorname{ad}U)^n(V)/(n+1)!=f(\operatorname{ad}U)V$。
+
+**(b)** 乘 $e^U e^{M(U,V)}=e^{U+V}$，取对数给 $H(U,M(U,V))=U+V$。因 $M(U,0)=0$，在此式中比较 $V$ 次数一的项，只能由外部 $H_1$ 和内部 $M_1$ 给出，所以 $H_1(U,M_1(U,V))=V$。
+
+**(c)** $f$ 的常数项为 $1$。将 (b) 中的线性算子取逆，得 $H_1(U,V)=g(\operatorname{ad}U)V$。而 $g(T)=T/(1-e^{-T})=T+T/(e^T-1)$，后者以伯努利数展开，首项为
+$$
+g(T)=1+\frac T2+\frac{T^2}{12}-\frac{T^4}{720}+\frac{T^6}{30240}+\cdots.
+$$
+代入 $\operatorname{ad}U$ 便得到题中的全式及所列首项。
+
+**(d)** 第 2 题给出 $H(U,V)=e^{\operatorname{ad}U}H(V,U)$。右端关于 $U$ 一次的总和是 $H_1(V,U)+[U,V]$，因为 $H(V,0)=V$。用 (c)，一次括号合为 $\tfrac12[U,V]$，偶次项正为所列和。
+
+**(e)** 若 $X(U,V,W)$ 表示题给的关于 $W$ 一次项，则第一式的左边应写作 $X(U,V,H_1(V,W))$，保留中间变量 $V$。在结合式 $H(U,H(V,W))=H(H(U,V),W)$ 中取 $W$ 一次项，即得
+$$
+X(U,V,H_1(V,W))=H_1(H(U,V),W).
+$$
+由 (c) 将右边写为 $g(\operatorname{ad}H(U,V))W$，左边第三变量里的变换为 $g(\operatorname{ad}V)$。用逆算子 $f(\operatorname{ad}V)$ 代入 $W$，便得到
+$X(U,V,W)=g(\operatorname{ad}H(U,V))f(\operatorname{ad}V)W$。
+
 ---

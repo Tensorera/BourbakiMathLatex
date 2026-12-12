@@ -4,4 +4,11 @@
 
 ## 解答
 
+固定 $b$ 且 $\lambda_b\ne0$。类 $C(b)=p^{-1}(\{b\})$ 可测。对每个非负紧支集测试 $a$，分解的迭代公式给出
+$$
+\int_{C(b)} a\,d\mu=\int_B\!\int_{C(b)}a\,d\lambda_{b'}\,d\nu(b')
+=\nu(\{b\})\int_Ta\,d\lambda_b .
+$$
+最后一步因为不同纤维不交，且 $\lambda_{b'}$ 由其纤维承载；若单点质量为零，外层积分亦为零。因此 $\mathbf1_{C(b)}\mu=\nu(\{b\})\lambda_b$。例如取 $T=B=[0,1]$、$\mu=\nu$ 为 Lebesgue 测度、$p$ 为恒等映射、$\lambda_b=\varepsilon_b$，每个类的限制测度都为零。
+
 ---

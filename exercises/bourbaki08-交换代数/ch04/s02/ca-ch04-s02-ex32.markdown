@@ -12,4 +12,10 @@
 
 ## 解答
 
+**(a)** 在这类局部环中，任一真理想 $\mathfrak a$ 本身 $\mathfrak m$-准素；强 Lasker 性使它强准素（第 28 题）。若 $\mathfrak b\subseteq\mathfrak m$，第 30 题 (b) 的逆向断言不能满足 $\mathfrak a:\mathfrak b=\mathfrak a$，所以二者不同。特别，取 $\mathfrak a=0$ 可知 $\mathfrak m$ 有统一幂为零。
+
+**(b)** Noether 准素局部环的极大理想有限生成且由幂零元组成，故幂零。其幂滤过各层为剩余域上的有限维空间，所以环有有限长度，为 Artin 环。给定 $M,N$，$M_\mathfrak p/N_\mathfrak p$ 有限生成且被 $(\mathfrak pA_\mathfrak p)$ 的某个幂零化，因此是某个上述 Artin 商环上的有限长度模。每个 $M_i$ 是 $\mathfrak p$-准素的，故已关于 $\mathfrak p$ 饱和，局部化再收缩恢复它，严格下降不会消失。因此链长至多为 $M_\mathfrak p/N_\mathfrak p$ 的长度。
+
+**(c)** 交换 Artin 环只有有限个极大理想，且其 Jacobson 根幂零，所有素理想都是极大理想。取这些极大理想的一致足够高的幂，其积等于交且为零。中国剩余定理把 $A$ 写为相应局部商的有限直积，各商的极大理想幂零，正是所求准素环。
+
 ---

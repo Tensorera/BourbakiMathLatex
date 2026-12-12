@@ -12,4 +12,12 @@ $$
 
 ## 解答
 
+若 $M$ 自反，设 $by\in aM$，其中 $y\in M$。题设 $b:A/aA\to A/aA$ 单射，局部化仍单射。于每个高度一 $\mathfrak p$，$M_{\mathfrak p}$ 是自由模，故 $b$ 在 $M_{\mathfrak p}/aM_{\mathfrak p}$ 上也单射。因此 $y/a\in M_{\mathfrak p}$ 对所有这样的 $\mathfrak p$ 成立。自反性给出 $y/a\in M$，即 $y\in aM$。
+
+反之假设题中单射性质。取 $z\in\bigcap_{\operatorname{ht}\mathfrak p=1}M_{\mathfrak p}$，选 $0\ne a\in A$ 使 $x=az\in M$，考虑
+$$
+I=\{b\in A:bx\in aM\}.
+$$
+对每个高度一 $\mathfrak p$，由 $z\in M_{\mathfrak p}$ 得到某个 $s\notin\mathfrak p$ 使 $sz\in M$，因此 $I\not\subseteq\mathfrak p$。$A$ 正规且 Noether，$A/aA$ 的伴随素理想全为高度一，且数量有限（§1 第 4 段命题 8）。由有限素理想回避，可选 $b\in I$ 不在任何这些伴随素理想中，故它在 $A/aA$ 上作用单射。应用题设知 $x\in aM$，故 $z\in M$。所以 $M$ 等于其高度一局部格之交，也就是自反。
+
 ---

@@ -18,4 +18,8 @@ $$
 
 ## 解答
 
+选指标集 $I$ 大小为 $\mathfrak a$。把大小同为 $\mathfrak a$ 的 $\mathfrak F\times I$ 按 $\mathfrak a$ 的初始序数枚举。在遇到 $(A,i)$ 时，从 $A$ 取一个此前未用点 $x_{A,i}$。每阶段已用点小于 $\mathfrak a$，而 $|A|=\mathfrak a$，所以可取，无需正则性。令 $B_i^0=\{x_{A,i}:A\in\mathfrak F\}$。它们两两不交，大小均为 $\mathfrak a$，每个 $A$ 都与每块相交。将尚未选中的点悉数并入一固定块，其大小仍为 $\mathfrak a$，得到所求划分。
+
+题示试图令每个 $g(\xi)$ 同时属于 $f(\xi)$ 并使 $g$ 满射到 $E$，这在 $\bigcup\mathfrak F\ne E$ 时不可行；上述最后补入剩余点消除了这一额外要求。
+
 ---

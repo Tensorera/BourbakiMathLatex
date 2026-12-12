@@ -14,4 +14,13 @@ $$
 
 ## 解答
 
+**(a)** 取二阶 $K$-代数 $R=K[t]/(t^2-1)$。括号 $[x\otimes r,y\otimes s]=[x,y]\otimes rs$ 在 $\mathfrak a\otimes_K R$ 上定义李代数，把 $(x_1,x_2)$ 对应于 $x_1\otimes1+x_2\otimes t$ 即得题设括号。题中的扩张是秩二的代数扩张。$e_\pm=(1\pm t)/2$ 是和为 $1$ 的正交幂等元，$R=Ke_+\oplus Ke_-$。因此 $\mathfrak a\otimes R$ 是两个相互对易的理想的直和，映射 $x\mapsto x\otimes e_\pm$ 就是所求同构。
+
+**(b)** 有复李代数同构
+$$
+\mathfrak b_{\mathbb C}\cong\mathfrak a\otimes_{\mathbb R}
+     (\mathbb C\otimes_{\mathbb R}\mathbb C),
+$$
+其中复标量作用于最后一个因子。令 $k=i\otimes i$，则 $k^2=1$，且 $1\otimes1,k$ 构成该系数代数的复基。故它同构于 $\mathbb C[t]/(t^2-1)$；对 $\mathfrak a_{\mathbb C}$ 应用（a）的第一步便得到 $(\mathfrak a_{\mathbb C})'$。
+
 ---

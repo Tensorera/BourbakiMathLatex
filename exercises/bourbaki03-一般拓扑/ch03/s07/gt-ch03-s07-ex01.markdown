@@ -8,4 +8,17 @@ c) 利用 b) 与 c)，构造一个例子：带算子空间 $(\mathbf{X}_{\alpha}
 
 ## 解答
 
+**(a)** 取约化映射 \(\mathbf Z_p\to\prod_{n\ge1}\mathbf Z/p^n\mathbf Z\)。各坐标相容，且核为 \(\bigcap_n p^n\mathbf Z_p=0\)。对于任意相容剩余类，其在 \(\mathbf Z_p\) 中的原像是递减的非空闭陪集，由紧性有公共点，故该映射满至逆极限。它是紧空间到豪斯多夫空间的连续双射，从而是拓扑环同构。
+
+**(b)** 每一级 \(\mathbf Z\) 按约化平移传递作用于有限 \(X_n\)，轨道就是 \(X_n\)，故轨道逆极限为 \(\mathbf Z_p\)。另一方面，恒等连接映射使 \(G=\mathbf Z_{\mathrm{disc}}\)，它在 \(\mathbf Z_p\) 中的轨道是 \(x+\mathbf Z\)，稠密且真，故不紧，也不同胚于紧的轨道逆极限。这里真性可由 \(\mathbf Z_p\) 的每个 \(p\) 进数字序列给出不同整数看出，\(\mathbf Z_p\) 不可数。各级商 \(X_n/G_n\) 是单点，\(X/G\) 则有多个点，故典范映射不单射。
+
+**(c)** （题面并入 (b) 末尾。）平移作用的稳定子群为 \(\{0\}\)。此时 \(X=\mathbf Z_{\mathrm{disc}}\)，而 \(G=\bigcap_n p^n\mathbf Z=\{0\}\)，故极限作用的轨道也是单点。各级商是 \(\mathbf Z/p^n\mathbf Z\)，典范映射是 \(\mathbf Z\hookrightarrow\mathbf Z_p\)，并不满。
+
+**(d)** （题面末字母重复。）逐层取 (b) 与 (c) 的群和空间的直积，作逐坐标作用及连接映射。极限以及逐层轨道空间都分别为相应直积。典范映射是
+\[
+ (\mathbf Z_p/\mathbf Z)\times\mathbf Z\longrightarrow \{*\}\times\mathbf Z_p,\qquad
+ ([x],z)\longmapsto(*,z).
+\]
+第一因子有多点，第二坐标像为真子集，故该映射既不单射也不满。
+
 ---

@@ -6,4 +6,13 @@
 
 ## 解答
 
+**a)** 取 $a\in\operatorname{int}A$。任给 $x\in\overline A$ 和 $0\le t<1$，有 $(1-t)a+t x\in\operatorname{int}A$：若 $x_j\in A$ 趋于 $x$，则该点可表示成 $t x_j$ 与取自 $a$ 附近某个开邻域之点的凸组合，并且系数 $1-t>0$，故属于 $A$ 的一个开子集。因此 $\overline{\operatorname{int}A}=\overline A$，闭集 $\partial A$ 无内点。
+
+**b)** 取 $a\in H\cap\operatorname{int}A$ 为原点。闭凸邻域 $A$ 的 Minkowski 泛函 $p$ 连续（由子线性和在零邻域有界），且 $\partial A=\{p=1\}$。给定 $x\in H\cap\partial A$，取 $v\notin H$。对足够小的非零 $t$，$p(x+tv)>0$，并且
+$$
+(x+tv)/p(x+tv)\in\partial A\setminus H,\qquad
+(x+tv)/p(x+tv)\longrightarrow x.
+$$
+故 $H\cap\partial A$ 在 $\partial A$ 中无内点；它相对闭，故无处稠密。
+
 ---

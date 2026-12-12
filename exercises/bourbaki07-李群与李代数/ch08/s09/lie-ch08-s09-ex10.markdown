@@ -24,4 +24,17 @@ $$
 
 ## 解答
 
+**a)** 在图版的编号 $\alpha_1$ 长、$\alpha_2$ 短下，令 $P(x,y)=P(x\alpha_1+y\alpha_2)$。取 $\alpha_1+\alpha_2,\alpha_1+2\alpha_2$ 的次数为 $a,b$，余下次数唯一确定，因此
+$$
+P(x,y)=\sum_{b=0}^{\min(x,\lfloor y/2\rfloor)}
+       \big(1+\min(x-b,y-2b)\big)
+$$
+（负坐标时取零）。题中第一、第二等式的右侧分别只给出了 $n=0$ 的值；例如 $n=1,p=2$ 时，左值分别为 $8,5$，右值为 $6,4$。第三等式成立：取 $x=n+p,y=n+2p$，在 $b=p$ 处分段，所得
+$$
+\sum_{b=0}^p(1+n+p-b)+\sum_{j=1}^{\lfloor n/2\rfloor}(1+n-2j)
+= \lfloor n^2/4\rfloor+n+1+np+p(p+3)/2.
+$$
+
+**b)** $\lambda(H_{\alpha_1})=n,\lambda(H_{\alpha_2})=2p$。Kostant 公式中，$s_1$ 给坐标 $(p-1,n+2p)$，计数 $p(p+1)/2$；$s_2$ 给 $(n+p,n-1)$，计数 $\lfloor(n+1)^2/4\rfloor$。前者仅由 $a+b\le p-1$ 约束，后者仅由 $a+2b\le n-1$ 约束，零边界也包括在内。$s_1s_2$ 与 $s_2s_1$ 分别给负坐标 $-p-2,-n-3$；再沿约化字加反射时，从 $w(\lambda+\rho)-\rho$ 减去正的单根倍数，所以其余长元也不贡献。用 a) 的第三式减两项，化简为 $\lfloor n/2\rfloor+1+np+p$。
+
 ---

@@ -40,4 +40,35 @@ $k)$ 设 $\hat{\mathbf{E}}$ 是由形如 $x = \sum_{\alpha \in \mathbf{M}^n}\mat
 
 ## 解答
 
+把 $M$ 按加法幺半群的用法取为 $\mathbf Z[1/p]_{\ge0}$，含 $0$。记 $R=W(k)$、$d(\alpha)=\log_p\operatorname{den}(\alpha)$、$v=v_p$。各项独立，$E$ 的条件是每个单项式的系数 $c_\alpha$ 满足 $v(c_\alpha)\ge d(\alpha)$。对任意 $i\ge0$，由 $V^i=p^iF^{-i}$，有统一公式
+$$
+V^iE=\left\{\sum c_\alpha T^\alpha:\text{有限支撑且 }v(c_\alpha)\ge\max\{d(\alpha),i\}\right\}.
+$$
+这是因为 $d(p^i\alpha)=\max\{d(\alpha)-i,0\}$，$F$ 在系数上保赋值。
+
+**a)** $d(\alpha+\beta)\le\max\{d(\alpha),d(\beta)\}$，故 $E$ 乘法稳定，亦含 $B$。乘指数 $p$ 只会降低 $d$，故 $F(E)\subseteq E$；上式给 $V(E)\subseteq E$。
+
+**b)** $E$ 显然是 $R$-模，且 $V^iB\subset E$。每个合法单项式 $c_\alpha T^\alpha$ 属于 $V^{d(\alpha)}B$，因为可先除 $p^{d(\alpha)}$ 后施 $F^{d(\alpha)}$，所得指数为整数。故 $E=\sum_i V^iB$。
+
+**c)、d)** 由统一公式，各 $V^iE$ 交为零；对整数指数 $d=0$，其系数条件就是 $p^i$ 整除，所以 $B\cap V^iE=p^iB$。
+
+**e)** 非整数指数的系数自动被 $p$ 整除，故约化像就是 $A$。统一公式在 $i=1$ 时说明核为 $VE$，给题示同构。
+
+**f)** $V^r$ 是加法单射且把 $VE$ 送到 $V^{r+1}E$，所以给 $E/VE$ 到第 $r$ 次商的加法同构。由公式 $bV^r(e)=V^r(F^r(b)e)$ 及 $\rho(F(b))=\rho(b)^p$，该映射相对于 Frobenius 扭转的标量结构线性，正是所要求的同构。$VE$ 零化该过滤商，可从系数统一公式或上式读出。
+
+**g)** $R\to W(\overline A)$ 是系数结构映射，Teichmüller 代表保持单项式的乘积，故给唯一的幺半群代数同态。它与 $F$ 交换，因为两侧对系数作用为同一 Frobenius，且对每个单项式都是提升其 $p$ 次幂。$\overline A$ 完满（对系数及指数都可取 $p$ 次根），所以 $V_{\overline A}=pF_{\overline A}^{-1}$，在定义域也有同一公式，于是与 $V$ 交换。
+
+**h)** $W(A)\hookrightarrow W(\overline A)$，且 $\sigma(B)$ 在 $W(A)$ 中。用 b) 和 $V$ 的交换式得 $\sigma(E)\subseteq W(A)$。任一如题的映射在 $B$ 上被各生成元值确定，又在 $V^iB$ 上被 $V$ 的交换式确定，故唯一。
+
+**i)** 这里应为 $E/V^rE\simeq W_r(A)$，分母遗漏的幂在法文原页 AC IX.50 为 $V^rE$。在零次商映射是 e)；第 $i$ 次商的映射根据 f) 及习题 13，都是 $a\mapsto a$（两端同为扭转的 $A$）。在有限滤链的短正合列上逐次归纳，得每个截断的同构。若 $\widetilde\sigma(e)=0$，则 $e$ 在所有 $V^rE$ 中，由 c) 即 $e=0$。
+
+**j)** 这里的 $p$ 进拓扑是由系数赋值给的 Gauss 拓扑，零邻域为 $p^r\overline B$，因为在 $C$ 中 $p$ 本身可逆。$C$ 以单项式为基，Gauss 范数是有限系数范数的最大值。坐标取值是连续的，故任一 Cauchy 网逐坐标在完备域 $K$ 中取极限；对任意 $r$，在误差 $p^r\overline B$ 内有有限支撑近似，故除有限多个系数外皆有赋值至少 $r$。反过来有此性质的族可用有限和按同一范数近似，坐标唯一。
+
+**k)** 上式表明 $E$ 的 $V$ 过滤是 Gauss 拓扑的诱导过滤。$\widehat C$ 中满足系数逐项被 $p^{d(\alpha)}$ 整除的点构成闭集，且有限和逼近表明它正是 $E$ 的闭包，亦即 $\widehat E$。由 i) 的相容截断同构，
+$$
+\widehat E=\varprojlim_r E/V^rE
+  \simeq\varprojlim_r W_r(A)=W(A),
+$$
+所得环同构延拓 $\widetilde\sigma$。
+
 ---

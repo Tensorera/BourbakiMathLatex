@@ -4,4 +4,11 @@
 
 ## 解答
 
+由于 $f(x)\ne0$，用乘法公式及正实平方根的链式法则得到
+$$
+(|f|)'_d(x)=\frac{\operatorname{Re}(\overline{f(x)}\, f'_d(x))}{|f(x)|}
+=|f(x)|\,\operatorname{Re}\bigl(f'_d(x)/f(x)\bigr).
+$$
+故条件等价于 $|f|$ 的右导数处处非负。对连续实函数，本节单调性定理说明这与递增等价。
+
 ---

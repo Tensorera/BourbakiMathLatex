@@ -8,4 +8,6 @@
 
 ## 解答
 
+令 $H=\operatorname{diag}(1,-1,0)$，则 $\mathfrak a=kH$。对标准矩阵单位，$[H,E_{ij}]=(H_{ii}-H_{jj})E_{ij}$。因此 $\operatorname{ad}H$ 可对角化，限制表示半单，$\mathfrak a$ 在 $\mathfrak g$ 中约化。因为三对角项互异，中心化 $H$ 的迹零矩阵恰是迹零对角矩阵，即 $\mathfrak m$。又 $\mathfrak m$ 包含 $H$，故其中心化子包含在 $\mathfrak m$ 中；$\mathfrak m$ 自身交换，得相等。它二维，故不同于一维的 $\mathfrak a$。
+
 ---

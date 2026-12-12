@@ -4,4 +4,8 @@
 
 ## 解答
 
+令 $A=f(G)$、$N=\ker g$。若 $N\subset A$，则 $A$ 对 $G'\to G'/N$ 的商关系饱和。$g$ 对 $g(G')$ 为开映射，故其限制 $A\to g(A)$ 仍开：每个相对开集写为 $U\cap A$，且 $g(U\cap A)=g(U)\cap g(A)$，因为同一纤维在遇到 $A$ 时完全在其中。$f$ 对 $A$ 也开，故合成对其像开，即是严格态射。
+
+反例取 $G=\theta\mathbb Z$、$G'=\mathbb R$、$G''=\mathbb R/\mathbb Z$，其中 $\theta$ 无理，$f$ 为诱导拓扑下的包含，$g$ 为商映射，均严格。$f$ 单射而 $\theta\mathbb Z$ 不包含 $\mathbb Z$。合成将离散群单射到圆周的一个稠密非离散子群，故不是严格态射。
+
 ---

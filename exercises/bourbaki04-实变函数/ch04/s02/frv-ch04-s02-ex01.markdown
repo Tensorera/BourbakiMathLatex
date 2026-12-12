@@ -4,4 +4,11 @@
 
 ## 解答
 
+在紧区间 $K$ 上，记长度为 $L$，且对靠近 $\xi_0$ 的 $\xi$ 取 $M$ 一致控制 $\|A(\cdot,\xi)\|$ 与 $\|A(\cdot,\xi_0)\|$。积分方程与 Grönwall 给 $\|C_\xi(t,s)\|\le e^{M|t-s|}$。相减，或对 $v\mapsto C_\xi(t,v)C_{\xi_0}(v,s)$ 分段积分，得到
+$$
+C_\xi(t,s)-C_{\xi_0}(t,s)
+=\int_s^t C_\xi(t,v)(A(v,\xi)-A(v,\xi_0))C_{\xi_0}(v,s)\,dv .
+$$
+无论 $s,t$ 的先后，范数均至多 $L e^{ML}\sup_{v\in K}\|A(v,\xi)-A(v,\xi_0)\|$。右侧趋零，且与 $s,t$ 的选择无关。
+
 ---

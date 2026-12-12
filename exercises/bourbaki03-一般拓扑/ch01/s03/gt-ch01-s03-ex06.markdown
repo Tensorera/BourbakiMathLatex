@@ -4,4 +4,6 @@
 
 ## 解答
 
+局部闭等价于在自身闭包中开，故其在 $\overline A$ 中的边界为 $F=\overline A\setminus A$，它在闭子空间 $\overline A$ 中闭，故在 $X$ 中闭。对任一含 $A$ 的开集 $U$，$A$ 在 $U$ 中的闭包为 $U\cap\overline A$，所以它在 $U$ 中闭等价于 $U\cap F=\varnothing$。最大者正是 $X\setminus F$。
+
 ---

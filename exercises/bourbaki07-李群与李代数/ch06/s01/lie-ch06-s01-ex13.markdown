@@ -8,4 +8,10 @@
 
 ## 解答
 
+由内积识别余根为 \(2\alpha/\|\alpha\|^2\)，于是
+\[
+\alpha^\vee=\sum_i c_i\frac{\|\alpha_i\|^2}{\|\alpha\|^2}\alpha_i^\vee .
+\]
+\((\alpha_i^\vee)\) 是对偶根系的简单基，根在简单基下的系数为整数，所以所给数全为整数。
+
 ---

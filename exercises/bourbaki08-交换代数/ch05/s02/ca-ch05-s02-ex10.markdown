@@ -8,4 +8,12 @@
 
 ## 解答
 
+**(a)** 模 $\mathfrak p'$ 相当于置 $Y=2X$，故 $A'/\mathfrak p'=\mathbb Z[x]$，而 $A/\mathfrak p=\mathbb Z[x^2,2x]$。后者有表示
+$$
+\mathbb Z[U,V]/(V^2-4U),\qquad U\mapsto x^2,\quad V\mapsto2x .
+$$
+确实按 $V$ 首一除法后，$P(x^2)+2xQ(x^2)$ 的奇偶次项不能互相抵消，因此映射单射。对 $\mathbb F_2$ 张量后，后环有非零幂零元 $\bar V$，前环 $\mathbb F_2[x]$ 约化，故原环不同构。$\sigma$ 把 $Y-2X$ 的理想送到不同的 $Y+2X$ 的理想，分解群确为单位群。
+
+**(b)** 模 $\mathfrak p'$ 后 $A'/\mathfrak p'=K[x]$，而 $A/\mathfrak p=K[x^2,x^3]$。后者非整闭：$x=x^3/x^2$ 在分式域中，整于该环但不属于它。故它不能同构于整闭的 $K[x]$。另 $\sigma$ 把 $X^3-Y$ 的理想送到 $X^3+Y$ 的理想，因特征非二而不同，所以分解群仍平凡。
+
 ---

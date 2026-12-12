@@ -6,4 +6,8 @@
 
 ## 解答
 
+取正向极限于各短正合列 $0\to\mathfrak m_\lambda\to A_\lambda\to K_\lambda\to0$，由有向极限正合，得到 $0\to\mathfrak m\to A\to K\to0$。局部同态在剩余域之间给出保单位的单射，故 $K$ 是这些域的有向并（按典范识别），仍为域。因此 $\mathfrak m$ 极大。若 $a\in A$ 不在 $\mathfrak m$，取某 $A_\lambda$ 中的代表 $a_\lambda$；其剩余类非零，故 $a_\lambda$ 是单位，$a$ 亦是。故 $\mathfrak m$ 唯一，$A$ 局部。
+
+若给定极大理想沿各映射扩张，固定 $\lambda$。任意 $\mathfrak m$ 中的类来自某个 $\mathfrak m_\nu$，取共同上界 $\mu$，其像属于 $\mathfrak m_\mu=A_\mu f_{\mu\lambda}(\mathfrak m_\lambda)$，故在极限中属于 $A\mathfrak m_\lambda$。反向由 $\mathfrak m$ 的理想性得出。
+
 ---

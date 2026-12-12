@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $N=E/F$，带商拓扑亦即 $\mathfrak m$-进拓扑。$F$ 闭等价于 $N$ 分离。Krull 交公式表明 $\bigcap_n\mathfrak m^nN$ 是被某个 $1-t$（$t\in\mathfrak m$）消去的元素所成的子模。因此分离性等价于每个 $1-t$ 在 $N$ 上单射。由第 1 目命题 2 的倍乘判据，这等价于对每个 $\mathfrak p\in\operatorname{Ass}(N)$，均有 $(1+\mathfrak m)\cap\mathfrak p=\varnothing$。后者正等价于 $\mathfrak p+\mathfrak m\ne A$。
+
 ---

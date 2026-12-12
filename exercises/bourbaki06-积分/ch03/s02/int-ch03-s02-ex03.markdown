@@ -4,4 +4,6 @@
 
 ## 解答
 
+有界离散测度 $\nu$ 的变差集中在至多可数的原子集 $D$。Lebesgue 测度 $\lambda$ 在 $D$ 上为零而在补集有质量 $1$，所以 $\lambda$ 与 $|\nu|$ 互相奇异。因此 $|\lambda-\nu|=\lambda+|\nu|$，得到 $\|\lambda-\nu\|=1+\|\nu\|\ge1$。
+
 ---

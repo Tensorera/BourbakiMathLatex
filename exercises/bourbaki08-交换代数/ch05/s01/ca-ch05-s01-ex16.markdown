@@ -6,4 +6,6 @@
 
 ## 解答
 
+对每个 $g\in\mathfrak f$ 有 $gB\subset A$，故局部化后 $A_g\to B_g$ 是同构：它仍单射，而每个 $b/g^n$ 可以写成 $(gb)/g^{n+1}$。在谱上这给出 $D_B(g)\to D_A(g)$ 的同胚。各 $D_A(g)$ 覆盖 $U=\operatorname{Spec}A\setminus V(\mathfrak f)$，且 $u^{-1}(D_A(g))=D_B(g)$，这些同胚都是同一个映射的限制，因而粘成 $u^{-1}(U)\simeq U$。
+
 ---

@@ -6,4 +6,6 @@
 
 ## 解答
 
+取互异的 $\lambda_n\in K$，令 $\mathfrak p_n=(X+\lambda_nY)$，并设 $S=A\setminus\bigcup_n\mathfrak p_n$。因各 $\mathfrak p_n$ 素，$S$ 为乘性集。将 $X=-\lambda_nY$ 代入得 $A/\mathfrak p_n\simeq K[[Y]]$，故含 $\mathfrak p_n$ 的更大素理想只有 $\mathfrak m=(X,Y)$。但 $Y$ 不在任何 $\mathfrak p_n$ 内，所以 $\mathfrak m$ 与 $S$ 相交。因而每个 $\mathfrak p_n$ 的扩张都是 $S^{-1}A$ 的极大理想，且按局部化的素理想对应彼此不同。极大理想有无穷多个，故不半局部。
+
 ---

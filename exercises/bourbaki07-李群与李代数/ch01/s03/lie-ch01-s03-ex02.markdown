@@ -6,4 +6,10 @@
 
 ## 解答
 
+在 $Q$ 上，给定作用为
+$$
+(\sigma(x)f)(a,b)=\rho(x)f(a,b)-f(\rho(x)a,b)-f(a,\rho(x)b).
+$$
+因此 $f$ 被所有 $\sigma(x)$ 消去，恰好等价于每个 $\rho(x)$ 对乘法 $a\cdot b=f(a,b)$ 满足 Leibniz 法则。
+
 ---

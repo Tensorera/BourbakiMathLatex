@@ -12,4 +12,10 @@ $$
 
 ## 解答
 
+以 $d\nu=g\,d\mu/\int g\,d\mu$ 定义概率测度。它与 $\mu$ 在 $\{g>0\}$ 上有相同的零集，因为 $\{g>0\}$ 是 $\{g\ge1/n\}$ 的可数并。函数 $\mathbf f$ 关于 $\nu$ 可积，重心为 $\mathbf c$。任取一个支撑超平面 $H=\{\ell=\ell(\mathbf c)\}$，将连续实线性泛函 $\ell$ 的符号选成使 $\ell-\ell(\mathbf c)\ge0$ 于 $D$。这一非负函数与 $\mathbf f$ 复合后积分为零，故 $\mathbf f(x)\in H$ 对 $\nu$ 几乎所有 $x$ 成立。
+
+由可积函数的 Lusin 性质，有一列紧集，其并为 $\nu$ 全测度，$\mathbf f$ 在每个紧集上连续。这些紧集的像是可分的紧度量空间，因此在一个可分的闭子空间 $F_0$ 中包含 $\mathbf f$ 的几乎处处值。（也可取逼近 $\mathbf f$ 的一列简单函数的值所生成的闭子空间。）在第二可数的 $F_0$ 内，开集 $F_0\setminus V$ 是各 $F_0\setminus H$ 的并，可抽出一个可数子覆盖。对所选支撑超平面的可数族合并上段零集，即得 $\mathbf f\in V\cap D$ 几乎处处。
+
+在有限维情形，置 $D_0=D$，并在 $\mathbf c$ 不属于 $D_i$ 的相对内部时，于 $\operatorname{aff}(D_i)$ 内取 $D_i$ 在 $\mathbf c$ 处的支撑超平面，令 $D_{i+1}$ 为它与 $D_i$ 的交。$D_{i+1}$ 是 $D_i$ 的闭面，维数严格下降；上面的非负积分论证逐步给出 $\mathbf f\in D_{i+1}$ 几乎处处。有限步后抵达 $\mathbf c$ 在其相对内部的一个面 $D_m$。任何含 $\mathbf c$ 的 $D$ 的面必含 $D_m$，因为对 $y\in D_m\setminus\{\mathbf c\}$，可把 $[y,\mathbf c]$ 在 $D_m$ 内稍过 $\mathbf c$ 延长，而面包含以 $\mathbf c$ 为内点之线段的两端。又因面的传递性，$D_m$ 自己是 $D$ 的面，故 $D_m=A$。
+
 ---

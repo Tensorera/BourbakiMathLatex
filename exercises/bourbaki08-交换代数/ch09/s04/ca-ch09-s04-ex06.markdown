@@ -10,4 +10,12 @@
 
 ## 解答
 
+**a)** Noether 模有限生成。取 $M$ 的生成元 $m_1,\ldots,m_r$，则 $a\mapsto(am_1,\ldots,am_r)$ 是 $A\hookrightarrow M^r$ 的单射，因为 $M$ 忠实。因此 $A$ 作为模 Noether。
+
+**b)** 假设 $M$ 不是 Noether 模。由题设的升链条件，可在所有使 $M/\mathfrak aM$ 非 Noether 的子模 $\mathfrak aM$ 中取一个极大者。换成该商，同时把环商掉其零化子，可假定 $M$ 仍忠实且非 Noether，而对任何非零理想 $\mathfrak b$，$M/\mathfrak bM$ 为 Noether 模。
+
+再在使 $M/N$ 忠实的子模 $N$ 中取极大者。这样的子模链的并仍满足条件，因为若 $aM$ 包含于并，则 $aM$ 有限生成，已包含在链的某一项中，于是 $a=0$。故可用 Zorn 引理。商 $M/N$ 仍非 Noether，否则 a) 使 $A$ Noether，迫使原 $M$ Noether。替换为此商后，对非零理想 $\mathfrak b$ 的上述性质仍成立。现在每个非零子模 $N'$ 都使 $M/N'$ 不忠实，故存在 $a\ne0$ 满足 $aM\subset N'$，于是 $M/N'$ 是 Noether 模。任何子模升链从首个非零项之后可在其 Noether 商模中检验，必稳定。这与假设矛盾。
+
+**c)** 对忠实有限 $A$-模 $M=B$，所有 $\mathfrak aB$ 都是 $B$ 的理想，故其升链稳定。由 b) 得 $A$ Noether。
+
 ---

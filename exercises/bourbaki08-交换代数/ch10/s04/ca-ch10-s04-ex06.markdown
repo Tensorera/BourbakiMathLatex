@@ -6,4 +6,8 @@
 
 ## 解答
 
+两组极大割序列在正则局部环中都是长 $n$ 的正则序列，故 Koszul 复形给 $\operatorname{Ext}^n(A/\mathfrak x,A)\simeq A/\mathfrak x$ 与 $\operatorname{Ext}^n(A/\mathfrak y,A)\simeq A/\mathfrak y$（用给出的有序生成元确定顶基）。由 $A/\mathfrak y\twoheadrightarrow A/\mathfrak x$ 的核为有限长度，且对有限长度模的 $\operatorname{Ext}^i(-,A)$ 在 $i<n$ 消失，Ext 长列给所述单射。
+
+矩阵 $a$ 在生成元上给 $K(\mathbf y)\to K(\mathbf x)$ 的链映射，取各外幂得各次映射，顶次为乘 $\det a$。对偶后它就是上述规范 Ext 映射，故 $\det a\bmod\mathfrak y$ 是规范映射在 $1$ 上的像，与 $a$ 无关。因映射单射，其零化子恰为 $\mathfrak x/\mathfrak y$，特别该类非零。
+
 ---

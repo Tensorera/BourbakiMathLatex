@@ -4,4 +4,6 @@
 
 ## 解答
 
+线性显然。给定 $F_2$ 的零邻域 $V$，取 $F_1$ 的零邻域 $W$ 使 $f(W)\subset V$。对任一 $B\in\mathfrak S$，若 $u(B)\subset W$，则 $(f\circ u)(B)\subset V$。对有限多个控制条件取交，即得连续性。
+
 ---

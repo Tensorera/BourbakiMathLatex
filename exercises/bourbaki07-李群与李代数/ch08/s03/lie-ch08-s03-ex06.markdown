@@ -10,4 +10,6 @@
 
 ## 解答
 
+先到代数闭包。$\mathfrak h$ 同时为大代数的 Cartan，可把 $\mathfrak b$ 写成 $\mathfrak h+\sum_{\alpha\in R_+}\mathfrak a^\alpha$。任何包含 $\mathfrak h$ 的 Borel 都对应一个正根系 $P$；与 $\mathfrak b$ 的交为 Cartan 等价于 $P\cap R_+=\varnothing$，故必为 $P=-R_+$，且它确实满足条件。因 $\mathfrak h,\mathfrak b$ 定义在 $k$，这一唯一相反 Borel 在 Galois 作用下不变，故下降。唯一性也由扩域后立得。
+
 ---

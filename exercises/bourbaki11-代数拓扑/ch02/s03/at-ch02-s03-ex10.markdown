@@ -16,4 +16,10 @@
 
 ## 解答
 
+以 $fg$ 表示定义的 $m(f,g)$，用 (i) 作左右消去。
+
+**a)** 按 (ii) 对 $f,\bar f,f$ 结合，得 $f(\bar f f)=(f\bar f)f=o(f)f=f=ft(f)$，消去左边的 $f$ 得 $\bar f f=t(f)$。对 $o(f),f,\bar f$ 结合得 $o(f)^2=o(f)$，对 $\bar f,f,t(f)$ 同理得 $t(f)^2=t(f)$。对 $\bar f,f,\bar f$ 结合得 $\bar f o(f)=t(f)\bar f$，两边有定义。再计算 $f(\bar f o(f))=(f\bar f)o(f)=o(f)=f\bar f$，由消去得 $\bar f o(f)=\bar f$，从而 $t(f)\bar f=\bar f$。按单位的唯一性，$o(\bar f)=t(f)$、$t(\bar f)=o(f)$。$\bar f f=o(\bar f)$ 于是用左消去给 $\overline{\bar f}=f$。
+
+**b)** (a) 使端点确实落在幂等元集 $S$；对 $e\in S$，由消去知 $o(e)=e=t(e)$。若 $fg$ 有定义，用 $\bar f,f,g$ 的关联得 $t(f)g$ 有定义；再对 $f,t(f),g$ 结合，有 $f(t(f)g)=fg$，故 $t(f)g=g=o(g)g$，右消去得 $t(f)=o(g)$。反之若 $t(f)=o(g)=e$，对 $f,e,g$ 用 (ii) 就有 $f(eg)=fg$。所以恰在图意义下可合成。再用 $o(f),f,g$ 及 $f,g,t(g)$ 的结合式与单位唯一性，得 $o(fg)=o(f)$、$t(fg)=t(g)$。由 (ii) 合成结合，由 (iii) 和 (a) 有双侧单位与逆，故为群胚。
+
 ---

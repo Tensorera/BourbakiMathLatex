@@ -6,4 +6,12 @@
 
 ## 解答
 
+由于 $f_\beta f_{\beta\alpha}=f_\alpha$，有
+$$
+xR_\alpha y\quad\Longleftrightarrow\quad f_{\beta\alpha}(x)\,R_\beta\, f_{\beta\alpha}(y).
+$$
+正向给出诱导映射 $f'_{\beta\alpha}$，反向给出它的单射性。恒等及复合律从原过渡映射下降到商，故得直接系统。
+
+$[x]_{R_\alpha}\mapsto f_\alpha(x)$ 把 $E'_\alpha$ 双射到 $f_\alpha(E_\alpha)\subset E$。这些单射与过渡相容，诸子集随指标增大而包含，且它们的并为 $E$。因此 $E$ 的元素 $f_\alpha(x)$ 可送到 $[x]_{R_\alpha}$ 在新直接极限里的类：若 $f_\alpha(x)=f_\beta(y)$，到共同上界 $\gamma$ 后，两像在 $R_\gamma$ 下等价，故所得类相等。反向由各上述单射诱导，且逐个代表检查为互逆。
+
 ---

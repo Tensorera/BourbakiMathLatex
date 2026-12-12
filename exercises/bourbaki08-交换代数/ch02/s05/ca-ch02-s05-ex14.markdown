@@ -12,4 +12,6 @@
 
 ## 解答
 
+忠实平坦且有限表示的 $A$-模 $B$ 是有限生成投射模（有限表示平坦判准）。因此典范映射 $\eta:B\otimes_A B^0\to\operatorname{End}_A(B)$ 的 End 项在任意基变换下都可用有限投射对偶公式换基。对每个极大理想 $\mathfrak m$，$B_\mathfrak m$ 是有限自由且忠实的 $A_\mathfrak m$-代数，有一组基；其模 $\mathfrak m$ 的像仍是一组基。由第 13 题，$\eta_\mathfrak m$ 是同构当且仅当 $B/\mathfrak m B$ 单中心。再由局部同构判准，$\eta$ 是同构当且仅当这些条件对所有 $\mathfrak m$ 成立。这就是所求等价性。
+
 ---

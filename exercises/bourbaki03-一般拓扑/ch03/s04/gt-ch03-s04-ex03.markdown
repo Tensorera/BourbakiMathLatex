@@ -4,4 +4,8 @@
 
 ## 解答
 
+若作用逆紧，$eK$ 的稳定子群 $K$ 由命题 4 拟紧。反过来，若 $K$ 拟紧，对任意闭集 $F\subset G$，乘积 $FK$ 闭，因为它是 $F\times K$ 在逆紧乘积映射下的像（习题 1 b)，也可交换乘积坐标）。因此陪集投影 $q:G\to G/K$ 闭，且各纤维与 $K$ 同胚而拟紧，故 $q$ 逆紧。
+
+$G$ 以左平移作用于自身时，$(s,x)\mapsto(x,sx)$ 是同胚。$q$ 对左作用等变，所以可应用命题 5(i) 把逆紧作用下降到 $G/K$。具体地，$(q\times q)\circ\theta_G=\theta_{G/K}\circ(\operatorname{id}\times q)$；左侧逆紧，而 $\operatorname{id}\times q$ 满射，故由逆紧映射的复合消去性质，$\theta_{G/K}$ 逆紧。
+
 ---

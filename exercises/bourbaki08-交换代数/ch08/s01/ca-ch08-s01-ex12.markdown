@@ -10,4 +10,10 @@ a) 令 A 为环，I 和 J 为 A 的两个理想。假设对 A 的每个极大理
 
 ## 解答
 
+**a)** 若 $x\in I\setminus J$，真理想 $(J:x)$ 置于一个极大理想 $\mathfrak m$ 中，则 $x/1\notin JA_{\mathfrak m}$，否则某个 $s\notin\mathfrak m$ 满足 $sx\in J$。这与局部相等矛盾。对称地得 $I=J$。
+
+**b)** 对 $0\ne a\subset A$，取 $0\ne f\in a$。含 $f$ 的极大理想只有有限个；在其中每个不含 $a$ 的 $\mathfrak m$ 处，再取一个 $x_\mathfrak m\in a\setminus\mathfrak m$。这些元素同 $f$ 共同生成的理想 $J_0$ 被包含的极大理想恰好都是包含 $a$ 的，因而只剩有限个。在每个这样的 $\mathfrak m$ 处，$aA_{\mathfrak m}$ 有限生成，可取来自 $a$ 的有限组分子作为生成元。将这些有限组并入 $J_0$ 得 $J$。在选出的各 $\mathfrak m$ 处有 $JA_\mathfrak m=aA_\mathfrak m$，其他处双方皆为全环。由 a) 得 $a=J$ 有限生成，零理想亦然。
+
+**c)** 直接对有限多个极大理想各提升一组局部生成元，取有限并，由 a) 得每个理想有限生成。
+
 ---

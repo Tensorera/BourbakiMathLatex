@@ -8,4 +8,17 @@
 
 ## 解答
 
+**a)** 取适当正交基写两直线单位向量为 $(1,0)$ 及 $(\cos\theta,\sin\theta)$。直接矩阵相乘得 $(P_1-P_2)^2=\sin^2\theta\, I$。因算子自伴，所给范数关系成立；$\sin\theta>0$ 使算子可逆，因而任意 $y$ 都可以取为它的像。
+
+**b)** 字面的「下确界」不成立。例在 $\mathbf R^4$ 取 $E_1=\operatorname{span}(e_1,e_2)$、$E_2=\operatorname{span}(\cos\theta\,e_1+\sin\theta\,e_3,e_4)$，$0<\theta<\pi/2$。交为零，直线夹角正弦的下确界至多 $\sin\theta$，但 $(P_1-P_2)e_2=e_2$，投影差范数为 $1$。正确的一般公式是
+$$
+\|P_1-P_2\|=\max\left\{
+\sup_{\substack{x\in E_1\\\|x\|=1}}\operatorname{dist}(x,E_2),\
+\sup_{\substack{x\in E_2\\\|x\|=1}}\operatorname{dist}(x,E_1)
+\right\},
+$$
+空单位球的项按 $0$。事实上，$(P_1-P_2)^2$ 关于 $E_1\oplus E_1^\perp$ 两对角块分别为 $P_1(I-P_2)P_1$ 及 $(I-P_1)P_2(I-P_1)$，非对角块为零。两个块的范数由 $B^*B$ 或 $BB^*$ 恒等式恰是上述两数的平方。
+
+**c)** 对 $x\in E_1$，有 $(Q_1-Q_2)x=x-Q_2x$，后者范数至少 $\operatorname{dist}(x,E_2)$。交换两者同理，取上确界并用 b) 的正确公式即可。
+
 ---

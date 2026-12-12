@@ -10,4 +10,10 @@ $$
 
 ## 解答
 
+两个半直线用参数 $u,v\ge0$ 表示时，加法成为 $(u,v)\mapsto(u-v,v)$。这是可逆线性映射在闭象限上的限制，因此是逆紧的，Lebesgue 乘积测度沿它可推前。第一坐标投影在两个半直线上的限制分别是 $u\mapsto u$ 和 $v\mapsto-v$，皆逆紧，推前测度分别是正、负半轴上的 Lebesgue 测度。可是对任意 $0\le f\in\mathcal K(\mathbb R)$ 且 $\int f>0$，
+$$
+\int_0^\infty\int_0^\infty f(u-v)\,du\,dv=\infty,
+$$
+因为当 $v$ 充分大时内积分已等于 $\int f$。所以推前的两测度不可卷积。
+
 ---

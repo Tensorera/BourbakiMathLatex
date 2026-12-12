@@ -8,4 +8,6 @@
 
 ## 解答
 
+对每个 \(x^*\in C\)，有 \(\langle x^*,we_s\rangle=\langle w^{-1}x^*,e_s\rangle\)。因为 \(\ell(sw^{-1})=\ell(ws)\)、\(\ell(w^{-1})=\ell(w)\)，由 no. 4 的符号性质，前式在 \(\ell(ws)>\ell(w)\) 时为正，在相反情形为负。闭锥 \(\overline C\) 的对偶锥是非负线性组合 \(\sum_t\mathbb R_{\ge0}e_t\)：等价地，令 \(x^*\) 趋于各对偶基向量即可读出各坐标。因此得到两个情形的系数符号。
+
 ---

@@ -6,4 +6,11 @@
 
 ## 解答
 
+取 $M$ 的有限秩自由分解 $F$，及 $T$ 的有界内射分解 $I$。有限自由性给逐项自然识别
+$$
+F_i\otimes_A\operatorname{Hom}_A(P,I^j)
+\simeq \operatorname{Hom}_A(\operatorname{Hom}_A(F_i,P),I^j),
+$$
+它送 $m\otimes h$ 到 $u\mapsto h(u(m))$，取总复形时采用通常的 Hom 符号。每条总次数只有有限个 $I$ 项。因 $\operatorname{Ext}^{>0}(P,T)=0$，$\operatorname{Hom}(P,I)$ 代表 $\operatorname{Hom}(P,T)$，所以左总复形零次同调为 $M\otimes\operatorname{Hom}(P,T)$。因 $\operatorname{Ext}^{>0}(M,P)=0$，$\operatorname{Hom}(F,P)$ 代表 $\operatorname{Hom}(M,P)$，而 $I$ 有界内射，故右总复形零次同调为 $\operatorname{Hom}(\operatorname{Hom}(M,P),T)$。上述逐项识别诱导的正是题给映射，故为同构。
+
 ---

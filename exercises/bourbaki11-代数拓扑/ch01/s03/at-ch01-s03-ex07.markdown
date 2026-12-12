@@ -12,4 +12,10 @@
 
 ## 解答
 
+取原局部有限开覆盖的开收缩 $(U_i')$，满足 $\overline{U_i'}\subset U_i$，并仍覆盖 $B$（正规空间对局部有限开覆盖的收缩引理）。固定 $b$。只有有限多个 $U_i$ 包含 $b$；令 $V(b)$ 在所有相关 $V_{ij}(b)$ 以及所有 $\overline{U_i'}\ni b$ 对应的 $U_i$ 中选取。同时避开
+$$
+\bigcup_{i:\,b\notin\overline{U_i'}}\overline{U_i'} .
+$$
+此并由局部有限性为闭，且不含 $b$，故确能选到开邻域，得到 (i)、(ii)。若 $x\in V(a)\cap V(b)$，取 $x\in U_i'$。依避让条件 $a,b\in\overline{U_i'}$，所以两邻域都含于 $U_i$，即 (iii)。
+
 ---

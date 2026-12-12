@@ -12,4 +12,8 @@ $$
 
 ## 解答
 
+给定一族相容素理想 $\mathfrak p_\alpha$，对 $a=\phi_\alpha(a_\alpha)$ 定义 $a$ 属于 $\mathfrak p$ 当且仅当 $a_\alpha\in\mathfrak p_\alpha$。若换一个代表，两者在某个共同高指标的像相同，而收缩相容性保证成员关系不变。用共同高指标计算和、与任意元素的积以及素性，便知 $\mathfrak p$ 是真素理想。显然它恰是各 $\phi_\alpha(\mathfrak p_\alpha)$ 的并，其收缩逐一恢复原族。反过来任一 $\mathfrak p$ 由这些收缩恢复，因为 $A$ 的每个元素来自某一阶段。故典范映射双射。
+
+对 $f=\phi_\alpha(f_\alpha)$，$D_A(f)$ 对应第 $\alpha$ 个投影对 $D_{A_\alpha}(f_\alpha)$ 的逆像。这类开集在谱上构成基；在逆极限中，有限多个此类坐标开条件可转到共同高指标并取乘积，所以也构成基。双射由此是同胚。
+
 ---

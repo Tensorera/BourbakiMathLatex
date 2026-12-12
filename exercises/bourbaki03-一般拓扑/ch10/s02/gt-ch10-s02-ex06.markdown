@@ -4,4 +4,10 @@
 
 ## 解答
 
+令 \(A\) 为题述点集，取 \(x_0\in\overline A\)。给定伴随 \(V\)，取对称 \(W^3\subset V\)。由等度连续性，取 \(x_0\) 邻域 \(U\)，使 \((u(x),u(x_0))\in W\) 对 \(u\in H,x\in U\) 成立。选 \(a\in A\cap U\)。因为 \(\Phi(a)\) 柯西，可找 \(M\in\Phi\) 使 \(u(a),v(a)\) 对所有 \(u,v\in M\) 都为 \(W\)-近。由
+\[
+ u(x_0),\quad u(a),\quad v(a),\quad v(x_0)
+\]
+这三段，得 \(M(x_0)\times M(x_0)\subset V\)。故 \(\Phi(x_0)\) 柯西，\(A\) 闭。
+
 ---

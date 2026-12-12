@@ -8,4 +8,6 @@
 
 ## 解答
 
+在 $\mathfrak a$ 的作用下，$\mathfrak g=\mathfrak s\oplus V$ 是模直和，且 $\mathfrak s^0(\mathfrak a)=\mathfrak a$，因为 $\mathfrak a$ 是 Cartan 子代数。因此 $L=\mathfrak g^0(\mathfrak a)=\mathfrak a\oplus V^0(\mathfrak a)$。对任意 $w=x+v\in L$，其伴随在 $V^0(\mathfrak a)$ 上是 $x$ 的作用，幂零；在商 $\mathfrak a$ 上也是幂零，因 $\mathfrak a$ 幂零。故 $\operatorname{ad}_L w$ 幂零，由 Engel 定理 $L$ 幂零。第 6 题表明它是 Cartan 子代数。
+
 ---

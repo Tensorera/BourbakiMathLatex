@@ -18,4 +18,12 @@
 
 ## 解答
 
+对标准分次 $k$-代数按通常约定 $A_0=k$；因此 (ii) 的阶梯须非空（否则产生 $H(0)=0$ 的无关退化情形）。
+
+**a)** 若有阶梯 $\Delta$，取有限变量上多项式环并模掉由其补集生成的单项式理想。每个次数的标准单项式正是 $\Delta_\ell$，所以得到 (iii)。反过来把 (iii) 的 $A$ 表示为有限变量标准分次多项式环之商，习题 8(c) 的齐次首项理想给相同 Hilbert 函数的有限型阶梯。
+
+**b)** 对给定 Macaulay 函数，取每层的初始段 $\Delta_\ell$，大小为 $H(\ell)$。第一层下影包含于 $\{1\}=\Delta_0$。对 $\ell\ge1$，$\delta\Delta_\ell$ 初始且大小为 $\partial_\ell H(\ell)$，故由增长条件 $\Delta_{\ell+1}\subset\delta\Delta_\ell$。伴随性等价于各下影都在前一层，故并集是阶梯。其一次层有限，按习题 8(b) 为有限型。
+
+**c)** 对任意非空有限型阶梯，$\Delta_0=\{1\}$ 且 $\Delta_{\ell+1}\subset\delta\Delta_\ell$。由 MC1，$|\,\delta\Delta_\ell\,|\le|\,\delta C\Delta_\ell\,|$；后者由习题 9(c) 为 $\partial_\ell|\Delta_\ell|$。于是 $H(\ell+1)\le\partial_\ell H(\ell)$，恰是 (i)。
+
 ---

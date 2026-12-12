@@ -12,4 +12,14 @@ $(u_{\alpha})_{\alpha \in \mathbf{A}}$ 是满足下列条件的实数族：存�
 
 ## 解答
 
+记 $e_\alpha$ 为第 $\alpha$ 个坐标向量。对连续线性型 $\ell$，设 $u_\alpha=\ell(e_\alpha)$。有限支集向量稠密，因为截去有限集外的坐标会使 $c_0$ 的一致误差、$\ell^1$ 的求和误差以及 (c) 中任意有限组半范数的误差趋于零，所以这些系数唯一。
+
+**(a)** 给定有限集 $J$，选支于 $J$ 的单位球向量，使 $u_\alpha x_\alpha=|u_\alpha|$（$u_\alpha=0$ 时任取零）。于是 $\sum_{\alpha\in J}|u_\alpha|\le\|\ell\|$，故 $u\in\ell^1(A)$。反过来，$\ell^1$ 系数给出绝对收敛的级数，且 $|\sum u_\alpha x_\alpha|\le\|u\|_1\|x\|_\infty$。
+
+**(b)** 由 $|u_\alpha|\le\|\ell\|$ 得 $u\in\ell^\infty(A)$。反向用 $|\sum u_\alpha x_\alpha|\le\|u\|_\infty\|x\|_1$。两问中的公式都由有限支集上的公式延拓。
+
+**(c)** 若某坐标所有权重为零，则 $e_\alpha$ 的任一半范数均为零，空间不分离；若每坐标至少有一个正权重，则各坐标连续，拓扑分离。设 $(x_i)$ 是 Cauchy 网，每坐标有极限 $x_\alpha$。对固定 $\beta$、$\varepsilon>0$，取 $i_0$ 使 $p_\beta(x_i-x_j)\le\varepsilon$ 对 $i,j\ge i_0$ 成立。在任一有限坐标集上令 $j$ 趋极限，再对有限子集取上确界，得 $p_\beta(x_i-x)\le\varepsilon$。故 $p_\beta(x)\le p_\beta(x_i)+\varepsilon<\infty$，且网在每个半范数中收敛到 $x\in G$。
+
+题面最后的系数条件应为 $|u_\alpha|\le a\sum_{i=1}^n c_{\alpha\beta_i}$，即由有限组权重的**和**支配。连续性给 $|\ell(x)|\le a\sum_i p_{\beta_i}(x)$；代入 $e_\alpha$ 得该条件。反之该条件保证 $\sum_\alpha |u_\alpha x_\alpha|\le a\sum_i p_{\beta_i}(x)$，故级数定义连续线性型。原先要求分别受每个权重支配时，取 $B=\{1,2\}$，以 $c_{\alpha,1},c_{\alpha,2}$ 分别为 $A$ 的两个非空互补子集的指示函数。求和泛函的系数处处为一，它连续，却不能由任何单个权重处处支配。上述证明也适用于复数，在 (a) 用相位使 $u_\alpha x_\alpha$ 成为非负实数。
+
 ---

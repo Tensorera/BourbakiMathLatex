@@ -8,4 +8,17 @@ $a_{2}=\sum_{i=2}^{n}a_{i}A$ 与元素 $a_{1}$ ，并对 n 用归纳法论证。
 
 ## 解答
 
+**必要性。** 对右模正合列
+$$
+0\longrightarrow(\mathfrak a:a)/\mathfrak a
+\longrightarrow A/\mathfrak a\xrightarrow{\,a\cdot\,}A/\mathfrak a
+$$
+与 $E$ 张量，利用 $(A/\mathfrak a)\otimes_A E=E/\mathfrak a E$。中间箭头的核为 $(\mathfrak a E:a)/\mathfrak a E$，而左方的像是 $(\mathfrak a:a)E/\mathfrak a E$，故相等。
+
+**充分性。** 用平坦性的有限方程判别法。对关系 $\sum_{i=1}^n a_ix_i=0$，令 $\mathfrak a=\sum_{i=2}^n a_i A$，由假设有 $x_1=\sum_j b_jy_j$，其中 $a_1b_j=\sum_{i=2}^n a_ic_{ij}$。于是列向量 $(b_j,-c_{2j},\ldots,-c_{nj})$ 是系数行 $(a_i)$ 的右关系，而且减去这些列向量作用于 $y_j$ 后，得到首坐标为零的关系
+$$
+\sum_{i=2}^n a_i\bigl(x_i+\textstyle\sum_j c_{ij}y_j\bigr)=0 .
+$$
+对 $n$ 归纳，后一列也由系数行的有限个右关系作用于 $E$ 的元素给出。$n=1$ 时上述证明取 $\mathfrak a=0$ 即完成。故平坦性方程判别法成立。
+
 ---

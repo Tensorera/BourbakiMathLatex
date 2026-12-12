@@ -16,4 +16,6 @@ $$
 
 ## 解答
 
+在 $\mathfrak h$ 上，Killing 型为 $K(H,H')=\sum_{\alpha\in R}\alpha(H)\alpha(H')$，其对偶型就是 $\Phi_R$。最高根的根向量在伴随表示中为最高权向量，且 $\mathfrak g$ 单，所以该表示是 $E(\tilde\alpha)$。以 Killing 型构造的 Casimir 在伴随模上等于恒等；也可由它为标量且迹 $\sum_i K(e_i,e^i)=\dim\mathfrak g$ 看出。Casimir 的最高权公式给其标量 $\Phi_R(\tilde\alpha,\tilde\alpha+2\rho)$，所以该值为 $1$。
+
 ---

@@ -16,4 +16,8 @@ $$
 
 ## 解答
 
+题定根串公式要求 $\beta\ne\pm\alpha$；若取 $\beta=-\alpha$，中间为 $0$ 权而非根向量，题式字面无意义。对非平行的根，从串首 $\beta-q\alpha$ 出发，第 $j$ 个向上括号的反向长度为 $j-1$。Chevalley 系数公式给该括号系数 $\pm j$。逐步相乘，即第 $k$ 次为 $\pm k! X_{\beta+(k-q)\alpha}$。越过串末则为零。对串中任意起点，连续系数的乘积除以 $k!$ 是某个二项式系数带符号，故保持整数根格。
+
+另有 $\operatorname{ad}X_\alpha(X_{-\alpha})=-H_\alpha$，再作用得到 $2X_\alpha$，更高次为零，所以除幂也保持格；对 $X_\alpha$ 自身立即。对 Cartan 格元 $h$，一次括号为 $-\alpha(h)X_\alpha$，系数整数，更高次为零。至此 $\operatorname{ad}(X_\alpha)^k/k!$ 对全部格生成元保持，有限和即 $\exp(\operatorname{ad}X_\alpha)$ 也保持（负号的指数同理，所以实际给格自同构）。
+
 ---

@@ -6,4 +6,6 @@
 
 ## 解答
 
+取域 $K$ 及平凡环滤过（$K_n=K$ 对 $n\le0$，其余为零）。在同一个 $K$ 模 $K$ 上设 $E_n=K$ 对 $n\le0$，其余为零；设 $F_n=K$ 对 $n\le1$，其余为零。恒等映射 $u:E\to F$ 是相容的双射，因为 $E_n\subseteq F_n$。$\operatorname{gr}E$ 只有次数 $0$ 的一份 $K$，$\operatorname{gr}F$ 只有次数 $1$ 的一份 $K$，故次数零的分次同态 $\operatorname{gr}(u)$ 为零，既不单射也不满射。
+
 ---

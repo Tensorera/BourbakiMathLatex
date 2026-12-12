@@ -26,4 +26,10 @@ $$
 
 ## 解答
 
+**a)** 在 $\kappa(\mathfrak p)$ 上，有限维复形的 Euler 特征等于同调维数交替和；其链项维数即自由秩。其对偶就是计算题中 Ext 的余复形，Euler 特征相同。
+
+**b)** 在 $\mathfrak p\in\operatorname{Ass}(A)$ 处，$\operatorname{prof}(A_\mathfrak p)=0$。若 $M_\mathfrak p$ 非零，则 Auslander–Buchsbaum 公式使它投射维数为零，故自由；若为零也可看作秩零自由模。a) 表明 $\chi(M)$ 就是这个秩，因而非负。
+
+**c)** 若 $\chi(M)=0$，b) 使 $M$ 在所有相伴素点处为零。因 $M$ 有限生成，$\operatorname{Ann}M$ 不含于任何这些相伴素理想。素避从零化子中取一个避开所有相伴素理想的元，即非零因子。反之若 $\chi(M)>0$，$M_\mathfrak p$ 在每个相伴点都是正秩自由模，所以其零化子在该处为零。任何 $A$ 的非零子模都在某个 $A$ 的相伴点处非零（取其相伴素点），所以 $\operatorname{Ann}M=0$。由此以及非零因子必非零，得到三个条件等价。
+
 ---

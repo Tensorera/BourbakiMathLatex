@@ -14,4 +14,6 @@ $$
 
 ## 解答
 
+由 Riesz 表示令 $B(x,y)=\langle Tx,y\rangle$，其中 $T$ 有界。对角下界给 $\|Tx\|\ge c_2\|x\|$，同样 $\|T^*x\|\ge c_2\|x\|$，因为实空间中 $\langle T^*x,x\rangle=\langle Tx,x\rangle$。两算子都是单射且值域闭，而 $\operatorname{ran}(T)^\perp=\ker T^*=0$、$\operatorname{ran}(T^*)^\perp=\ker T=0$，故两者满射。令 $f(x)=\langle a,x\rangle$，则唯一的两个解分别为 $T^{-1}a$ 和 $(T^*)^{-1}a$。
+
 ---

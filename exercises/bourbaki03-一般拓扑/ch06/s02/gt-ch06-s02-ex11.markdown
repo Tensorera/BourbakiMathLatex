@@ -10,4 +10,10 @@ $$
 
 ## 解答
 
+写坐标为 $(u,v)\in\mathbf R^p\times\mathbf R^{n-p}$。锥面去掉原点后，$\|u\|=\|v\|=r>0$。所求同胚取
+\[
+(u,v)\longmapsto(u/r,v/r,\log r),
+\]
+其逆为 $(s,t,c)\mapsto(e^cs,e^ct)$，两者均连续。
+
 ---

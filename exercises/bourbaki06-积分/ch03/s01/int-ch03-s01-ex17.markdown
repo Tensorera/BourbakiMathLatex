@@ -8,4 +8,10 @@
 
 ## 解答
 
+**(a)** 对 $f\ge0$，变差公式的测试条件 $|g|\le f$ 经同胚合成双射地变为 $|g\circ\sigma|\le f\circ\sigma$，因此 $|\mu_\sigma|(f)=|\mu|(f\circ\sigma)$。
+
+**(b)** 每个 $A_\sigma$ 淡连续，因为在 $f$ 上的求值等于 $\mu$ 在另一固定测试函数 $f\circ\sigma$ 上的求值。给定 $f$（支集 $K$）与淡有界族 $B$，固定 $\sigma_0$。$\mathcal T_\beta$ 使 $\sigma$ 和 $\sigma^{-1}$ 都对紧收敛连续。从逆映射在 $K$ 上的紧收敛，$\sigma^{-1}(K)$ 对 $\sigma$ 充分近于 $\sigma_0$ 时包含于一个固定紧集 $L$（先取 $\sigma_0^{-1}(K)$ 的相对紧开邻域）。从正向紧收敛，$\|(f\circ\sigma-f\circ\sigma_0)|_L\|_\infty\to0$。淡有界性结合 Banach–Steinhaus 在阶段 $\mathcal K(X,L)$ 上给
+$\sup_{\mu\in B}|\mu(f\circ\sigma-f\circ\sigma_0)|\le C_{B,L}\|f\circ\sigma-f\circ\sigma_0\|_\infty\to0$。
+这种估计可同时用于有限多个测试函数，正是所需算子拓扑的连续性。
+
 ---

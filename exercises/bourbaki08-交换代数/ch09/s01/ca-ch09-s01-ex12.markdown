@@ -20,4 +20,10 @@ $$
 
 ## 解答
 
+**a)** 在无 $p$-挠的泛环逐项计算鬼分量。$\tau(a_0)$ 给 $a_0^{p^n}$，$Va_+$ 给 $\sum_{1\le i\le n}p^i a_i^{p^{n-i}}$，和恰为 $\boldsymbol a$ 的鬼分量。特化给一般结论。
+
+**b)** 由 $F\tau(a_0)=\tau(a_0)^p$ 与 $FV=p$ 得 $F\boldsymbol a=\tau(a_0)^p+p\boldsymbol a_+$。另一方面二项式展开 $(\tau(a_0)+V\boldsymbol a_+)^p$，中间各项有因子 $p$；最后一项 $(V\boldsymbol a_+)^p$ 等于 $p!\gamma_p(V\boldsymbol a_+)$（习题 11）。相减后即为 $p\alpha(\boldsymbol a)$，无需在原环中约去 $p$。
+
+**c)** 模 $V^n$ 时，$\boldsymbol a_+$ 只用 $a_1,\ldots,a_n$。Witt 运算与截断相容，$\gamma_p(V\boldsymbol a_+)$ 从公式 $(p^{p-1}/p!)V(\boldsymbol a_+^p)$ 也与截断相容。因此公式模 $V^n$ 仅用 $a_0,\ldots,a_n$，定义 $\alpha_n$；这里所需的是映射，无须为环同态。
+
 ---

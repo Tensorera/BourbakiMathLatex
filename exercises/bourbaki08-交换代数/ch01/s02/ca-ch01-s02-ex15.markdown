@@ -18,4 +18,6 @@ $$
 
 ## 解答
 
+取内射余生成子 $D=\mathbb Q/\mathbb Z$。对任意满射 $u:F\to F'$，其对偶 $\operatorname{Hom}_{\mathbb Z}(F',D)\to\operatorname{Hom}_{\mathbb Z}(F,D)$ 单射。与左平坦模 $E$ 张量仍单射；由第 14 题的自然同构，这正是 $u'=\operatorname{Hom}_A(E,u)$ 的 $D$-对偶。若 $u'$ 非满射，其非零余核有到 $D$ 的非零映射：先在一个非零循环子群上构造，继而由内射性延拓。与商映射复合即给出对偶的非零核元，矛盾。所以 $\operatorname{Hom}_A(E,-)$ 保持满射，$E$ 投射。
+
 ---

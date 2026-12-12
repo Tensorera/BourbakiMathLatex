@@ -22,4 +22,10 @@ $$
 
 ## 解答
 
+**a)** 用带标架的生成元和关系构造图自同构 $\rho_\sigma$，它由 $k$ 上的自同构延拓而来，故与系数上的 Galois 作用交换。于是 $d_\sigma=\sigma\rho_\sigma$ 构成半线性作用，并保持李括号。题设 $\mathfrak g$ 正是该作用的不动点。取有限 Galois 扩张 $L/k$，使 $\operatorname{Gal}(\bar k/L)\subseteq\ker\rho$。先对此开正规子群取不动点得到 $L\otimes_k\mathfrak g_0$，再用有限扩张 $L/k$ 的线性 Galois 下降，得到 $L\otimes_k\mathfrak g\simeq L\otimes_k\mathfrak g_0$。延拓到 $\bar k$ 即所求，且 Killing 形式在延拓后非退化，所以 $\mathfrak g$ 半单。
+
+**b)** 第一个写为 $\mathfrak h$ 的交应为 $\mathfrak b=\mathfrak g\cap\bar{\mathfrak b}_0$。因为 $d_\sigma$ 保持 $\bar{\mathfrak b}_0$ 和 $\bar{\mathfrak h}_0$，在各子空间上同样作下降即可。Borel 和嘉当性质可在 $\bar k$ 上检验。
+
+**c)** 以 b) 得到的一对计算典则根基上的作用。系数 Galois 作用逐个保持原分裂根，而 $\rho_\sigma$ 把标记 $\alpha$ 送到 $\rho(\sigma)\alpha$，故 $\pi=\rho$。
+
 ---

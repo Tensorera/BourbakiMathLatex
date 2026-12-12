@@ -4,4 +4,6 @@
 
 ## 解答
 
+令 $F(t)=\log g(e^t)$。固定 $\lambda\ge0$，题设以 $\mu=e^\lambda$ 给 $F(t+\lambda)-F(t)\to0$。由习题 6，$F(t)=o(t)$，即 $\log g(x)/\log x\to0$，这正是相对于 $x$ 的阶为零。
+
 ---

@@ -50,4 +50,12 @@ $$
 
 ## 解答
 
+设 $E_A:U(A)\to\Lambda(A)$，并以 $\delta_A=\lambda^A$ 记所构造的结构映射。
+
+**a)** 对任意同态 $h:A\to B$，有 $E_B U(h)=\Lambda(h)E_A$，因为逐项应用 $h$ 与有限逐次的乘积求值交换。用在 $h=E_A$，得到两个复合相同，记为 $\widetilde E_A$。
+
+**b)** 定义式是 $\delta_A=\widetilde E_A\mu^A E_A^{-1}$，因此是环同态，特别对加法把和变为普通级数乘积。它的外层一次系数给原输入，因为 $\mu^A$ 的首坐标是恒等，而 $E$ 的一次系数就是首坐标。常数项总为 $1$，故确为预 $\lambda$-结构。$\mu$ 的自然性（习题 41(e)）与 $E$ 的自然性合成，即给 $\Lambda(\rho)$ 对每个系数运算的相容性。
+
+**c)** 要核对 $\delta_{\Lambda(A)}\delta_A=\Lambda(\delta_A)\delta_A$。用 a) 的同构将各层 $\Lambda$ 逐层改写为 $U$。自然性保证选取在内层还是外层应用 $E$ 给同一比较同构，而 $\delta$ 在此改写成 $\mu$。所以左侧变为 $\mu^{U(A)}\mu^A$，右侧变为 $U(\mu^A)\mu^A$。习题 41(f) 给两侧相同。因此 $\delta_A$ 本身是 $\lambda$-态射，正是定义的 $\lambda$-环条件。
+
 ---

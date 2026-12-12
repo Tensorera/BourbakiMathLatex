@@ -8,4 +8,8 @@
 
 ## 解答
 
+**a)** 以连续自同构表示拓扑群的双连续群自同构。$\widetilde G$ 道路单连通，所以 $f\circ p$ 有唯一将 $\widetilde e$ 送到 $\widetilde e$ 的提升 $\widetilde f$。乘积空间 $\widetilde G\times\widetilde G$ 连通。其中两个映射 $(u,v)\mapsto\widetilde f(uv)$ 与 $(u,v)\mapsto\widetilde f(u)\widetilde f(v)$ 都提升同一映射 $(u,v)\mapsto f(p(u)p(v))$，且在 $(\widetilde e,\widetilde e)$ 取同值，故相等。因此 $\widetilde f$ 为群同态。提升 $f^{-1}$，再用基点保持提升的唯一性，得到它的连续逆。复合同样由提升唯一性得到 $\widetilde{fg}=\widetilde f\widetilde g$。若两提升相同，则由 $p$ 满射有原自同构相同，故单射。
+
+**b)** 若 $f=\operatorname{Int}(s)$，任取 $p(\tilde s)=s$，则 $\operatorname{Int}(\tilde s)$ 是该自同构的基点保持提升。故 $\varphi$ 将内自同构送为内自同构，能通过商群。反过来若 $\widetilde f=\operatorname{Int}(u)$，则由满射 $p$ 得 $f=\operatorname{Int}(p(u))$，所以商同态的核平凡。
+
 ---

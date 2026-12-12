@@ -6,4 +6,10 @@
 
 ## 解答
 
+对于有限维复向量空间上的复线性算子 $A$，按复基及其乘以 $i$ 得到的实基，实矩阵的对角块均为复矩阵的实部。因此
+$$
+\operatorname{Tr}_{\mathbb R}A=2\operatorname{Re}\operatorname{Tr}_{\mathbb C}A.
+$$
+将 $A=\operatorname{ad}(x)\operatorname{ad}(y)$ 代入，得 $\beta_{\mathfrak g_0}(x,y)=2\operatorname{Re}\beta_{\mathfrak g}(x,y)$。
+
 ---

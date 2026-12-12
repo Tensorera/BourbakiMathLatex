@@ -4,4 +4,8 @@
 
 ## 解答
 
+给 $E$ 的零邻域 $U$，取开零邻域 $D$ 使 $D+D\subset U$。由 $u|_M$ 严格，存在 $F$ 的开零邻域 $W$ 使 $W\cap u(M)\subset u(D\cap M)$。给 $y=u(x)\in W\cap u(E)$，由 $M$ 稠密、$W$ 开及 $u$ 连续，可取 $m\in M$ 使 $x-m\in D$ 且 $u(m)\in W$。再取 $m'\in M\cap D$ 使 $u(m')=u(m)$。于是 $y=u(x-m+m')\in u(U)$。所以 $u(U)$ 含有 $u(E)$ 的相对零邻域，这就是严格性。
+
+若 $u(M)=F$，所证严格性使 $u$ 成为开映射。对开邻域 $V$，$M\cap V$ 在 $V$ 稠密，连续性给 $u(V)\subset\overline{u(M\cap V)}$。由于 $u(V)$ 自身开，它包含于该闭包的内部。
+
 ---

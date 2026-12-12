@@ -10,4 +10,6 @@
 
 ## 解答
 
+先过到代数闭包。Borel 的各投影可解，分别包含于各因子的 Borel；这些 Borel 的积亦可解，极大性给原 Borel 等于该积。反之投影检验极大性，给积必为 Borel。若 $\mathfrak q$ 抛物，它包含这样一个积 Borel，进而包含各因子 Cartan 的直和。对它做根分解，所有根空间各落在单独一个因子，零权空间已完整包含。因此 $\mathfrak q$ 是各交 $\mathfrak q_i=\mathfrak q\cap\mathfrak a_i$ 的积，各交包含相应 Borel，故抛物。反向包含积 Borel 即可。最后取交与有限直和和扩标量相容，故上述描述在原域仍成立。
+
 ---

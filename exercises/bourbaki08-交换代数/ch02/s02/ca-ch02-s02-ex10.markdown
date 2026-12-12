@@ -8,4 +8,8 @@
 
 ## 解答
 
+**(a)** 素理想 $\mathfrak p,\mathfrak q$ 都与 $S$ 不交，故都已经 $S$-饱和：若 $sx\in\mathfrak p$ 且 $s\in S$，则 $x\in\mathfrak p$，而 $\mathfrak q$ 同理。然而 $X+Y\in S\cap(\mathfrak p+\mathfrak q)$，所以和的饱和包含 $1$，等于全环。原和 $(X,Y)$ 是真理想，故两者不同。
+
+**(b)** 同理，两个素理想各自已饱和，$\mathfrak p\mathfrak q=(XY,XZ,YZ,Z^2)$。$Z$ 不在该积中（所有生成元次数为二），但 $X+Y\in S$ 且 $(X+Y)Z\in\mathfrak p\mathfrak q$，所以 $Z$ 属于积的饱和。
+
 ---

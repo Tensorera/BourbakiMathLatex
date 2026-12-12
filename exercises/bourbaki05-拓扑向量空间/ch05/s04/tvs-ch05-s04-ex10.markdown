@@ -30,4 +30,24 @@ $$
 
 ## 解答
 
+记 $A=u^{1/2}$、$K=\overline{A(M^\perp)}$，以 $P$ 表示到 $K^\perp$ 的正交投影。令 $Q(x)=\langle ux,x\rangle=\|Ax\|^2$。
+
+**a)** $\|ux\|^2=\|A(Ax)\|^2\le\|u\|\,Q(x)$，因为 $\|A\|^2=\|u\|$。
+
+**b)** 由到闭子空间的距离公式，$f(x)=\|PAx\|^2$，且
+$$
+Q(x+y)=f(x)+\|(I-P)Ax+Ay\|^2\qquad(y\in M^\perp).
+$$
+故小量次水平集凸，且 $\langle u(x+y),z\rangle=\langle Ax+Ay,Az\rangle$。其中 $Az\in K$，用 Cauchy–Schwarz 即得 $|\langle u(x+y),z\rangle|^2\le\varepsilon Q(z)$，复空间需取模平方。
+
+**c)** 对各 $y_n$，有 $\|(I-P)Ax+Ay_n\|\le n^{-1/2}$，故 $A(x+y_n)\to PAx$，从而 $u(x+y_n)\to APAx=:x_1$。此极限正交于 $M^\perp$，因为 $PAx\perp Az$ 对任意 $z\in M^\perp$，故 $x_1\in M$。又 $Ay_n$ 收敛，故其平方范数有界，且 $Q(y_n-y_m)\le(n^{-1/2}+m^{-1/2})^2$。
+
+**d)** 题设使 $Ay_n'$ 在 $K$ 内 Cauchy，设限为 $b$，于是 $x_1'=A(Ax+b)$。由于 $x_1'\in M$，向量 $Ax+b$ 正交于所有 $A(M^\perp)$，即在 $K^\perp$，而其 $K^\perp$ 分量恰为 $PAx$。所以 $Ax+b=PAx$，$x_1'=x_1$。这个等式也直接给 $Q(y_n-y_n')\to0$。
+
+**e)** 公式 $u_1 x=APAx$ 完成独立性和线性、连续性。且 $\langle u_1x,x\rangle=\|PAx\|^2=f(x)\le Q(x)$，故在 $M$ 上为正。也有 $\langle u(x+y_n),y_n\rangle=\langle(I-P)Ax+Ay_n,Ay_n\rangle\to0$。
+
+**f)** $APA$ 自伴且值域在 $M$，故它消去 $M^\perp$，正是 $u_0$。由 $\|PAx\|\le\|Ax\|$ 得 $0\le u_0\le u$。若 $v$ 另满足题定条件，则对 $x\in M,y\in M^\perp$，
+$\langle vx,x\rangle=\langle v(x+y),x+y\rangle\le Q(x+y)$。
+取下确界得 $\langle vx,x\rangle\le\langle u_0x,x\rangle$，而两者在 $M^\perp$ 都为零，故 $v\le u_0$。
+
 ---

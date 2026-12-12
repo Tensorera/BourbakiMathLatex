@@ -10,4 +10,12 @@ $$
 
 ## 解答
 
+记 $\nu=q(m)=\sup_{z'\in P}|z'\circ m|$，$P$ 为 $q$ 的极集。一向由 $q(m(f_i))\le\int|f_i|d\nu$ 及 $\sum_i|f_i|\le f$ 得到。
+
+反向用正测度格的 Riesz–Kantorovich 公式：
+$$
+\nu(f)=\sup\left\{\sum_j |z'_j\circ m|(h_j): z'_j\in P,\ h_j\in\mathcal K(T)_+,\ \sum_jh_j=f\right\}.
+$$
+这由有限确界的分解公式再对有限子族取上确界得到。对固定分解，变差公式允许取 $g_j\in\mathcal K(T)$、$|g_j|\le h_j$，使 $(z'_j\circ m)(g_j)$ 任意接近 $|z'_j\circ m|(h_j)$。于是 $\sum_j|g_j|\le f$，且 $\sum_jq(m(g_j))\ge\sum_j(z'_j\circ m)(g_j)$，取上确界即得结论。
+
 ---

@@ -6,4 +6,12 @@
 
 ## 解答
 
+**a)** 对 $\phi\in C_c^+(X)$，$\mu(\phi)=\sup_n\mu_n(\phi)$，因为测试函数上的逐点递增极限由共同上界控制，定义一个正线性泛函且恰是测度上确界。这也给 $|\mu-\mu_n|(\phi)=\mu(\phi)-\mu_n(\phi)\to0$，即 $\mu_n$ 拟强趋于 $\mu$。由习题 6 b)，$\mu^*(f)\le\liminf_n\mu_n^*(f)$；反向由 $\mu_n\le\mu$，得到等式。
+
+**b)** 对任一 $\phi\in C_c^+(X)$，由对点质量的非负和取极限，$\mu_n(\phi)\uparrow\mu(\phi)$，从而 $\mu$ 为其上确界。对固定 $n$，$D$ 的开邻域
+\[
+D\cup\{(1/m,k/m^2):m>n,\ k\in\mathbb Z\}
+\]
+上 $\mu_n$ 为零（其开放性由每个 $T_{n+1}(y)$ 保证），故 $\mu_n^*(D)=0$。习题 5 b) 已证明 $\mu^*(D)=+\infty$。
+
 ---

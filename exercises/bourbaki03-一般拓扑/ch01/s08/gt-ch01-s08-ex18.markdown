@@ -10,4 +10,8 @@ $$
 
 ## 解答
 
+若 $a$ 是聚点，给定 $V$ 和 $A_1$，取开邻域 $W\subset V$，选 $x_1\in A_1$ 使 $g(x_1)\in W$。按 $f(x_1,\cdot)$ 收敛到 $g(x_1)$，存在 $A_2\in\mathfrak F_2$ 使 $f(x_1,A_2)\subset W\subset V$。
+
+反之给定邻域 $V$，取开邻域 $W$ 满足 $a\in W\subset\overline W\subset V$。对 $W,A_1$ 应用题设，得到 $f(x_1,A_2)\subset W$。由于横截序列所依的滤子收敛到 $g(x_1)$，且含有值落在 $W$ 的一项，$g(x_1)\in\overline W\subset V$。因 $A_1$ 任意，正是聚点条件。
+
 ---

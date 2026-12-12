@@ -10,4 +10,8 @@
 
 ## 解答
 
+**a)** 左乘 $b$ 在基 $(e_i)$ 中的第 $i$ 个对角项为 $e_i^*(be_i)$，故 $\operatorname{Tr}(b)=\sum_i(e_i e_i^*)(b)$。
+
+**b)** 换一个 $B$-基仅把 $\ell$ 乘一个单位，故 $\delta B$ 独立。$B\to B^*$ 的映射 $b\mapsto b\ell$ 是同构，故 Gram 矩阵 $(\ell(e_i e_j))$ 的行列式在 $A$ 中为单位。迹 Gram 矩阵对应于先乘 $\delta$ 再用此同构，其行列式为前述单位与 $\det(m_\delta)=N_{B/A}(\delta)$ 的乘积，故生成同一判别式理想。
+
 ---

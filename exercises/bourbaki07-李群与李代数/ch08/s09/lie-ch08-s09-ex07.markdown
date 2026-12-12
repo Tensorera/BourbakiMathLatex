@@ -34,4 +34,12 @@ $d$ ) 假设 $\mathfrak{g}$ 是单的。证明 $(\rho |\rho) = \dim \mathfrak{g}
 
 ## 解答
 
+**a)** $f_\rho(e^\eta)=\exp((\eta|\rho)T)$。在 $J$ 中把 $w$ 换成 $w^{-1}$，可将 $\mu$ 与 $\rho$ 的角色交换。再对 $J(e^\rho)$ 用分母乘积式，得 $\prod_{\alpha>0}(\exp((\mu|\alpha)T/2)-\exp(-(\mu|\alpha)T/2))$。
+
+**b)** 每个因子为 $aT(1+a^2T^2/24)+O(T^5)$，其中 $a=(\mu|\alpha)$。典则对偶型满足 $\sum_{\alpha\in R}(\mu|\alpha)^2=(\mu|\mu)$，因为 Cartan 上的 Killing 型是根的平方和。对正根只取一半，得到题给二阶项。
+
+**c)** 对 $f_\rho(J(e^{\lambda+\rho}))=f_\rho(\mathrm{ch}\,E)f_\rho(d)$ 比较 $T^N$ 与 $T^{N+2}$。令 $D=\dim E=d_{\lambda+\rho}/d_\rho$。角色的一次项为零，因为权的重数 Weyl 不变。二次项是 $\frac12\sum_\mu(\mu|\rho)^2\dim E_\mu$，由两边展开得 $D(\|\lambda+\rho\|^2-\|\rho\|^2)/48$。
+
+**d)** 伴随模的非零权正好是根，各重数一。故左边为 $(\rho|\rho)$。用 §6 习题 3，右边为 $\dim\mathfrak g/24$。
+
 ---

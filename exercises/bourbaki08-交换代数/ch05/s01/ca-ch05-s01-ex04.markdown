@@ -6,4 +6,11 @@
 
 ## 解答
 
+取
+$$
+P=I+\begin{pmatrix}0&1/2\\0&0\end{pmatrix},\qquad
+Q=I+\begin{pmatrix}0&0\\1&0\end{pmatrix}.
+$$
+两者均被 $(T-1)^2$ 零化，故为整元。一个有理矩阵若在 $\mathbb Z$ 上整，其每个特征值是代数整数，故有理的特征多项式系数也都是整数。可是 $\det(P+Q)=7/2$，且 $\operatorname{Tr}(PQ)=5/2$，分别排除和与积的整性。
+
 ---

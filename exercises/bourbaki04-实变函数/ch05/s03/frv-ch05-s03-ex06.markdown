@@ -14,4 +14,13 @@ b) 由 $a$ ) 推出 $\int_{x}^{x + 1}\mathbf{f}(t)dt - \mathbf{f}(x)$ 当 $x$ �
 
 ## 解答
 
+**a)** 固定 $\varepsilon>0$。在 $[0,1]$ 中，闭集
+$$
+F_N=\{u\in[0,1]:\|\mathbf f(x+u)-\mathbf f(x)\|\le\varepsilon
+\text{ 对每个 }x\ge N\}
+$$
+（$N$ 充分大以保证定义）覆盖整个区间。由 Baire 定理，某 $F_N$ 含有长度正的闭子区间。每个足够小的非负步长 $\lambda$ 可写成其中两点 $v-u$，于是以 $x-u$ 为共同基点，三角不等式给 $\|\mathbf f(x+\lambda)-\mathbf f(x)\|\le2\varepsilon$ 对所有 $x\ge N+1$ 成立。对任意给定紧区间，把它用有限网格从下逼近，每个步长写成一个固定网格点加上上述小步长。有限多个固定步长的增量最终都至多 $\varepsilon$，故得到 $3\varepsilon$ 的一致界。
+
+**b)** 第一结论由对 $0\le\lambda\le1$ 的一致估计积分。令 $F(x)=\int_x^{x+1}\mathbf f(t)\,dt$，有 $F'(x)=\mathbf f(x+1)-\mathbf f(x)\to0$，故由积分均值估计 $F(x)=o(x)$。结合 $F(x)-\mathbf f(x)\to0$ 即得所求。
+
 ---

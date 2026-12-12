@@ -6,4 +6,12 @@
 
 ## 解答
 
+把各对偶格嵌入 $V^*=\operatorname{Hom}_K(V,K)$。有
+$$
+\left(\sum_\lambda M_\lambda^*\right)^*
+=\bigcap_\lambda (M_\lambda^*)^*
+=\bigcap_\lambda M_\lambda.
+$$
+第一个等式是说向量与和模中每个泛函的配对属于 $A$，当且仅当它与各 $M_\lambda^*$ 中每个泛函的配对属于 $A$。和模位于 $N^*$ 之内并包含一个满秩格，因此由 Noether 性本身是格。任一格的对偶是自反的：若 $x$ 在所有高度一局部对偶格中，则它和原格的配对属于 $\bigcap_{\operatorname{ht}\mathfrak p=1}A_{\mathfrak p}=A$，故在原对偶格中。因此右侧自反。这里族取非空，使交确为格。
+
 ---

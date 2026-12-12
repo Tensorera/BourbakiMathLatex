@@ -6,4 +6,8 @@ b) 设 $h$ 是 $\mathbf{X}$ 到一个稠密子集 $\mathbf{X}'$ （紧空间 $\m
 
 ## 解答
 
+**a)** 若 $f$ 分离 $A,B$，其延拓 $\bar f:\beta X\to[0,1]$ 分别在两闭包取 $0,1$，故闭包不交。反过来，若闭包不交，在紧 Hausdorff 空间 $\beta X$ 中，应用习题 10 a) 于 $\bar B$ 和开邻域 $\beta X\setminus\bar A$，将所得函数限制于 $X$ 即得分离函数。
+
+**b)** 延拓 $\bar h$ 的像紧且包含稠密集 $X'$，因而满射。若 $a\ne b$ 且 $\bar h(a)=\bar h(b)$，取连续 $f:\beta X\to[0,1]$ 使 $f(a)=0,f(b)=1$。令 $A=X\cap\{f\le1/3\},B=X\cap\{f\ge2/3\}$，由分段线性函数与 $f$ 的复合可知它们完全分离。稠密性给出 $a\in\bar A,b\in\bar B$，故共同像同时处于两像的闭包，矛盾。$\bar h$ 因而是紧 Hausdorff 空间间的连续双射，即同胚。
+
 ---

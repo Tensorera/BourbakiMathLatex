@@ -14,4 +14,23 @@ $\int g_{\mathrm{J}}d\mu_{\mathrm{J}}$。证明：为使诸函数 $g_{\mathrm{J}
 
 ## 解答
 
+设 $a_i=\int f_i\,d\mu_i$、$r_i=\int\sqrt{f_i}\,d\mu_i$，并对任意指标子集将有限子乘积的下确界记为 $a_J,r_J$。Cauchy–Schwarz 给出 $0\le r_i\le\sqrt{a_i}\le1$。假设 $\mu'\ne0$ 即 $a_I>0$。
+
+**a)** 当 $J\subset L$ 有限时，独立性给出
+\[
+\|g_J-g_L\|_2^2
+=a_J(1+a_{L\setminus J}-2r_{L\setminus J}).
+\]
+若 $r_I>0$，对充分大的 $J$ 有 $r_{L\setminus J}\ge r_I/r_J$ 一致趋于 1，故上式至多 $2(1-r_I/r_J)$，趋零。对任意两个充分大的有限集可同其有限并比较，所以是 Cauchy 网。若 $r_I=0$，则对每个有限 $J$ 存在有限 $L\supset J$ 使 $r_{L\setminus J}<1/4$，上式至少 $a_I/2$，故不能 Cauchy。完备性给出所述等价。若 $g_J\to g$，则 $g\ge0$ 几乎处处，且
+\[
+\|f_J-g^2\|_1\le(\|g_J\|_2+\|g\|_2)\|g_J-g\|_2\longrightarrow0.
+\]
+取 $f=g^2$。对任一有限坐标连续测试函数 $\varphi$，若其坐标都在 $J$ 中，则 $\int\varphi f_J\,d\mu$ 与 $\mu'(\varphi)$ 的关系为 $\mu'(\varphi)=a_{I\setminus J}\int\varphi f_J\,d\mu$。因 $a_{I\setminus J}=a_I/a_J\to1$，极限给出 $f\mu=\mu'$，借有限坐标连续函数的一致稠密性可推广到任意测试函数。
+
+**b)** 取 $A_J=\{g_J>1\}$。有 $\mu(A_J)\le\int g_J\,d\mu=r_J$，而在补集 $g_J^2\le g_J$，故
+\[
+\mu'(T\setminus A_J)=a_{I\setminus J}\int_{T\setminus A_J}f_J\,d\mu\le r_J.
+\]
+当 $r_I=0$，选 $J_n$ 使 $r_{J_n}<2^{-n}$。由可数次可加性，$\mu(\limsup_n A_{J_n})=0$，且 $\mu'$ 几乎每点最终属于 $A_{J_n}$。因此 $\mu'$ 集中于一个 $\mu$ 零集，给出互奇异。
+
 ---

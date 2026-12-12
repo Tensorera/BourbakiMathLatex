@@ -8,4 +8,8 @@
 
 ## 解答
 
+“在 $\mathfrak h$ 中约化”指 $\mathfrak g$ 在 $\mathfrak h$ 上的伴随限制完全可约。若 $\mathfrak g$ 半单，这由 Weyl 定理成立。反过来，把任一有限维 $\mathfrak g$-模 $M$ 当作交换理想，构成 $\mathfrak g\ltimes M$。由假设，限制的伴随模完全可约，其子模 $M$ 因而完全可约。
+
+特别地，伴随模完全可约，故根基 $\mathfrak r$ 有互相对易的理想补子。可解的 $\mathfrak r$ 在自身伴随作用下也完全可约，可写成极小理想的直和；每个极小可解理想都交换，因为其导出理想是特征的且真包含于该理想。各直和项相互对易，于是 $\mathfrak r$ 交换且在 $\mathfrak g$ 的中心。如果 $\mathfrak r\ne0$，投影到此直和项再取非零线性形式，得到 $\lambda:\mathfrak g\to K$ 消去导出代数。二维表示 $x\mapsto\lambda(x)E_{12}$ 有稳定直线且没有稳定补子，与全体模完全可约矛盾，故 $\mathfrak r=0$。
+
 ---

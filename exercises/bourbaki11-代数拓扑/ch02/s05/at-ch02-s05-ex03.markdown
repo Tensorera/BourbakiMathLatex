@@ -12,4 +12,10 @@
 
 ## 解答
 
+记 $j_i:G_i\to G$ 为和群胚包含，$q:G\to C$ 为余均衡子。
+
+**a)** 在 $H$ 的 $(i,j)$ 分量上，$q\varphi=q\psi$ 写成 $qj_j\varphi_{ji}=qj_i$，恰为所求。
+
+**b)** 由和的泛性质，$g_i$ 唯一拼成 $\widetilde g:G\to D$。其相容式逐分量说明 $\widetilde g\varphi=\widetilde g\psi$，故经 $q$ 唯一因子化为 $g:C\to D$，并且 $g\varphi_i=g_i$。任何满足这些式的 $g$ 与 $q$ 复合都须为 $\widetilde g$，因此唯一。此即给定群胚图表的直极限泛性质。
+
 ---

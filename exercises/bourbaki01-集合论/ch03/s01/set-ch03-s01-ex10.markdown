@@ -18,4 +18,6 @@ $$
 
 ## 解答
 
+若 $f$ 递增，由 $x\wedge y\le x,y$ 得 $f(x\wedge y)\le f(x)\wedge f(y)$。反之若此不等式恒成立，则 $x\le y$ 时 $x\wedge y=x$，从而 $f(x)\le f(x)\wedge f(y)\le f(y)$，所以递增。取 $f(a,b)=a+b$，它在乘积序上递增。但 $x=(1,2),y=(2,1)$ 时，$f(x\wedge y)=2$，而 $f(x)\wedge f(y)=3$，故不保交。
+
 ---

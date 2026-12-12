@@ -8,4 +8,6 @@
 
 ## 解答
 
+若 $\mathfrak g'$ 本身是 $\mathfrak g$ 的 Cartan 子代数，则它当然包含 $\mathfrak g$ 的一个 Cartan 子代数，即命题 3 的条件（ii），故其他条件也成立。反过来，不能说它的每个正则元都在 $\mathfrak g$ 中正则。取 $\mathfrak g=\mathfrak{sl}_2(k)$，$\mathfrak g'=k\operatorname{diag}(1,-1)$。零元素在一维交换代数 $\mathfrak g'$ 中正则，却在 $\mathfrak g$ 中不正则，后者秩是一而 $\mathfrak g^0(0)=\mathfrak g$。
+
 ---

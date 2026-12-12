@@ -6,4 +6,8 @@
 
 ## 解答
 
+由 $c(g)=g\otimes g$，有 $(uv)(g)=u(g)v(g)$，而 $E'$ 的单位 $\varepsilon$ 在 $g$ 上取值 $1$。故求值是单位代数同态。
+
+记 $L_g(y)=gy$。相容性给出 $c(gy)=(g\otimes g)c(y)=(L_g\otimes L_g)c(y)$，且 $\varepsilon(gy)=\varepsilon(y)$。这正是余代数自同态的两条条件。若存在逆运算，由上一题群状元有逆元 $i(g)$，$L_{i(g)}$ 即为 $L_g$ 的逆余代数态射。
+
 ---

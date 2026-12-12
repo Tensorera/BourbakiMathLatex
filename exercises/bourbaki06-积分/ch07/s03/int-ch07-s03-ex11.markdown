@@ -16,4 +16,21 @@ $$
 
 ## 解答
 
+取 $P_0=\mathbf R^k$，把 $\lambda$ 沿 $s\mapsto sP_0$ 推前为 Grassmann 空间的归一不变测度 $\mu_0$。$\sigma_P$ 与所用正交变换无关，因为两种选择之差限制到 $P_0$ 是正交变换，保持其 Lebesgue 测度。对固定支集紧的 $f$，函数 $s\mapsto\int_{P_0}f(sx)\,dx$ 连续，因为所有被积函数在同一个有限半径球外为零，并随 $s$ 在该球上一致连续。它在相应陪集上常值，故 $F$ 连续。
+
+设 $A_{m-1}$ 为 $\mathbf S_{m-1}$ 的欧氏面积（$m=1$ 时为 $2$），$\bar\sigma_{n-1}$ 为单位球面的归一概率。依 Fubini 及第 8 题，固定 $x\ne0$ 时 $sx/\|x\|$ 按 $\bar\sigma_{n-1}$ 分布。因此
+\[
+\begin{aligned}
+\int_EF(P)\,d\mu_0(P)
+&=\int_{P_0}\int_G f(sx)\,d\lambda(s)\,dx\\
+&=A_{k-1}\int_0^\infty r^{k-1}\,dr\int_{\mathbf S_{n-1}}f(rz)\,d\bar\sigma_{n-1}(z).
+\end{aligned}
+\]
+另一方面，$\mathbf R^n$ 的极坐标给
+\[
+\int_{\mathbf R^n}\|x\|^{k-n}f(x)\,dx
+=A_{n-1}\int_0^\infty r^{k-1}\,dr\int_{\mathbf S_{n-1}}f(rz)\,d\bar\sigma_{n-1}(z).
+\]
+因 $k>0$，零附近可积；其余范围因紧支没有问题。故所需归一化是 $\mu=(A_{n-1}/A_{k-1})\mu_0$。
+
 ---

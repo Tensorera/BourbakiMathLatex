@@ -10,4 +10,12 @@
 
 ## 解答
 
+**a)** 通过 $W(\varphi)$ 限制标量，$W(B)$ 自然是 $W(A)$-模。其截断 $W_n(B)$ 从 $W(B)\twoheadrightarrow W_n(B)$ 得商模结构，因为截断的核是理想。截断间的投影保这些结构，因此 $W(B)\simeq\varprojlim W_n(B)$ 的逐坐标识别也是 $W(A)$-线性的，包含 $n=0$ 的零模。
+
+**b)** 改用环同态 $\widetilde\psi=W(\psi)s_A$ 限制标量，论证完全相同。若 $\psi=\varphi\Phi_0$，则
+$$
+W(\psi)s_A=W(\varphi)W(\Phi_0)s_A.
+$$
+这里 $W(\Phi_0)s_A=\operatorname{Id}_{W(A)}$：在无 $p$-挠的泛环上，其第 $i$ 鬼分量为 $\Phi_0F_A^i=\Phi_i$，再用鬼映射单射并特化。故 $\widetilde\psi=W(\varphi)$。
+
 ---

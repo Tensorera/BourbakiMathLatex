@@ -4,4 +4,6 @@
 
 ## 解答
 
+设 $\alpha$ 为 $E$ 的序型，则 $\alpha>0$。若 $\alpha>\omega$，$E$ 中序位为 $\omega$ 的元素没有直接前元，因为其真前段的序型为 $\omega$，没有最大元，与题设矛盾。因此 $0<\alpha\le\omega$。若 $\alpha=\omega$，$E$ 同构于 $\mathbb N$；否则 $\alpha=n+1$ 是有限正整数，$E$ 同构于 $[0,n]$。
+
 ---

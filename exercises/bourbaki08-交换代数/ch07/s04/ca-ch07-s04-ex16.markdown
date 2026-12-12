@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 用任意非零 $K$-线性坐标泛函 $V\to K$。$M$ 的像是非零有限生成分式理想 $\mathfrak a$，在 Prüfer 环中可逆，因而投射。于是 $0\to M_0\to M\to\mathfrak a\to0$ 分裂，$M_0$ 是有限生成格，其秩少一。分裂映射扩张到 $K$ 后，以向量 $e$ 表示，使对应因子为 $\mathfrak a e$。对 $M_0$ 归纳即得。对任意 $W\subseteq V$，$M/(M\cap W)$ 嵌入 $V/W$，是有限生成无挠模，故也是投射模（在其生成的向量空间上应用刚才结论）。所以 $M\cap W$ 是直和因子。
+
+**(b)** 先设两个理想 $\mathfrak a+\mathfrak b=A$。取 $\alpha\in\mathfrak a,\beta\in\mathfrak b$ 且 $\alpha+\beta=1$。新基 $u=(\alpha,\beta),v=(-1,1)$ 的行列式为 $1$。对 $(x,y)\in\mathfrak a\oplus\mathfrak b$，$v$ 坐标是 $\alpha y-\beta x\in\mathfrak a\mathfrak b$，且 $Au$ 与 $\mathfrak a\mathfrak b v$ 都在原模中。故得到 $Au\oplus\mathfrak a\mathfrak b v$。
+
+对任意两个不同时为零的理想，先除以可逆理想 $\mathfrak c=\mathfrak a+\mathfrak b$，应用上一步再乘回。得到新系数理想 $\mathfrak c$ 与 $\mathfrak a\mathfrak b/\mathfrak c=\mathfrak a\cap\mathfrak b$（最后等式可在每个赋值局部环检查）。同时为零时不动。对每相邻的一对作这种替换，按有限次相邻交换排序的顺序扫描，便得到依包含递降的列：在每个极大理想处，各理想全序可比，替换正是把较大的移到左边，有限次扫描排序。这些局部包含推出全局包含，每次替换都是相应两个基向量的可逆变换，故得到所求基。
+
 ---

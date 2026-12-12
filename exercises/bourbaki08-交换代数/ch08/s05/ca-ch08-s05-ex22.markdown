@@ -8,4 +8,13 @@
 
 ## 解答
 
+**(a)** $A\otimes_k k'$ 在 $A$ 上有限自由。对任一 $\mathfrak p\in\operatorname{Spec}A$，其纤维为 $\kappa(\mathfrak p)\otimes_k k'$，是有限可分代数，亦即有限个可分域的乘积，正则。由习题 14(b) 的局部判据，$A\otimes_k k'$ 正则。
+
+**(b)** 特征 $p>0$，取 $k'=k(\alpha)$，其中 $\alpha^p=a\in k$ 而 $a$ 不是 $k$ 中的 $p$ 次幂，取 $A=k'$。原 $A$ 为域，而
+$$
+k'\otimes_k k'\simeq k'[T]/(T^p-a)
+=k'[T]/((T-\alpha)^p)
+$$
+是非约化零维局部环，故不正则。对任一非平凡有限纯不可分 $k'/k$，可选其中一个这样的次数 $p$ 子扩张，其非零幂零元在继续扩域后仍非零，也得到反例。
+
 ---

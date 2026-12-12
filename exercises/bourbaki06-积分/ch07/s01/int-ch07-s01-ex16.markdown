@@ -20,4 +20,12 @@ $$
 
 ## 解答
 
+**(a)** 令 $c=\int_G f\,d\mu$。给定 $\varepsilon>0$，因 $G$ 紧且 $(x,a)\mapsto f(xa)$ 连续，可在 $a$ 变量取有限开覆盖，使每个成员中用一个 $a_i\in E$ 替代 $a$ 时，所有 $x\in G$ 的 $f(xa)$ 变化不超过 $\varepsilon$（可先取小的统一围道，再用 $E$ 稠密选中心）。取从属于此覆盖的连续单位分解 $(\varphi_i)$，令 $\alpha_i=\int_G\varphi_i\,d\mu$。则 $\alpha_i\ge0$、$\sum_i\alpha_i=1$，且由 Haar 不变性
+\[
+\left|c-\sum_i\alpha_i f(xa_i)\right|\le\varepsilon\qquad(x\in G).
+\]
+在 $E$ 上把这条不等式的两边分别与常数函数比较，使用题给 $M$ 的不等式及 $M(1)=1$，得到 $c-\varepsilon\le M(f|_E)\le c+\varepsilon$。任意 $\varepsilon$ 即给结论。
+
+**(b)** 题给条件还推出 $M$ 单调：若 $u\le v$ 于 $E$，任选一个 $a\in E$ 同时平移两者，因为 $E$ 对乘法稳定，便可用题给条件且两个系数都为 $1$。若 $U$ 开，对所有满足 $0\le f\le1_U$ 的连续 $f$，有 $\nu(U\cap E)\ge\int f\,d\mu$。内正则性与紧集上的截断函数给这些积分的上确界为 $\mu(U)$。若 $F$ 闭，对所有连续 $1\ge f\ge1_F$ 作反向比较，外正则性给 $\nu(F\cap E)\le\mu(F)$。若 $\mu$-求积集 $P$ 的边界零测，则 $\mu(\operatorname{int}P)=\mu(P)=\mu(\overline P)$。利用两个不等式及单调性夹逼，即得 $\nu(P\cap E)=\mu(P)$。
+
 ---

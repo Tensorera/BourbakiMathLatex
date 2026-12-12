@@ -16,4 +16,19 @@ $\delta)$ 存在 $z' \in \mathrm{E}'$ ，使得没有任何 $x \in \mathrm{E}$ �
 
 ## 解答
 
+正确的条件是 $E$ 可分、$\gamma$ 中的 $(y_n')$ 还须弱星趋零，且 $\delta$ 中 $x$ 限于非零向量。确实，印式 $\gamma$ 可在任意非零 $E$ 中用一个单位泛函反复作为 $y_n'$，取 $\alpha=1$ 即满足不等式，而印式 $\delta$ 对 $x=0$ 永远失败。可分性是题提示要求存在稠密序列的假设。下面证明这一标准表述。
+
+$\alpha\Rightarrow\beta$：若 $E$ 不自反，取 $E''/E$ 的非零元素。按商范数选足够接近最优的代表、再缩放，得 $z''$ 满足 $\|z''\|<1$、$d(z'',E)>\theta$。令 $(x_n)$ 在 $E$ 稠密，$F_n=\operatorname{span}\{x_1,\ldots,x_n\}$。在 $E'$ 中消灭 $F_n$ 的闭子空间上，$z''$ 的限制范数等于 $d(z'',F_n)>\theta$（用 Hahn–Banach 与有限维双极关系）。故可选该子空间中范数小于一的 $u_n$ 使 $z''(u_n)=\theta$，使用适当标量相位及缩放。因为 $u_n$ 最终消灭每个 $x_k$，且范数统一有界，故弱星趋零。任何有限凸组合 $u$ 仍使 $z''(u)=\theta$，因而 $\|u\|\ge\theta$。
+
+$\beta\Rightarrow\gamma$：令 $C_n=\operatorname{conv}\{u_k:k\ge n\}$，对 Banach 空间 $E'$ 用第 24 题 (c)。所得 $y_n'\in C_n$，因每个 $x\in E$ 上尾部的 $u_k(x)$ 一致小，$y_n'$ 弱星趋零，且满足所给不等式。
+
+$\gamma\Rightarrow\delta$：令 $z'=\sum_n\lambda_n y_n'$，范数为 $\alpha>0$。固定 $\|x\|=1$，由弱星趋零取 $n$ 使 $|y_k'(x)|<\alpha\theta/2$ 对所有 $k>n$。于是
+$$
+|z'(x)|\le\alpha(1-\theta\mu_{n+1})+
+(\alpha\theta/2)\mu_{n+1}<\alpha.
+$$
+故 $z'$ 在非零向量上达不到题中等式。
+
+$\delta\Rightarrow\alpha$：若 $E$ 自反，其单位球弱紧，$x\mapsto|z'(x)|$ 弱连续，故总能在单位球上达到范数。对非零 $z'$，达到点范数为一，矛盾。
+
 ---

@@ -10,4 +10,20 @@
 
 ## 解答
 
+记 $d=\dim A$，$\Omega$ 为对偶化模，$D$ 为 Matlis 对偶。
+
+**a)** 局部对偶给
+$$
+D(H_A^n(M))\simeq \operatorname{Ext}_A^{d-n}(M,\Omega)\otimes_A\widehat A .
+$$
+局部上同调是 Artin 模，Matlis 对偶保持有限长度并反映它。因完备化忠实平坦，右端有限长度等价于有限模 $E=\operatorname{Ext}_A^{d-n}(M,\Omega)$ 有限长度（例如若某 $\mathfrak m^r$ 杀掉完备后的模，也必杀掉 $E$）。后者等价于 $E_{\mathfrak p}=0$ 对每个 $\mathfrak p\ne\mathfrak m$。Ext 与局部化相容，而 $\Omega_{\mathfrak p}$ 是 $A_{\mathfrak p}$ 的对偶化模。再用局部对偶以及 Cohen–Macaulay 局部环的维数公式 $\dim A=\dim A_{\mathfrak p}+\dim(A/\mathfrak p)$，得到
+$$
+E_{\mathfrak p}=0
+\quad\Longleftrightarrow\quad
+H^{n-\dim(A/\mathfrak p)}_{A_{\mathfrak p}}(M_{\mathfrak p})=0,
+$$
+所需即此。次数为负的局部上同调取零。
+
+**b)** 有限非零局部模的局部上同调，首次非零次数等于其深度（本节深度判据）。当 $i$ 遍历 $i\le n$，a) 等价于每个 $\mathfrak p\ne\mathfrak m$ 处该首次非零次数严格大于 $n-\dim(A/\mathfrak p)$。支撑外取深度 $+\infty$，同一不等式仍适用。
+
 ---

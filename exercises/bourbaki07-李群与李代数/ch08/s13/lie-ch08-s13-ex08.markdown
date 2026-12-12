@@ -10,4 +10,10 @@
 
 ## 解答
 
+定义对称张量的像为
+$$
+a\odot b\longmapsto (v\mapsto a\Psi(b,v)+b\Psi(a,v)).
+$$
+由辛条件直接看出像落在 $\mathfrak{sp}(\Psi)$。借 $\Psi$ 将 $V^*$ 识别成 $V$，辛条件对应到对称张量，故此映射为线性同构。对 $x\in\mathfrak{sp}$ 作括号，正好等于 $x$ 在两个张量因子上的作用，因此它识别 $S^2\sigma$ 与伴随模。
+
 ---

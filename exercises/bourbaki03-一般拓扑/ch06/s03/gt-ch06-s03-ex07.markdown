@@ -6,4 +6,10 @@ b) 在第 5 小节命题 8 的记号下，证明 $f$ 是 $\mathbf{B}_{\sigma}$ �
 
 ## 解答
 
+**(a)** 对行向量按次序作 Gram–Schmidt 正交化，每一步将去掉先前分量后的非零向量除以其正范数。结果 $\Upsilon$ 连续依赖 $X$，且 $X=U\Upsilon$，其中 $U$ 为对角正的下三角矩阵。显式地 $u_{ij}=\langle x_i,\upsilon_j\rangle$，也是连续函数。此分解唯一，因为第 $i$ 个归一化余向量仅由 $x_i$ 与前 $i-1$ 行的张成空间决定。反向矩阵乘法连续，故给出乘积同胚。对数坐标把 $U$ 的正对角元变为任意实数，严格下三角元本来任意，故该因子同胚于 $\mathbf R^{p(p+1)/2}$。
+
+**(b)** 令 $f(X)=\Upsilon$。对 $X\in B_\sigma$，逆映射从 $Y=f(X)$ 送回 $Y_\sigma^{-1}Y$，因为左乘可逆矩阵不改行空间，规范化得到该行空间在 $B_\sigma$ 中的唯一矩阵。该逆连续。因此 $f(B_\sigma)\simeq B_\sigma\simeq\mathbf R^{p(n-p)}$，后一个同胚来自非 $\sigma$ 各列的自由选择。
+
+每个 $X\in D_\sigma$ 与唯一的 $Y=f(X_\sigma^{-1}X)\in f(B_\sigma)$ 有相同行空间，故 $X=QY$，其中 $Q=XY^{\mathsf T}\in\mathbf V_{p,p}$，因为 $X,Y$ 都是同一空间的正交单位标架。此分解唯一，公式连续；反向乘法也连续。于是 $D_\sigma\simeq\mathbf V_{p,p}\times\mathbf R^{p(n-p)}$。
+
 ---

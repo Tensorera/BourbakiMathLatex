@@ -12,4 +12,14 @@
 
 ## 解答
 
+**a)** 取定义拓扑的半范数序列 $(p_j)_{j\ge0}$。令 $L_0=E$。构造到 $L_n$ 后，因其余维有限而仍无穷维，取连续线性型 $\ell_n$ 在 $L_n$ 上非零（局部凸 Hausdorff 性和 Hahn–Banach）；令 $L_{n+1}=L_n\cap\ker\ell_n$。它闭，余维恰增一。取 $a_n\in L_n$ 使 $\ell_n(a_n)\ne0$，并缩放到 $p_j(a_n)\le2^{-n}$ 对所有 $j\le n$。则 $a_n\to0$。
+
+**b)** 对每个固定 $p_j$，$\sum_n p_j(a_n)<\infty$，所以若 $\lambda=(\lambda_n)$ 有界，所有有限子和组成 Cauchy 网，完备性保证其收敛（也就不依赖次序）。映射 $T(\lambda)=\sum_n\lambda_n a_n$ 线性，且
+$$
+p_j(T\lambda)\le\|\lambda\|_\infty\sum_n p_j(a_n),
+$$
+故连续。若 $\lambda\ne0$，令 $n$ 是首个非零系数的指标。所有后续 $a_m$ 在 $L_{n+1}$，从而被 $\ell_n$ 消去，故 $\ell_n(T\lambda)=\lambda_n\ell_n(a_n)\ne0$，得单射。
+
+**c)** 在 $\ell^\infty$ 中，向量 $(1,t,t^2,\dots)$（$0<t<1$）构成连续统大小的线性无关族，任有限组由 Vandermonde 行列式可检验。由 b) 得 Hamel 维数下界。若 $E$ 有可数稠密集，则它是第二可数度量空间，每点由含它的基开集所确定，所以基数至多连续统。Hamel 维数因此恰为连续统。
+
 ---

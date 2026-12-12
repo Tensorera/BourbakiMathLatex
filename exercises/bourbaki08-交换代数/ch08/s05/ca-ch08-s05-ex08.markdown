@@ -14,4 +14,17 @@
 
 ## 解答
 
+(i) 显然推出 (ii)。反向，给任意 $A$-模 $N$ 作内射分解，令 $Q$ 为第 $n$ 个余合冲模。对每个左理想 $I$，维数移位和 (ii) 给出
+$$
+\operatorname{Ext}^1_A(A/I,Q)=\operatorname{Ext}^{n+1}_A(A/I,N)=0.
+$$
+由 Baer 判据 $Q$ 内射，因此每个 $N$ 的内射维数至多 $n$，等价于 (i)。
+
+另一方面，对正合列 $0\to I\to A\to A/I\to0$ 用 $A$ 投射，得到对任意 $N$
+$$
+\operatorname{Ext}^{n+1}_A(A/I,N)\simeq\operatorname{Ext}^{n}_A(I,N)
+\qquad(n\ge1).
+$$
+循环模均形如 $A/I$，故 (ii) 等价于 (iii)。交换情形左理想就是通常的理想。
+
 ---

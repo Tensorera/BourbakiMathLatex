@@ -10,4 +10,8 @@
 
 ## 解答
 
+**(a)** 对维数归纳，维数至多一时显然。若 $\dim\mathfrak g>1$，对 $x\in\mathfrak g$，子代数 $Kx$ 是真的。取其一条次不变链紧接 $\mathfrak g$ 的真理想 $\mathfrak h$，则 $x\in\mathfrak h$。$\mathfrak h$ 的任意子代数在 $\mathfrak h$ 中也次不变，因为可将其与 $\mathfrak g$ 的链逐项同 $\mathfrak h$ 相交。故 $\mathfrak h$ 幂零，$\operatorname{ad}x$ 限制于 $\mathfrak h$ 幂零，又把整个 $\mathfrak g$ 映进 $\mathfrak h$，所以 $\operatorname{ad}x$ 幂零。由 Engel 定理，$\mathfrak g$ 幂零。
+
+**(b)** 反复取正规化子，每一步原子代数都是下一项的理想，而且只要未达 $\mathfrak g$ 就严格扩大。有限维保证此链终止，故（a）适用。
+
 ---

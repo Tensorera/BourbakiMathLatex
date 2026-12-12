@@ -4,4 +4,6 @@
 
 ## 解答
 
+记 $K=\bigcap_{F\in\mathfrak B}F$。因滤基由非空闭集构成且有有限交性质，$K$ 非空且闭。若 $K$ 不连通，可将它分成两个不交非空闭集，再由紧 Hausdorff 空间的正规性，为两块取不交的环境开邻域 $U,V$。由于 $K\subseteq U\cup V$，紧性推出某个 $F\in\mathfrak B$ 已含于 $U\cup V$：若无此 $F$，所有 $F$ 和闭集 $X\setminus(U\cup V)$ 仍有有限交性质，矛盾。可是 $F$ 包含 $K$，从而同时交 $U,V$，这将分离 $F$，与其连通性矛盾。
+
 ---

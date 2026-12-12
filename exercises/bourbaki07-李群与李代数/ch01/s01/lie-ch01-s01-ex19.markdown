@@ -70,4 +70,19 @@ $$
 
 ## 解答
 
+**(a)** 展开 $(\sum_h x_hT_h)^k$。系数 $T_1\cdots T_k$ 由每个指标各用一次的字组成，故是 $f_k$。按 $x_kT_k$ 在字中的位置分类，即得第二个系数表达式。把前 $i$ 个带标号的字母改记为 $x$，其余改记为 $y$，每个具有 $i$ 个 $x$ 的字被计数 $i!(k-i)!$ 次，得第一式。
+
+**(b)** $L_x,R_x$ 可交换，而 $\operatorname{ad}x=L_x-R_x$，直接应用二项式定理。模 $p$ 时，第 $p$ 次展开只余首尾项，得 $(\operatorname{ad}x)^p=\operatorname{ad}(x^p)$；又 $\binom{p-1}{i}\equiv(-1)^i\pmod p$，故
+$$
+(\operatorname{ad}x)^{p-1}y=\sum_{j=0}^{p-1}x^j y x^{p-1-j}.
+$$
+在这式中以 $\sum_{h=1}^{p-1}x_hT_h$ 代替 $x$，比较 $T_1\cdots T_{p-1}$ 的系数，左侧为指定的 $f_{p-1}$，右侧按 $y$ 的位置展开后为 $f_p$。
+
+再以 $xT_1+yT_2$ 代替 $x$，比较 $T_1^iT_2^{p-1-i}$ 的系数。右侧每个含 $i$ 个 $x$ 和 $p-i$ 个 $y$ 的字被计数 $p-i$ 次，因为可任选哪一个 $y$ 是原式中标定的那个。因此
+$$
+g_{i,p-1-i}(\operatorname{ad}x,\operatorname{ad}y)y
+ =(p-i)g_{i,p-i}(x,y).
+$$
+对于 $1\le i<p$，系数 $p-i$ 可逆。将 $(x+y)^p$ 中的混合字按 $i$ 求和便得 Jacobson 公式。其附加项都是 $x,y$ 的迭代李括号的线性组合。
+
 ---

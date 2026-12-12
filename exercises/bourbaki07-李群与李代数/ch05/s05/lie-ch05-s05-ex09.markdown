@@ -10,4 +10,8 @@
 
 ## 解答
 
+a) 选 Witt 分解 \(V=E\oplus E'\)，两者皆全迷向且相互对偶，型的双线性矩阵为 \(\bigl(\begin{smallmatrix}0&I\\I&0\end{smallmatrix}\bigr)\)。逐点固定 \(E\) 的正交矩阵先写成 \(\bigl(\begin{smallmatrix}I&A\\0&D\end{smallmatrix}\bigr)\)，保持配对给 \(D=I\)，保持 \(E'\) 上的零型给 \(A+A^\top=0\)。在特征不为 \(2\) 时，二维斜对称矩阵恰为 \(\bigl(\begin{smallmatrix}0&a\\-a&0\end{smallmatrix}\bigr)\)。乘法对应于 \(a\) 的加法，故 \(G_E\cong(K,+)\)。\(a\ne0\) 时 \(A\) 秩为 \(2\)，故 \(\operatorname{rank}(g-I)=2\)，没有伪反射。
+
+b) 用非退化型同构 \(V\cong V^*\)，逐点固定 \(E\) 就是习题 8 b) 的某个逐点稳定子。若 \(S^G\) 是分次多项式代数，则该子群须由伪反射生成，但 a) 给出其非平凡且不含任何伪反射，矛盾。
+
 ---

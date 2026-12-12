@@ -10,4 +10,6 @@ $x$ 是 $\mathfrak{h}$ 中的元素，满足 $\mathfrak{h} = \mathfrak{g}^0(x)$ 
 
 ## 解答
 
+对每个 $\lambda\in P\setminus\{0\}$ 取一维模 $kv_\lambda$，令 $h\cdot v_\lambda=\lambda(h)v_\lambda$，并令 $V$ 是这些模的直和。构成半直积 $\mathfrak g=\mathfrak h\ltimes V$，则其伴随 $\mathfrak h$-模权空间恰为 $\mathfrak h$（零权）与各 $kv_\lambda$。特别 $V^0(\mathfrak h)=0$，由第 7 题得 $\mathfrak h$ 是 Cartan 子代数。对固定 $x\in\mathfrak h$，$\operatorname{ad}x$ 在各直线上的本征值是 $\lambda(x)$，所以广义零空间恰为 $\mathfrak h$ 当且仅当这些值全非零。
+
 ---

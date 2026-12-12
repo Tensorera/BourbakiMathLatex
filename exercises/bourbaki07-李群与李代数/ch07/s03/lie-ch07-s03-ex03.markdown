@@ -12,4 +12,10 @@
 
 ## 解答
 
+实内自同构群由各 $\exp(\operatorname{ad}x)$ 生成。商映射与指数相容，而且每个商元素可提升。因此 $\operatorname{Int}(\mathfrak g)\to\operatorname{Int}(\mathfrak g/\mathfrak r)$ 满射，且显然有 (i)⇒(ii)。若有（ii），提升商中的共轭，便可先使两 Cartan 子代数的商像相同。于是
+$$
+L=\mathfrak h+\mathfrak r=\mathfrak h'+\mathfrak r
+$$
+是可解子代数，因为其商是幂零的 Cartan 子代数。两者都是 $L$ 的 Cartan 子代数，由可解情形的共轭定理，存在 $x\in\mathcal C^\infty L$ 使 $\exp(\operatorname{ad}_Lx)\mathfrak h=\mathfrak h'$。它是 $\exp(\operatorname{ad}_{\mathfrak g}x)$ 的限制，故给出 $\mathfrak g$ 中的内共轭。
+
 ---

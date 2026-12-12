@@ -26,4 +26,20 @@ $$
 
 ## 解答
 
+**a)** Koszul 项是有限自由张量所得，短正合列给长同调列。支撑都在有限余长的参数零点，故各同调有限长度，长列的交替长度相加得答案。
+
+**b)** 若 $x_1$ 作用为零，$K(\mathbf x,M)$ 是 $K(\mathbf x',M)$ 及其移位的直和，Euler 特征互相抵消。$M/\mathfrak xM$ 的有限长度正好保证尾部也有有限长度同调。
+
+**c)** 用两级复形 $K(x_1,M)$ 的同调 $M/x_1M$ 和 $0:_M x_1$。与尾 Koszul 复形双分次计算，第二页只有这两行，全部有有限长度。Euler 特征在谱序列逐页保持，故为两行 Euler 特征之差。
+
+**d)** 依次用 c) 于尾序列，保留各零阶商，最后只余 $M/\mathfrak xM$；被减去的项正是各 $\chi((x_{i+1},\ldots,x_n),K_i)$。
+
+**e)** 对连续两次乘法 $x_1^a,x_1^b$，核与余核的正合列为
+$$
+0\to\ker x_1^a\to\ker x_1^{a+b}\to\ker x_1^b
+\to\operatorname{coker}x_1^a\to
+\operatorname{coker}x_1^{a+b}\to\operatorname{coker}x_1^b\to0.
+$$
+这些模的支撑在 $V(x_1)\cap\operatorname{Supp}M$，故对尾序列都可计算有限长度 Euler 特征。由 a)、c) 得 $\chi((x_1^{a+b},\mathbf x'),M)$ 是两次的和。对单指数递推，再逐坐标使用（Koszul 在换序下同构），得乘积公式。
+
 ---

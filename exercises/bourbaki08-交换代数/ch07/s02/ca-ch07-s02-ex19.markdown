@@ -16,4 +16,35 @@
 
 ## 解答
 
+有限生成除子成群时，其中的元素当然在 $\mathrm D(A)$ 中正则，故环正则整闭（见第 1 节习题 30）。伪 Bézout 环的有限生成除子全为主除子；Prüfer 环的有限生成分式理想可逆，其逆也有限生成；Krull 环的除子全有限生成且成群（第 1 节习题 11）。这验证题首的蕴含。
+
+**(a)** 非主的 Dedekind 环如 $\mathbb Z[\sqrt{-5}]$ 是伪 Prüfer 而非伪 Bézout：理想 $(2,1+\sqrt{-5})$ 为指数 $2$ 的理想，若主，则生成元的范数为 $2$，但 $a^2+5b^2=2$ 无整数解。它是有限生成除性理想，若伪 Bézout 应为主。因子分解环 $k[X,Y]$ 是伪 Prüfer 而非 Prüfer，因为 $(X,Y)$ 的除性包是全环，它本身非除性，故不可逆。值群为 $\mathbb Q$ 的非离散赋值环是伪 Bézout，因而伪 Prüfer，但若是 Krull，则其唯一非零素理想处应为离散赋值环，矛盾。
+
+**(b)** 把所给的序写成实坐标 $(\alpha,\beta-\theta\alpha)$ 的乘积序，故 $\mathbb R^2$ 确为完全格序。令 $R=k[\mathbb Q^2]$，$K=\operatorname{Frac}R$。由第 1 节习题 22 的构造，$A=B\cap R$ 正是所有指数均满足 $\alpha\ge0,\ \beta-\theta\alpha\ge0$ 的群多项式所成的环。任一有理指数都可加某个有理正指数进入此锥，故 $\operatorname{Frac}A=K$。写 $v_1,v_2$ 为在支集上取 $\alpha,\beta-\theta\alpha$ 最小值的实赋值，则 $A=R\cap V_1\cap V_2$。如第 1 节习题 22 (c) 所证，$R$ 完全整闭（它是相继整扩张的 Noether Laurent 多项式环之并，乘幂条件可收缩到同一有限层）。两个实型赋值环也完全整闭，因此 $A$ 完全整闭。
+
+题示的群识别对这个交环不成立：$R$ 的单位都是常数乘单项式，而 $A$ 的单位只能是非零常数，所以 $1+e^{(0,1)}$ 的整除类不能由一个单项式表示。不过可直接求所需的有限生成除子的逆。取有理数 $b$ 满足 $\theta<b<\theta+1$，置 $h=(0,1)$、$k_1=(1,b)$、$t=b-\theta\in(0,1)$，并令 $I=(e^h,e^{k_1})A$。其逆理想 $J=A:I$ 包含于 $R$，因为 $e^h$ 在 $R$ 中可逆。由乘单项式平移支集，$J$ 恰由支集满足
+$$
+\alpha\ge0,\qquad \beta-\theta\alpha\ge-t
+$$
+的群多项式组成。后一等号只能在有理指数 $-k_1$ 达到（$\theta$ 无理），但该指数第一坐标为负，故 $J$ 的任何非零元在 $v_2$ 上严格大于 $-t$。其下确界却为 $-t$，因为可取 $\alpha=0$、$\beta$ 为从上逼近 $-t$ 的有理数。
+
+若 $J$ 的除子有有限生成代表，该代表必包含于除性理想 $J$。给它有限个非零生成元，选有理数 $s$ 严格大于 $-t$ 且不大于这些元的最小 $v_2$ 值。主分式理想 $e^{(0,s)}A$ 包含所有这些生成元（两个坐标检查），因此包含它们的除性包；但它缺少 $J$ 中一个第二值位于 $(-t,s)$ 的单项式，矛盾。所以 $J$ 的除子非有限生成。由于完全整闭环中 $\operatorname{div}J$ 正是 $\operatorname{div}I$ 的逆，有限生成除子并不成群，故 $A$ 非伪 Prüfer。
+
+**(c)** 第 1 节习题 30 (c) 给出 $\mathrm D_f(A[X])$ 是 $\mathrm D_f(A)$ 与 $K[X]$ 的分式主理想群的幺半群直积。若前者中的 $\mathrm D_f(A)$ 已成群，直积也成群，故 $A[X]$ 伪 Prüfer。
+
+**(d)** 写 $B$ 为整闭包，$\operatorname{Frac}B=L$。若 $\mathfrak a$ 是 $A$ 的有限生成分式理想，取有限生成 $\mathfrak d$ 使 $\operatorname{div}_A(\mathfrak a\mathfrak d)=0$。于是 $\mathfrak a\mathfrak d\subset A$ 且除性包为 $A$。由第 1 节习题 29 (a)，$\widetilde{\mathfrak a\mathfrak dB}$ 的收缩包含 $1$；它又包含于 $B$，故等于 $B$。因此扩张到 $B$ 的 $\operatorname{div}_B(\mathfrak aB)$ 在有限生成除子幺半群中有逆。
+
+对任一 $x\in L$，仿习题 16 写非零 $F\in A[T]$ 为 $(T-x)G(T)$。令 $\mathfrak a,\mathfrak b$ 分别为 $F$ 在 $A$、$G$ 在 $B$ 的系数理想。Gauss 最小值论证说明：任一含 $\mathfrak aB$ 的主分式理想也含 $(B+Bx)\mathfrak b$，而 $\mathfrak aB$ 自身包含于后者（由乘积系数的关系）。故
+$$
+\operatorname{div}_B(\mathfrak aB)
+=\operatorname{div}_B(B+Bx)+\operatorname{div}_B(\mathfrak b).
+$$
+左边已在有限生成除子幺半群中可逆，故右边每个加数都可逆。缩放可知二元生成理想的除子都可逆。对更多生成元，写其理想为三个较小理想的和，使各两两和都减少生成元个数。恒等式
+$(I+J)(J+H)(H+I)=(I+J+H)(IJ+JH+HI)$
+及归纳给出左边除子可逆，故 $I+J+H$ 的除子也可逆。于是 $\mathrm D_f(B)$ 成群。
+
+**(e)** 在第 1 节习题 30 (d) 取 $B$ 为离散赋值环、$\pi$ 为其一致化元。令
+$A_n=B[\pi^{-n}X,\pi^{-n}Y]$。
+各环是二元多项式唯一分解整环，分式域均为 $K(X,Y)$，并且按 $n$ 递增。任意常数项在 $B$ 内的 $K[X,Y]$ 多项式都进入某一层，因为对每个正次数单项式，足够大的 $n$ 可使其系数乘上对应的 $\pi$ 正幂而入 $B$。所以它们的并正是该题中的环；它不是正则整闭，因而也非伪 Prüfer。
+
 ---

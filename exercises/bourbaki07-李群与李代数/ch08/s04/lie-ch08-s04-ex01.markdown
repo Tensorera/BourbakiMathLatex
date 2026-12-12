@@ -34,4 +34,8 @@ $$
 
 ## 解答
 
+将递推首因子改读为 $X_{-\alpha_1}^{\lambda}$。记首位添加算子为 $F_\beta$、题定权算子为 $H_\alpha$、递推算子为 $E_\alpha$。递推即 $[E_\alpha,F_\beta]=-\delta_{\alpha\beta}H_\alpha$。各 $H_\alpha$ 同时在字基上对角，故彼此交换；添加 $\beta$ 使 $H_\alpha$ 的权减少 $n(\beta,\alpha)$，所以 $[H_\alpha,F_\beta]=-n(\beta,\alpha)F_\beta$。递推的每个非零项从原字恰删掉一个 $\beta$（对字长归纳），故 $[H_\alpha,E_\beta]=n(\beta,\alpha)E_\beta$。这验证引理 1。
+
+三个族的字长次数分别为 $1,0,-1$，分别验证独立即可。$F_\beta$ 在空字上的像彼此独立。若 $\sum_\alpha c_\alpha H_\alpha=0$，与各 $F_\beta$ 作括号，Cartan 矩阵可逆给所有 $c_\alpha=0$。若 $\sum_\alpha d_\alpha E_\alpha=0$，与 $F_\beta$ 作括号得 $d_\beta H_\beta=0$；刚证各 $H_\beta$ 非零，所以 $d_\beta=0$。引理 2 因此成立。由 $\mathfrak a$ 的生成关系表示，指定像唯一延拓为李代数表示 $\rho_\lambda$。
+
 ---

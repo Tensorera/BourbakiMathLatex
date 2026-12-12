@@ -6,4 +6,6 @@
 
 ## 解答
 
+在第 11 题取 $Y=\{y,x\}$、$Z=\varnothing$，并规定 $y<x$。此时 $\mathfrak a_Y=[L(X),L(X)]$。题中条件迫使内层字母为 $y$、$m(x)=p\ge1$，而 $m(y)=q\ge0$ 任意。按第 11 题的算子排列，得到的基本族正是 $(\operatorname{ad}y)^q(\operatorname{ad}x)^p(y)$。
+
 ---

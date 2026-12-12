@@ -12,4 +12,10 @@
 
 ## 解答
 
+**a)** 写 $z_i=e^{\varepsilon_i}$。各坐标圆的基本字符给 $X(T)=\bigoplus\mathbf Z\varepsilon_i$，Weyl 群置换坐标。乘足够大的 $(z_1\cdots z_n)^m$ 清除负次数，所得为普通对称整多项式，故有题述形式。
+
+**b)** 复化的 Lie 代数为 $\mathfrak{gl}_n$，$\bigwedge^r$ 标准模唯一最高权为 $\varepsilon_1+\cdots+\varepsilon_r$，最高向量 $e_1\wedge\cdots\wedge e_r$；按指数矩阵可把该向量生成到所有外幂基向量，所以该模简单。紧群连通，群不变子空间也是 Lie 不变子空间。
+
+**c)** 这些角色为 $z_i$ 的基本对称多项式 $s_r$，最后一项是行列式字符且可逆。a) 和整系数对称多项式基本定理给不变 Laurent 环为 $\mathbf Z[s_1,\ldots,s_n,s_n^{-1}]$，由 Weyl 角色限制同构得答案。
+
 ---

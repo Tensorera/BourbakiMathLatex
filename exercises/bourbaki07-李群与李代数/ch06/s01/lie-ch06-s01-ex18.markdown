@@ -8,4 +8,6 @@
 
 ## 解答
 
+若 \(\alpha,\beta\in R\setminus P\) 且 \(\alpha+\beta\in R\)，抛物性 \(P\cup(-P)=R\) 给 \(-\beta\in P\)。若 \(\alpha+\beta\in P\)，闭性会使 \((\alpha+\beta)+(-\beta)=\alpha\in P\)，矛盾。故 \(\alpha+\beta\in R\setminus P\)，即补集闭。
+
 ---

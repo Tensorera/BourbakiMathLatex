@@ -6,4 +6,6 @@
 
 ## 解答
 
+限制形式幂级数环是 $A[X_1,\ldots,X_n]$ 关于 $\mathfrak a A[X_1,\ldots,X_n]$ 的分离完备化：模各 $\mathfrak a^r$ 只剩有限个非零系数，而相容的模 $\mathfrak a^r$ 多项式凭 $A$ 的完备性唯一恢复全部系数。其第一级商是 $(A/\mathfrak a)[X_1,\ldots,X_n]$，由习题 21 c) 所证的一般多项式结论为 Nagata 环。应用习题 20 得所求。
+
 ---

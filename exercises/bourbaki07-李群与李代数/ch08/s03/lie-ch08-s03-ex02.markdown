@@ -10,4 +10,8 @@
 
 ## 解答
 
+若严格按题首“极小”理解，$\mathfrak h$ 本身为约化子代数且包含于全部候选中，因而非零半单 $\mathfrak g$ 时这是唯一的极小元。参考题与后半段实际针对极大元。
+
+由上一题，极大真约化子代数恰对应极大真闭对称根子集。不可约分量中，第 VI 章 §4 习题 4 给两类代表。若最高根 $\widetilde\alpha=\sum_i n_i\alpha_i$ 中 $n_i=1$，删掉有限图顶点 $i$ 得秩 $\ell-1$ 的子系。若 $n_i$ 是素数，取扩展图删掉 $i$，即取基 $\{-\widetilde\alpha\}\cup\{\alpha_j:j\ne i\}$ 的满秩子系。以 Weyl 变换搬运即给全部。在可约情形只在一个不可约分量作极大真替换，其他分量全取，否则可再扩大。中心为 $\bigcap_{\alpha\in P}\ker\alpha\subset\mathfrak h$，维数 $\operatorname{rk}R-\operatorname{rk}P$。所以参考题 a) 的中心维数为 $1$，b) 的为 $0$，原句顺序应对调。
+
 ---

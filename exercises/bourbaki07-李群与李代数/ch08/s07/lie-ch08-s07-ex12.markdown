@@ -18,4 +18,6 @@ $$
 
 ## 解答
 
+在 $\mathfrak{sl}_3$ 的伴随模中，$\lambda=\alpha_1+\alpha_2$。权 $\alpha_1$ 出现，但 $\lambda-\alpha_1=\alpha_2$ 对 $\alpha_1^\vee$ 取值 $-1$，不是占优权。
+
 ---

@@ -4,4 +4,6 @@
 
 ## 解答
 
+定义 $\mathfrak P(E)/R\to\mathfrak P(A)$ 为 $[X]\mapsto X\cap A$。定义 $R$ 正是说此值相同，故该映射良定义而且单射。对任意 $Y\subset A$，取 $X=Y$ 即知它满射。所要求方向的双射为逆映射 $Y\mapsto[Y]$。
+
 ---

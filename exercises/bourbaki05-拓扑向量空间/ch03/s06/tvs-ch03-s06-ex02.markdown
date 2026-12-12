@@ -10,4 +10,22 @@
 
 ## 解答
 
+**a)** 由于每层指标集可数，由 E1) 且 $W$ 吸收，
+$$
+E=\bigcup_{c\in C_0,\ m\ge1}u^{-1}(\phi_0(c)\cap mW).
+$$
+Baire 性给出一个非贫集 $M_0$。若已选非贫 $M_k$，用 E2) 将它分为可数个子块 $u^{-1}(\phi_{k+1}(c')\cap m_kW)$ 的并。至少一个子块非贫，选择它作为 $M_{k+1}$，并可取 $m_{k+1}=m_k$。如此得到一条分支及所有所需的非贫集。
+
+若 $W$ 闭，取 E3) 保证收敛的数 $\rho_k$，再选 $0<\nu_k\le\rho_k$，使 $\sum_{k\ge1}\nu_km_k\le\varepsilon$。当 $x_k\in\nu_kM_k$ 时，写 $x_k=\nu_kz_k$。$u(z_k)\in\phi_k(c_k)$，故 E3) 保证 $\sum_k u(x_k)$ 收敛。并且 $u(z_k)\in m_kW$，所以任一部分和都在 $\varepsilon W$ 内，闭性给出极限也在其中。
+
+原题没有规定 $W$ 闭，此时最后一个结论不成立。取 $E=F=\ell^2$、$u$ 恒等，取不连续的实代数线性型 $\ell$，令 $W=\{|\ell|\le1\}$。令各层 $C_k$ 都为正整数，筛映射为恒等，且 $\phi_k(m)=mB$（$B$ 为闭单位球）。这满足 E1)、E2)、E3)，沿分支取可和的系数界即可。任一分支固定一个 $m$，各 $M_k$ 都含 $mB\cap\ker\ell$。给任意正数 $\nu_k$，取 $\|a\|<m\nu_1/2$ 且 $|\ell(a)|>\varepsilon$，这可由 $\ell$ 不连续做到。$\ker\ell$ 稠密，故可依次选 $x_k\in\nu_kmB\cap\ker\ell$，使第 $k$ 步的剩余 $a-\sum_{j=1}^k x_j$ 的范数小于 $\min(m\nu_{k+1}/2,2^{-k})$。这样 $\sum_kx_k=a\notin\varepsilon W$。所以任意 $W$ 时 a) 只能保证和在 $\varepsilon\overline W$ 中。
+
+**b)** 在 $W$ 闭的必要修正下，记 $A=u^{-1}(W)$。由 a) 取 $\nu_k$ 和 $M_k$。$M_k$ 凸均衡且非贫，故其闭包有非空内部并为零邻域。取递减可数零邻域基 $U_k$，并取开零邻域
+$$
+V_k\subset U_k\cap\nu_k\overline{M_k}.
+$$
+给定 $a\in\overline A$，先取 $x_0\in A$ 使 $a-x_0\in V_1$。若已令剩余 $r_{k-1}=a-\sum_{j=0}^{k-1}x_j\in V_k$，则 $r_{k-1}\in\nu_k\overline{M_k}$。故可取 $x_k\in\nu_kM_k$ 使 $r_k\in V_{k+1}$。从而 $\sum_{j=0}^k x_j\to a$。由 a)，$\sum_{k\ge1}u(x_k)$ 收敛到某个 $y\in\varepsilon W$。闭图像性质给出 $u(a)=u(x_0)+y\in W+\varepsilon W=(1+\varepsilon)W$。于是 $\overline A\subset(1+\varepsilon)A$。若 $W$ 不闭，a) 所给反例中 $A=W$ 稠密，但 $(1+\varepsilon)W$ 为真子集，也直接否定 b) 的字面版本。
+
+**c)** 对 $F$ 中每个闭凸均衡零邻域 $W$，可应用修正后的 b)。$A$ 凸均衡且吸收 $E$，故 $E=\bigcup_{n\ge1}n\overline A$。由 Baire 性，$\overline A$ 有内点，因凸均衡它是零邻域。取例如 $\varepsilon=1$，b) 给出 $\frac12\overline A\subset A$，所以 $A$ 是零邻域。此类 $W$ 组成 $F$ 的零邻域基，故 $u$ 连续。这一结论不受前两问缺少闭性影响。
+
 ---

@@ -8,4 +8,8 @@
 
 ## 解答
 
+写 $L=\mathcal C^\infty\mathfrak g$。$\mathfrak z=Z_{\mathfrak g}(L)$ 是理想，由第 12 题，取幂零子代数 $\mathfrak t$ 使 $\mathfrak g=L+\mathfrak t$。因此 $\mathfrak g_1=\mathfrak z+\mathfrak t$ 是子代数。其下中心列稳定项 $L_1$ 包含于 $L$，因为逐项包含于 $\mathfrak g$ 的下中心列。它也包含于 $\mathfrak z$，因为 $\mathfrak g_1/\mathfrak z$ 为幂零代数 $\mathfrak t$ 的同态像。再用第 12 题写 $\mathfrak g_1=L_1+\mathfrak b$，其中 $\mathfrak b$ 幂零。由 $\mathfrak g=L+\mathfrak g_1$ 和 $L_1\subseteq L$ 得 $\mathfrak g=L+\mathfrak b$。
+
+取 $y\in\mathfrak z\setminus L$，写成 $x+x'$（$x\in\mathfrak b,\ x'\in L_1$），可知 $x\ne0$ 且 $x\in\mathfrak z$。所以 $\mathfrak z\cap\mathfrak b$ 是 $\mathfrak b$ 的非零理想，由第 3 题（a）含有一个非零的 $v\in Z(\mathfrak b)$。它还中心化 $L$，故中心化 $L+\mathfrak b=\mathfrak g$。
+
 ---

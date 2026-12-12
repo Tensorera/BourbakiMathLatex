@@ -18,4 +18,16 @@
 
 ## 解答
 
+Krull 赋值的逼近定理允许选出题述的 $x$（可先对 $x^{-1}$ 指定 $\mathfrak p$ 处为 $-1$、其他处非负）。在 $\mathfrak p$ 处 $A[x]$ 的赋值非负，故对于 $a\in x^nB\cap A$，$v_{\mathfrak p}(a)\ge n$。反之若该不等式成立，则 $a/x^n$ 在 $\mathfrak p$ 处非负，在其他高度 $1$ 处也非负（因为 $x$ 在那里赋值非正）。因此 $a/x^n\in A$。这同时给出 (i) 及
+$$
+x^nB\cap A=\mathfrak p^{(n)}.
+$$
+$B/xB$ 由 $A$ 的像生成，核为 $\mathfrak p$，得到 (ii)。$B/x^nB$ 有由 $x^jB$ 所给的有限滤过，每个分次层是 $B/xB$ 的循环商模，故为 Noether 环，得到 (iii)。它是 $A/(x^nB\cap A)$ 上有限的（由 $1,x,\ldots,x^{n-1}$ 生成），习题 6 c) 给出 (iv)；上述交式给出 (v)。
+
+最后，每一非零 $a\in A$ 只在有限多个 $\mathfrak p$ 处有正赋值 $v_{\mathfrak p}(a)$，且
+$$
+aA=\bigcap_{v_{\mathfrak p}(a)>0}\mathfrak p^{(v_{\mathfrak p}(a))}.
+$$
+因此 $A/aA$ 嵌入有限个 Noether $A$-模 $A/\mathfrak p^{(v_{\mathfrak p}(a))}$ 的积，自己也是 Noether 模。任意非零理想含某个这样的 $a$，其模 $aA$ 有限生成，所以自身也有限生成。
+
 ---

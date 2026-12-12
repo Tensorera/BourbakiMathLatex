@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $U=S(A\setminus\mathfrak q)=\{st:s\in S,\ t\notin\mathfrak q\}$。两次局部化与 $U^{-1}A$ 有同一泛性质，因为将这两个集合的像变为单位恰好等价于将 $U$ 变为单位。与 $U$ 不相交的素理想恰是同时避开 $S$ 与 $A\setminus\mathfrak q$ 的素理想，也就是所述包含于 $\mathfrak q$ 且与 $S$ 不相交的素理想。因此由练习 1，题中的 $S'$ 正是 $\tilde U$；局部化不受饱和化影响，故结论成立。
+
 ---

@@ -30,4 +30,14 @@ $$
 
 ## 解答
 
+**a)** 乘法相容由 $\mathcal F_i\mathcal F_j\subseteq\mathcal F_{i+j}$。每个齐次商可从对应项提升，故 $f$ 满射；其核是 $\bigoplus_i\mathcal F_{i+1}v^{-i}=v\mathcal A$。
+
+**b)** 逐项求值是环满射（常数在定义域）。对每一项，$a_i(v^{-i}-v_0^{-i})$ 被 $v-v_0$ 整除，且其商仍在 $\mathcal A$：若 $i>0$，除式的负幂只到 $v^{-i}$，而 $a_i\in\mathcal F_i\subseteq\mathcal F_j$ 对所有 $j\le i$；若 $i\le0$，就是普通多项式除法。逐项相加，$\sum a_i v^{-i}$ 模 $(v-v_0)$ 等于其值，得到恰当的核。
+
+**c)** 每个 Laurent 多项式乘足够大的 $v$ 幂都进入 $A[v]$，故该商逐元素被 $v$ 的某个幂杀掉。
+
+**d)** $A[v,v^{-1}]$ 在 $k[v]$ 上无挠（取 $A$ 的一组 $k$-基即见），故其子模 $\mathcal A$ 无挠。PID 上无挠模平坦，得结论。
+
+**e)** 应取 $\mathcal A$ 的理想。逐系数取剩余映射 $A\to k$，正次过滤项 $\mathfrak m^i$ 全被杀掉，得到环同态 $\mathcal A\to k[v]$。它限制在 $k[v]$ 上是恒等，故其核 $S$ 为理想且 $\mathcal A=k[v]\oplus S$。
+
 ---

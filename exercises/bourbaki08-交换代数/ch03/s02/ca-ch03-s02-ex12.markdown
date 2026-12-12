@@ -16,4 +16,14 @@
 
 ## 解答
 
+**(a)** 在模 $\mathfrak m^{i+1}$ 的商中，一个元素恰是次数 $0,\ldots,i$ 的有限项多项式；相容性固定每个次数的齐次部分。因此逆极限正是题定的级数，乘法按次数作有限卷积。同时，$\hat A\to A/\mathfrak m^{i+1}$ 的核按此下标是 $\overline{\mathfrak m^{i+1}}$，即次数至少为 $i+1$ 的级数。
+
+**(b)** $S=\sum_{n\ge1}X_n^n$ 属于 $\hat{\mathfrak m}=\overline{\mathfrak m}$。若 $S\in\hat A\mathfrak m$，其某个有限表示只需使用有限个生成变量 $X_i$，因为 $\mathfrak m$ 由各变量生成。将这些变量置零，$S$ 仍有无穷多个非零项，矛盾。
+
+**(c)** 若 $|K|=q$ 且有 $N=n^2$ 个变量，次数 $n$ 齐次空间的维数为 $D=\binom{N+n-1}{n}$。乘积的 $n$ 次项由各因子的次数 $1,\ldots,n-1$ 决定，这些低次项合计维数 $S=\binom{N+n-1}{n-1}-1$。$k$ 个乘积之和因而至多能给出 $q^{2kS}$ 种 $n$ 次项，而 $D=n(S+1)$。取 $n>2k$ 就小于全部的 $q^D$ 种，得到题定的 $F_n$。
+
+把变量分成互不相交的有限块，第 $n$ 块有 $n^2$ 个变量。对 $n\ge3$ 可在第 $n$ 块选 $F_n$，令其不能由 $\lfloor(n-1)/2\rfloor$ 个乘积得到。级数 $F=\sum_{n\ge3}F_n$ 属于 $\overline{\mathfrak m^2}$。若它是 $k$ 个 $\hat{\mathfrak m}$ 中元素的乘积之和，只保留第 $n$ 块变量并取 $n$ 次项，即违背足够大的 $n$ 的构造。故 $F\notin(\hat{\mathfrak m})^2$。
+
+部分和关于 $\hat{\mathfrak m}$-进拓扑 Cauchy，因为每个齐次多项式 $F_n$ 属于 $(\hat{\mathfrak m})^n$。若存在极限，它也必须是较粗的次数拓扑下的极限 $F$。但所有部分和在 $\hat{\mathfrak m}$-进开闭理想 $(\hat{\mathfrak m})^2$ 内，$F$ 不在其中，矛盾。
+
 ---

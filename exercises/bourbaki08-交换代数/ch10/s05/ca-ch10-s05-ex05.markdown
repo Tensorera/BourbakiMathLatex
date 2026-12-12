@@ -6,4 +6,6 @@
 
 ## 解答
 
+记 $d=\dim R$、$e=\operatorname{edim}A$、$m=\mu_R(I)$。习题 3 的极小生成组版本给 $h_1(A)=m-d+e$，而 $\delta(A)=e-\dim A$。由习题 4，$A$ 完全交等价于 $h_1(A)=\delta(A)$，即 $m=d-\dim A=\operatorname{ht}I$。在正则局部环，这个等式等价于 $I$ 的极小生成组完全割，因为高度等于相对深度，且等于生成元数。故得所问。若 $I=0$，取空序列。
+
 ---

@@ -6,4 +6,11 @@
 
 ## 解答
 
+取 $A=\mathbb Z$、$E=\mathbb Z/2$，用正合列
+$$
+0\longrightarrow\mathbb Z/2\xrightarrow{\bar1\mapsto\bar2}\mathbb Z/4
+\longrightarrow\mathbb Z/2\longrightarrow0 .
+$$
+两端的模只有自身和零两个子模，所以 $E$ 对它们相对平坦。但把首箭头与 $E$ 张量，得到 $\mathbb Z/2\to\mathbb Z/2$ 的零映射，故 $E$ 对中项不相对平坦。
+
 ---

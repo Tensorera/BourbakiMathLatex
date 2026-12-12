@@ -8,4 +8,23 @@
 
 ## 解答
 
+**a)** 若 $f$ 可测，则
+\[
+D_f=(T\times\{0\})\cup\bigcap_{m\ge1}\;\bigcup_{q\in\mathbb Q_{\ge0}}
+\{t:f(t)>q-1/m\}\times[0,q).
+\]
+对 $x>0$，右边的条件等价于每个 $m$ 均有 $q>x$ 且 $f(t)>q-1/m$，即 $x\le f(t)$。乘积可测性因此给出必要性。也可把严格下图写成可数个可测矩形的并，剩下的有限值图像在每个 $K\times\mathbb R$ 中为零，由 Tonelli 和单点截面的零测度得出。
+
+反之，对任一紧集 $K\subset T$，将 $D_f$ 限制到 $K\times[0,m]$。这一集合可积，故由可积集合的 Fubini 推论，对几乎每个 $0<x<m$，$K\cap\{f\ge x\}$ 可测。用全部整数 $m$ 得到稠密的 $H\subset(0,\infty)$，并取其中一个可数稠密子集。对 $a\ge0$，$\{f>a\}\cap K$ 是 $q\in H,\ q>a$ 所对应 $\{f\ge q\}\cap K$ 的可数并。于是 $f|_K$ 可测。遍历 $K$ 即得结论。
+
+**b)** 第二因子 $\mathbb R$ 在无穷远处可数，Tonelli 给出
+\[
+(\mu\otimes\nu)(D_f)=\int_T \nu([0,f(t)])\,d\mu(t)=\int_T f\,d\mu .
+\]
+此处的非负积分包括无穷值，故两边有限同时发生，结合 **a)** 即得可积性的等价。在有限时交换积分次序得
+\[
+\int_T f\,d\mu=\int_0^\infty\mu(\{t:f(t)\ge x\})\,dx.
+\]
+分层函数式中应取 $f^{-1}([x,+\infty])$。若 $x>0$，其值至多 $x^{-1}\int f\,d\mu$；$x=0$ 的值可以无穷，不影响积分。
+
 ---

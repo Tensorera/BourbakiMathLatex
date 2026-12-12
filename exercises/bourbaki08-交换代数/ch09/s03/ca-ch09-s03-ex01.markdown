@@ -32,4 +32,20 @@ $$
 
 ## 解答
 
+**a)** 关系表明 $Z$ 中心且 $Z^2=0$，并允许把 $Y$ 越过 $X$，每次只多出一个 $Z$ 项。由 $[Y,X^{-1}]=-X^{-1}[Y,X]X^{-1}$ 及相应的 $Y^{-1}$ 公式，对逆元也能作同样交换。附有因子 $Z$ 的词可自由重排，因为交换所增的项含 $Z^2$。故题中的表达式张成。
+
+为见其唯一性，设 $R=\mathbb F_p[x^{\pm1},y^{\pm1}]$，在 $R\oplus\epsilon R$ 中定义
+$$
+(f+\epsilon g)(h+\epsilon j)=fh+\epsilon(fj+gh-\partial_y f\,\partial_x h).
+$$
+这是结合代数：展开三个因子的两个乘积时，交叉项的相等正是 $\partial_y(fh)=f\partial_y h+h\partial_y f$ 与 $\partial_x(h\ell)=h\partial_x\ell+\ell\partial_xh$。其中 $x,y$ 可逆，$xy-yx$（取上述乘法）等于 $\epsilon$，且 $\epsilon$ 中心、平方为零。因此 $A$ 映到此代数，并把所有 $X^\alpha Y^\beta$ 及 $ZX^\alpha Y^\beta$ 送到其显然线性无关的 Laurent 基。于是 $A/\mathfrak z=R$，且 $\mathfrak z=\epsilon R$ 中心。
+
+**b)** 写 $[a,b]=cZ$，由 a) 这是中心元。由每个交换子展开一项可得 $[a^k,b]=k a^{k-1}[a,b]$（$k=0$ 时右侧解释为零），故 $a^p$ 中心。
+
+**c)–d)** 每个 $s\in S$ 的 $p$ 次幂属于 $S$ 且中心。若 $sa=0$ 或 $as=0$，在 $R$ 中约化先得 $a\in\mathfrak z$；在 $\mathfrak z=\epsilon R$ 上，乘以 $s$ 只是乘以 $\bar s\ne0$，所以 $a=0$。因此可在左右两边作 Ore 分式（如 $as^p=s(s^{p-1}a)$），也可直接对中心乘性集 $\{s^p:s\in S\}$ 局部化，因在此环中每个 $s$ 已可逆。分母均为非零因子，故 $A\hookrightarrow B$。
+
+**e)–f)** 中心局部化后 $Z$ 及 $BZ$ 仍中心，且 $(BZ)^2=0$。模 $BZ$ 所做的局部化正是以 Laurent 整环所有非零元为分母，得 $\mathbb F_p(x,y)$。一个分式若约化非零，其分子在 $S$ 中，故可逆。$BZ$ 中的元素平方为零，故 $BZ$ 正是不可逆元的集合。
+
+**g)** 一个如题的子域必含有 $x,y$ 剩余类的两个提升。任意此二提升只分别比 $X,Y$ 多 $BZ$ 中的中心元，故交换子仍为 $Z\ne0$，而在域中它们必须交换，矛盾。
+
 ---

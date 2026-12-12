@@ -18,4 +18,14 @@
 
 ## 解答
 
+**(a)** $\langle x\rangle$ 是 $x$ 的迭代 $p$-幂张成的交换 $p$-代数，因为 $\operatorname{ad}(x^{[p^i]})=(\operatorname{ad}x)^{p^i}$ 表明这些迭代幂互相交换。其 $p$-映射对完美域的 Frobenius 半线性。第一章 §1 第 23 题的稳定像、稳定核分解给出 $x=s+n$。稳定像上的双射限制于 $\langle s\rangle$ 仍双射（有限维及完美性），稳定核上的映射幂零，故 $s,n$ 具有所述性质。任一半单元素属于稳定像，任一幂零元素属于稳定核，所以分解唯一。
+
+对任一 $p$-同态，$f(n)$ 的某个迭代 $p$ 幂为零，因此是幂零矩阵。而 $s$ 可在 $\langle s\rangle$ 中写成若干正迭代 $p$ 幂的线性组合，因为其 $p$-映射满射。故 $f(s)$ 满足一个形如 $T-\sum_{i\ge1}a_iT^{p^i}$ 的多项式，导数为 $1$，所以可对角化于代数闭包。两像交换且和为 $f(x)$，即为矩阵 Jordan 分解。伴随表示是 $p$-同态，因此尤其适用。
+
+**(b)** 若 $[x,\mathfrak c]\subseteq\mathfrak b\subseteq\mathfrak c$，则 $\operatorname{ad}x$ 的每个正次幂都把 $\mathfrak c$ 映入 $\mathfrak b$。由（a），$\operatorname{ad}s,\operatorname{ad}n$ 是其矩阵 Jordan 分量，可以写成无常数项的多项式（若算子可逆，在最小多项式的余类中调整常数项；若它奇异，两个分量都消去其零空间）。于是 $s,n$ 也满足所给包含式。取 $\mathfrak b=\mathfrak c$ 为某 Cartan 子代数，它等于自己的正规化子，所以可分解。
+
+**(c)** 几个可交换半单元素的 $p$-包络互相交换。它们各自的 $p$-映射都双射，因此在这些交换包络之和上仍满射，进而双射（有限维及完美性）。该和的每个元素都半单，因为限制到其生成的 $p$-子代数仍双射。这证明可交换半单元素的任意有限线性组合仍半单。对于 $x\in\mathfrak h=Z_{\mathfrak g}(\mathfrak t)$，其分量 $s,n$ 也在 $\mathfrak h$（或直接因它们在 $\langle x\rangle$ 中）。故 $\mathfrak t+ks$ 交换且所有元素半单，极大性给 $s\in\mathfrak t$。于是 $\operatorname{ad}_{\mathfrak h}x=\operatorname{ad}_{\mathfrak h}n$ 幂零，Engel 定理给 $\mathfrak h$ 幂零。
+
+最后，$\mathfrak t\subseteq\mathfrak h$，且 $\operatorname{ad}(\mathfrak t)$ 各算子半单，由此 $\mathfrak g^0(\mathfrak h)\subseteq\mathfrak g^0(\mathfrak t)=Z_{\mathfrak g}(\mathfrak t)=\mathfrak h$。反包含由 $\mathfrak h$ 幂零成立，所以 $\mathfrak h$ 是 Cartan 子代数。有限域完美，故所述存在性在有限域上也成立。
+
 ---

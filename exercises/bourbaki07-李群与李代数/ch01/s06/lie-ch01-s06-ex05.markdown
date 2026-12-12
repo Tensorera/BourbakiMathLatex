@@ -10,4 +10,6 @@
 
 ## 解答
 
+取 Levi 子代数 $\mathfrak s$，令它伴随作用于 $\mathfrak r$。所给各特征理想均在此作用下稳定，因此一维相邻商都是一维 $\mathfrak s$-模。由于 $\mathfrak s=[\mathfrak s,\mathfrak s]$，这些一维作用均为零。由 Weyl 完全可约性，将旗逐层取补，知整个 $\mathfrak r$ 作用平凡。所以 Levi 半直积实际为直积 $\mathfrak s\times\mathfrak r$。
+
 ---

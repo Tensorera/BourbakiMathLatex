@@ -6,4 +6,6 @@
 
 ## 解答
 
+用常用的优良环定理可直接证明：任一域是优良环，有限型代数及其任意局部化仍优良；优良环的形式纤维几何正则。故题中的本质有限型代数是 $G$ 环。这里使用的是对任意域（包括不完全域）的定理。按题述局部表述，令 $C$ 为多项式环的相应局部环。$C$ 同样是 $G$ 环，故 $\widehat C$ 在 $\mathfrak rC$ 的形式纤维几何正则，特别其在 $\mathfrak q$ 的局部化 $(\widehat C)_\mathfrak q/\mathfrak r(\widehat C)_\mathfrak q$ 正则，这也验证提示所要求的环。参见 [有限型扩张的优良性](https://stacks.math.columbia.edu/tag/07QS)。
+
 ---

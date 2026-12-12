@@ -10,4 +10,8 @@
 
 ## 解答
 
+由本节定理 2，任一 Cartan 子代数 $\mathfrak h$ 都交换且其各元素在伴随表示下半单。若有交换子代数包含 $\mathfrak h$，它包含在 $\mathfrak h$ 的中心化子中，进而包含在其正规化子 $\mathfrak h$ 中，故 $\mathfrak h$ 是 $E$ 的极大元。
+
+反过来，若 $\mathfrak a\in E$，在其中心化子中取一个 Cartan 子代数（特征零域无限，故存在）。由本节命题 10，这也是 $\mathfrak g$ 的 Cartan 子代数且含 $\mathfrak a$。若 $\mathfrak a$ 极大，则两者相等。最后，任一半单元素张成一个属于 $E$ 的直线，包含于某个极大元（有限维），故在某个 Cartan 子代数中。
+
 ---

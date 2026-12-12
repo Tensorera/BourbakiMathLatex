@@ -12,4 +12,14 @@ Card $(\mathbf{A} \cap \mathbf{B}) = \lambda$ ，并且存在一个 $r \leqslant
 
 ## 解答
 
+英文印本及题面中的 (ii) 写成了 $|A|\ge h$，但所求结论需 $|A|\le h$。按印本取 $|E|=4$、$\mathfrak L$ 为全部三元集、$\mathfrak G$ 为全部二元集、$\lambda=h=1,k=2,l=6$。每个三元集与二元集相交，而每点在两类中各出现三次，所有原假设成立。结论却要求 $4\le2$。
+
+以下证 $|A|\le h$ 的正确版本。记 $n=|E|$、$s=|\mathfrak L|,t=|\mathfrak G|$、$r_x$ 为 $x$ 的 $\mathfrak L$ 次数，令 $R=\sum_x r_x,T=\sum_x(l-r_x)$。按成员计数得到 $R\le sh,T\le tk$；按交集计数得到 $\sum_x r_x(l-r_x)=\sum_{A,B}|A\cap B|\ge\lambda st$。另一方面，Cauchy–Schwarz 给出
+\[
+\sum_x r_x(l-r_x)
+=lR-\sum_xr_x^2\le lR-\frac{R^2}{n}=\frac{RT}{n}
+\le\frac{sthk}{n}.
+\]
+所以 $n\le hk/\lambda$。因 $s,t,\lambda$ 皆正，等号要求各步均取等。这等价于每个 $|A|=h$、$|B|=k$、每对交大小 $\lambda$，且 Cauchy–Schwarz 的等号条件要求所有 $r_x$ 相等。反过来这些条件使每步等式成立，故也充分。
+
 ---

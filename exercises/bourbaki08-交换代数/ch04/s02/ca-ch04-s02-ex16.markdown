@@ -6,4 +6,6 @@
 
 ## 解答
 
+若 $x\in\mathfrak q+Axy$，则 $(1-a y)x\in\mathfrak q$ 对某个 $a$ 成立。$y$ 在 $A/\mathfrak p$ 中非单位，故 $1-a y\notin\mathfrak p$。它在准素商 $A/\mathfrak q$ 上乘法单射，迫使 $x\in\mathfrak q$，矛盾。因此 $x\notin\mathfrak a$。又 $\sqrt{\mathfrak a}=\mathfrak p$ 由 $\mathfrak q\subseteq\mathfrak a\subseteq\mathfrak p$。$y$ 不在这个根中却零化非零类 $x+\mathfrak a$，所以 $\mathfrak a$ 不准素。
+
 ---

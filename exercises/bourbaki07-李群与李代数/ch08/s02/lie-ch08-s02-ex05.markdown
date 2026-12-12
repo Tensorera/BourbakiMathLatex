@@ -12,4 +12,10 @@
 
 ## 解答
 
+按 Cartan 和正负根对分块，Killing Gram 矩阵等于 Cartan 块
+$$
+\biggl(\sum_{\beta\in R}\beta(H_\alpha)\beta(H_{\alpha'})\biggr)_{\alpha,\alpha'\in B}
+$$
+与每对根的 $\begin{pmatrix}0&-K(H_\beta,H_\beta)/2\\-K(H_\beta,H_\beta)/2&0\end{pmatrix}$ 的正交直和。各 Cartan 数为整数，故判别式为非零有理数；它与根向量缩放无关，因为相对根的归一化倍数之积必一。更换简单根基可由 Weyl 群运输（并重新排列）；保持整个根系和上述整数值，故判别式不变。不同分裂 Cartan 过到代数闭域共轭，自同构保持 Killing 型及根和余根的对应，故所得同一有理判别式不变。于是任一两个相应的体积元之比 $d\in k^\times$ 满足 $d^2=1$（Gram 行列式变为 $d^2$ 倍），故只差符号。
+
 ---

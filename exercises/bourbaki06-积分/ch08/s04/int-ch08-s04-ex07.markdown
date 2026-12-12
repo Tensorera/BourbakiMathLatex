@@ -16,4 +16,8 @@ $$
 
 ## 解答
 
+若 $G$ 离散，则 $\varepsilon_e=\beta(\{e\})^{-1}1_{\{e\}}\beta$，对应的密度即 $L^1(G,\beta)$ 中单位元。
+
+反之，设 $f_0$ 为单位元，$\lambda=f_0\beta$。取紧支承连续的非负近似单位 $u_i$，Haar 积分为一且支集趋于 $e$。按单位元性质有 $\lambda*(u_i\beta)=u_i\beta$。因为 $u_i\beta\to\varepsilon_e$ 淡收敛且变差有界、支集最终在共同紧集内，左边淡趋于 $\lambda*\varepsilon_e=\lambda$。故 $\lambda=\varepsilon_e$，于是 $\beta(\{e\})>0$。Haar 不变性使每个单点都有同样正质量；由于紧集质量有限，任何紧邻域都只能是有限集。因此 $e$ 是孤立点，$G$ 离散。
+
 ---

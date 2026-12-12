@@ -24,4 +24,18 @@ $d)$ 若对于每个 $\alpha\in I$，$\mathbf{A}_{\alpha}$ 关于 $\mathfrak{q}_
 
 ## 解答
 
+**a)** 由滤过余极限的正合性，$A/\mathfrak q=\varinjlim A_\alpha/\mathfrak q_\alpha$。右方为域的单射系统之并，因而为域。
+
+**b)** 给定 $a\in A$ 与 $x\in\mathfrak q$，在公共阶段表示它们，可令 $x_\alpha\in\mathfrak q_\alpha$。因 $\mathfrak q_\alpha$ 在 Jacobson 根基中，$1-a_\alpha x_\alpha$ 可逆，故 $1-ax$ 可逆。这是 $x$ 属于 Jacobson 根基的判据。
+
+**c)** 固定 $\alpha$，可在 $\beta\ge\alpha$ 的共尾系统上取极限，所以 $A$ 是平坦 $A_\alpha$-模。对任意真理想 $L\subset A_\alpha$，$A_\beta/LA_\beta$ 非零，且其转移映射单射，因为它是忠实平坦转移的基变换。故 $A/LA\ne0$，证明忠实性。
+
+**d)** 对任意 $\alpha$，有 $\mathfrak q_\alpha A=\mathfrak q$。若 $x=\varphi_\alpha(x_\alpha)\in\bigcap_n\mathfrak q^n$，忠实平坦给出 $\mathfrak q^n\cap A_\alpha=\mathfrak q_\alpha^n$。于是 $x_\alpha$ 由分离性为零，故 $x=0$。
+
+**e)** 先证提示的断言。$1+\mathfrak p$ 的像在 $\widehat B$ 中可逆，逆元由几何级数给出，于是可唯一延拓至 $B'=(1+\mathfrak p)^{-1}B$。$\mathfrak p B'$ 包含在 Jacobson 根基中：若 $u=x/s\in\mathfrak p B'$，$1-u=(s-x)/s$ 可逆（$s,s-x\in1+\mathfrak p$）。所以任何极大理想 $\mathfrak m$ 来自 $B'/\mathfrak p B'\simeq B/\mathfrak p$ 的极大理想。沿 $\widehat B\to B/\mathfrak p$ 再到其剩余域，得到将 $j(\mathfrak m)$ 映为零的满射，故 $j(\mathfrak m)\widehat B$ 为真理想。
+
+现在 $\mathfrak q=\mathfrak q_\alpha A$ 有限生成，因为 $A_\alpha$ Noether。故 $\mathfrak q$-进完备化 $C=\widehat A$ 满足 $C/\mathfrak q^n C=A/\mathfrak q^n$，且对 $\mathfrak q C$ 分离完备（有限生成理想的完备化性质）。$C/\mathfrak q C$ Noether，$\mathfrak q C$ 有限生成，故 $C$ Noether：其分次环是 $C/\mathfrak q C$ 上有限变量多项式环的商，分次理想的有限生成元可经逐层提升和完备性生成原理想。
+
+固定 $\alpha$，$C/\mathfrak q_\alpha^n C=A/\mathfrak q^n$ 对 $A_\alpha/\mathfrak q_\alpha^n$ 平坦，这是 c) 的基变换。由于 $C$ 对 $\mathfrak q_\alpha$ 分离完备，Noether 基环上的进拓扑平坦性判别给出 $C$ 在 $A_\alpha$ 上平坦。遂 $C$ 在滤过极限 $A$ 上平坦（有限个系数的线性关系可在某一级检验）。因 $1+\mathfrak q$ 在 $C$ 中可逆，$C$ 也在 $A'=(1+\mathfrak q)^{-1}A$ 上平坦。提示断言说明它忠实。Noether 性沿忠实平坦下降：任何理想升链在 $C$ 中稳定，收缩即原链，故 $A'$ Noether。
+
 ---

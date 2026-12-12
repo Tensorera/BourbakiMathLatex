@@ -20,4 +20,14 @@ $d$ ) 具体描述 $\mathrm{R}(\mathfrak{g})$ 和 $\mathrm{R}_{\Gamma}(\mathfrak
 
 ## 解答
 
+反射 $s_\alpha$ 改变一个权一个 $Q$ 中的向量，所以稳定 $\Gamma$。
+
+**a)** 所有权与最高权模 $Q$ 同余。
+
+**b)** 分解为单模，充分性由 a)；必要性因每个出现在模中的最高权本身就是权。张量积的权为两个因子的权之和，故给出子环。
+
+**c)** $\mathrm{ch}$ 把 $R(\mathfrak g)$ 同构到 $\mathbf Z[P]^W$。Weyl 轨道和按所在的 $P/Q$ 陪集分次，最高权角色也在同一陪集内，且在轨道和基下为单位三角展开。所以限制同构到 $\mathbf Z[\Gamma]^W$。
+
+**d)** 置 $z=e^\omega$。全环为对称 Laurent 多项式环 $\mathbf Z[z+z^{-1}]$。根格部分为 $\mathbf Z[z^2+z^{-2}]=\mathbf Z[(z+z^{-1})^2]$。
+
 ---

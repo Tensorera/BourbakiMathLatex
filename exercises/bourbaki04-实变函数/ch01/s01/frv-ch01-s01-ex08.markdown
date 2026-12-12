@@ -10,4 +10,11 @@ $$
 
 ## 解答
 
+取任一非空开区间 $I$ 和其中不连续点 $b$。存在 $\varepsilon>0$ 及 $t_j\to b$，沿子列可使 $f(t_j)-f(b)$ 恒 $\ge\varepsilon$ 或恒 $\le-\varepsilon$。固定 $a\in I$，使 $0<b-a<\min(1/(2n),\varepsilon/2)$。对充分大的 $j$，$b,t_j$ 均位于 $(a,a+1/n)$。比较差商
+$$
+\frac{f(t_j)-f(a)}{t_j-a}-\frac{f(b)-f(a)}{b-a}
+=\frac{f(t_j)-f(b)}{t_j-a}+(f(b)-f(a))\left(\frac1{t_j-a}-\frac1{b-a}\right).
+$$
+第二项趋于零，第一项按所选符号给出模严格大于 $1$ 的差（若为负，交换二点）。故在 $b$ 左边充分靠近 $b$ 的整个区间都属于 $E_n$。由 $I$ 任意，$\operatorname{int}E_n$ 稠密。若在 $a$ 有有限右导数，充分短的右差商两两之差不超过 $1$，因而对某个 $n$ 有 $a\notin E_n$。所以 $D$ 包含于列闭无处稠密集 $\mathbf R\setminus\operatorname{int}E_n$ 的并，故瘦。
+
 ---

@@ -20,4 +20,14 @@ d) 证明：两个绝对闭空间的积是绝对闭的（按第 10 目命题 17 
 
 ## 解答
 
+**(a)** 若某开滤子基 $\mathcal B$ 无聚点，在 $X$ 添点 $\omega$，令 $X$ 开且拓扑不变，令 $\{\omega\}\cup B$（$B\in\mathcal B$）为新点的开邻域基。这确为拓扑；对每个 $x\in X$，无聚点给不交的 $x$ 邻域与一个 $B$，所以新空间 Hausdorff。因每个 $B$ 非空，$\omega\in\overline X\setminus X$，故 $X$ 非绝对闭。反过来若 $X$ 嵌进某 Hausdorff 空间但非闭，在闭包外加点 $y\in\overline X\setminus X$，其开邻域在 $X$ 的迹是开滤子基。Hausdorff 性分离 $y$ 与各 $x\in X$，故该基无聚点。
+
+$(AF'')$ 与 $(AF''')$ 直接互取补集。若开滤子基 $\mathcal B$ 无聚点，$(X\setminus\overline B)_{B\in\mathcal B}$ 是开覆盖，其任意有限个闭包都漏掉相应 $B$ 的非空有限交，因为 $B$ 开且与 $X\setminus\overline B$ 不交。反之若某开覆盖 $(U_i)$ 没有闭包覆盖的有限子族，开集 $X\setminus\overline U_i$ 有有限交性质，生成开滤子基；每点由某个 $U_i$ 排除为聚点。这证四者等价。
+
+**(b)** 对 $X$ 的任一开滤子基，取在稠密开集 $U$ 中的迹，仍为非空开滤子基；其聚点也是原基的聚点。故 $X$ 绝对闭。若 $A$ 是绝对闭空间中的开子集，$A$ 上的任何开滤子基也是 $X$ 上的开滤子基，其聚点在 $\overline A$。在 $\overline A$ 内用刚证的结论与稠密开子空间 $A$，得 $\overline A$ 绝对闭。
+
+**(c)** 对像空间的开滤子基沿 $f$ 拉回，得 $X$ 的开滤子基（$f$ 满到像）。任一聚点的像是原基的聚点，所以像绝对闭。
+
+**(d)** 给 $X\times Y$ 的开滤子基 $\mathcal B$，其在 $X$ 的投影是开滤子基，取聚点 $x$。对 $x$ 的开邻域 $U$ 及 $B\in\mathcal B$，集合 $\operatorname{pr}_Y(B\cap(U\times Y))$ 非空且开；这些集合组成 $Y$ 的开滤子基，取聚点 $y$。于是任何 $U\times V$ 邻域都遇每个 $B$，故 $(x,y)$ 是聚点。再用 (a)。
+
 ---

@@ -8,4 +8,8 @@
 
 ## 解答
 
+若 $\mathfrak g$ 约化，写成半单代数与中心的直积。任一幂零理想在半单因子中投影为可解理想，故投影为零；反过来中心交换，所以正是最大幂零理想。
+
+若最大幂零理想为中心 $\mathfrak c$，设 $\mathfrak r$ 为根基。由 §5 定理 1，$[\mathfrak r,\mathfrak r]\subseteq[\mathfrak g,\mathfrak g]\cap\mathfrak r$ 包含于最大幂零理想，即含于 $\mathfrak c$。于是 $\mathfrak r$ 至多二步幂零，$\mathfrak r\subseteq\mathfrak c$。另一包含显然，故根基中心化，代数约化。
+
 ---

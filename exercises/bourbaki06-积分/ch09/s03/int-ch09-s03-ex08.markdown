@@ -4,4 +4,12 @@
 
 ## 解答
 
+由习题 1，$\nu=|m|$ 是有限正可数可加测度。题面两种误差条件都对任意正阈值量化，因而等价：若 $|m(B)|<\delta$ 对 $U\setminus F$ 的所有 Borel 子集成立，则 $m_+,m_-$ 在该集上分别不超过 $\delta$，故 $\nu(U\setminus F)\le2\delta$，选 $\delta<\varepsilon/2$ 即可。反向直接用全变差控制。
+
+$T$ 本身用 $F=U=T$ 满足条件。若 $F\subset A\subset U$，则 $T\setminus U\subset T\setminus A\subset T\setminus F$，误差集相同，故对补集封闭。有限并用内闭集的有限并、外开集的并，其误差集包含在各误差集的并内，故为集合代数。只需再处理两两不交的列（任意可数并可逐次作差化为此类）。设 $A=\coprod_{n\ge0}A_n$，取 $F_n\subset A_n\subset U_n$ 使 $\nu(U_n\setminus F_n)<\varepsilon2^{-n-2}$。因为 $\nu$ 有限且 $A_n$ 两两不交，取 $p$ 使 $\nu(\bigcup_{n>p}A_n)<\varepsilon/2$。令 $F=\bigcup_{n\le p}F_n$、$U=\bigcup_{n\ge0}U_n$，则
+$$
+U\setminus F\subset \bigcup_{n\ge0}(U_n\setminus F_n)\ \cup\ \bigcup_{n>p}A_n,
+$$
+测度小于 $\varepsilon$。故对可数并封闭，得到 $\sigma$-代数。
+
 ---

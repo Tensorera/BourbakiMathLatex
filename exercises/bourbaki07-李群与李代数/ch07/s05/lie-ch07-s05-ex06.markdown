@@ -20,4 +20,22 @@
 
 ## 解答
 
+**(a)** 若 $V=0$，结论立即成立。令 $p=\dim V\ge1$。因为 $\mathfrak g=[\mathfrak g,\mathfrak g]$，它消去顶外幂 $\bigwedge^pV$，该外幂可经交替化视为纯张量幂的子空间。故 $\overline{\mathfrak g}$ 也消去它，所以 $\overline{\mathfrak g}\subseteq\mathfrak{sl}(V)$。固定一个非零体积元，标准配对 $\bigwedge^{p-1}V\otimes V\to\bigwedge^pV$ 于是给出 $\mathfrak{sl}(V)$-同构 $\bigwedge^{p-1}V\simeq V^*$，特别是 $\mathfrak g$ 和 $\overline{\mathfrak g}$ 的同构。将 $V^*$ 依此嵌入纯张量幂，任一混合张量不变元即识别为纯张量不变元，故也被 $\overline{\mathfrak g}$ 消去。并且 $\overline{\mathfrak g}$ 是代数的：对任一元素的复本，按定义它也消去所有原元素消去的纯张量不变元。
+
+**(b)** 若 $\dim W=r>0$，则 $\mathfrak g$ 在顶外幂 $\bigwedge^rW$ 上的作用是 $\operatorname{Tr}(x|_W)=0$，因为 $\mathfrak g$ 等于自己的导出代数。将 $\bigwedge^r T_{n,m}$ 经交替化嵌入另一个混合张量幂，由（a）知其外积 $w=e_1\wedge\cdots\wedge e_r$ 也被 $\overline{\mathfrak g}$ 消去，则 $W$ 被保持：若 $y\in W$，有 $y\wedge w=0$，对其施任一导出作用得 $x(y)\wedge w=0$，即 $x(y)\in W$。零维 $W$ 也自动保持。
+
+取 $W=\mathfrak g\subseteq \operatorname{End}(V)=T_{1,1}$，得 $\mathfrak g\triangleleft\overline{\mathfrak g}$。再取 $W=\mathfrak g+ky$（$y\in\overline{\mathfrak g}$），它也是 $\mathfrak g$-稳定，故商的每条直线都由伴随作用保持。保持所有直线的线性算子是标量，而 $y$ 的伴随消去它自己的商类，故在商上为零；若该商类原本为零，理想性也给同一结论。因此商交换。半单理想 $\mathfrak g$ 有中心化子直和因子，而此因子同构于交换商，故为 $\overline{\mathfrak g}$ 的中心 $\mathfrak c$。
+
+**(c)** 每个与 $R$ 交换的算子都是 $\mathfrak g$-不变的混合张量，所以（a）说明 $\overline{\mathfrak g}$ 与之交换，即包含于 $R$ 的双交换子。$V$ 是忠实半单 $R$-模，因为 $\mathfrak g$ 的表示完全可约，故 $R$ 半单且双交换子等于 $R$。因此 $\mathfrak c\subseteq R$，且它与生成 $R$ 的 $\mathfrak g$ 对易，故在 $Z(R)$ 中。半单结合代数的中心是有限域扩张的积，特征零下各扩张可分，所以其中元素在 $V$ 上作用为半单算子。
+
+**(d)** 若 $x\in\mathfrak c$，其复本 $x'$ 按（a）仍在 $\overline{\mathfrak g}$ 中。因 $x$ 消去 $T_{1,1}$ 中的 $\mathfrak g$，复本 $x'$ 也消去它，即 $x'$ 中心化 $\mathfrak g$，故 $x'\in\mathfrak c$。对 $s\in\mathfrak g$，写成交换子的和，用 $x$ 与 $\mathfrak g$ 对易得 $\operatorname{Tr}(sx)=0$。
+
+事实上对 $s\in\overline{\mathfrak g}$ 也是零。扩到代数闭包，按（c）的半单性用 $x$ 的本征空间 $V_\lambda$ 分解 $V$。这些空间均在 $\mathfrak g$ 下稳定，且 $s$ 与 $x$ 交换而保持它们。由（b）的外幂论证，$s$ 消去每个 $V_\lambda$ 的顶外幂，所以 $\operatorname{Tr}(s|_{V_\lambda})=0$。这里（a）仍可扩域，因为每个固定张量次数的不变空间是有限线性方程组的核。于是
+$$
+\operatorname{Tr}(sx)=\sum_\lambda\lambda\operatorname{Tr}(s|_{V_\lambda})=0.
+$$
+特别对 $x$ 的每个复本成立。由第一章 §5 第 14 题的迹判据，$x$ 幂零。
+
+**(e)** 由（c）、（d），中心的每个元素既半单又幂零，只能为零。由（b）的直积分解，$\overline{\mathfrak g}=\mathfrak g$。
+
 ---

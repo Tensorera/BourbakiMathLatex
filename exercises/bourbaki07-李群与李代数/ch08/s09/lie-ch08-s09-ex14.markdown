@@ -68,4 +68,20 @@ $$
 
 ## 解答
 
+**a)** 用 $w_0$ 的秩一提升在 $E(\mu)$ 上作用，把权 $\gamma$ 送到 $w_0\gamma=-\gamma^*$，并把 $X_\alpha$ 送到 $Y_{-w_0\alpha}$ 的非零倍数。相应幂指数由 $\nu$ 变到 $\nu^*$，两子空间同构。
+
+**b)** $U$ 为 $\mathfrak n^-$ 的互联映射空间。$E(\lambda_1^*)$ 作为 $U(\mathfrak n^-)$-循环模，由生成元 $w$ 及各 $Y_\alpha^{\lambda_1^*(H_\alpha)+1}w=0$ 定义（§7 习题 15）。所以取生成元的像恰给题述线性同构。
+
+**c)** 一般地，$m(a,b,c)$ 是 $\operatorname{Hom}(E(a^*),E(b))$ 中最低权 $-w$ 所对的空间，精确说最低权为 $w_0c=-c^*$，它被所有 $Y_\alpha$ 杀掉。用 b) 取生成元之像，权变为 $a^*-c^*$，故
+$$
+m(a,b,c)=d^-(b,a^*-c^*,a^*)=d^+(b,c-a,a),
+$$
+第二个等号由 a)。对 $m(\lambda_1^*,\lambda,\lambda_2)$、$m(\lambda_2^*,\lambda,\lambda_1)$、$m(\lambda_2,\lambda_1,\lambda)$ 分别使用，得到四式；这些重数的相等来自不变张量中置换因子及取对偶。
+
+**d)** 置 $\delta=\lambda_1-\lambda_2^*$。权 $\delta$ 是 $E(\lambda)$ 的极端权，权空间一维。对每个 $\alpha$，负根算子在该权向量上的链长等于 $\max(\delta(H_\alpha),0)$。例如用 Weyl 提升把此向量送到最高权向量，此根被送到正根时链长为零，被送到负根时由秩一公式得该值。该长度不超过 $\lambda_1(H_\alpha)$，故整条一维权线在 c) 的 $d^-(\lambda,\delta,\lambda_1)$ 里，重数恰一。
+
+**e)** (i) 蕴涵 (ii)。由 Weyl 不变性，
+$\|\lambda\|^2=\|\lambda_1\|^2+\|\lambda_2\|^2-2(\lambda_1|\lambda_2^*)$。
+与 $\|\lambda_1+\lambda_2\|^2$ 比较时，两个相关的占优权内积均非负。因此 (ii) 迫使两内积均零，给 (iii)。由习题 13 得 (iii) 等价 (iv)。$-w_0$ 保持每一不可约分支，因此 (iv) 等价 (v)。分支不相交时，可逐分支取 Weyl 元把 $-\lambda_2^*$ 送到 $\lambda_2$ 而保持 $\lambda_1$，所以 $\lambda_1+\lambda_2$ 就是 $\delta$ 的占优代表，推出 (i)。若不相交条件失败，最高权和与 d) 的最高权给不同的单因子，张量积不能简单。
+
 ---

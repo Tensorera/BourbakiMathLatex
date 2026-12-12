@@ -6,4 +6,10 @@
 
 ## 解答
 
+由习题 20，$P$ 是非零理想的直和（略去零项）。既然它不是有限生成模，指标集无限，可以分成二元组。每一对应用习题 19，得到
+$$
+P\simeq A^{(I)}\oplus\bigoplus_{i\in I}\mathfrak a_i
+$$
+其中 $I$ 无限，各 $\mathfrak a_i$ 可逆。对每个 $i$，习题 19 给出 $\mathfrak a_i\oplus\mathfrak a_i^{-1}\simeq A^2$，所以可数无限自由模同构于可数多个 $\mathfrak a_i\oplus\mathfrak a_i^{-1}$ 的直和。把额外的一个 $\mathfrak a_i$ 吸收到这些可数个 $\mathfrak a_i$ 直和项中，得到 $A^{(\mathbf N)}\oplus\mathfrak a_i\simeq A^{(\mathbf N)}$。又 $I$ 无限，$I$ 与 $I\times\mathbf N$ 等势。故把 $A^{(I)}$ 写成 $I$ 份可数无限自由模，逐份吸收对应的 $\mathfrak a_i$。所以 $P\simeq A^{(I)}$ 自由。
+
 ---

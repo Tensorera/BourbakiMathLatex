@@ -8,4 +8,19 @@
 
 ## 解答
 
+「与 $G$ 相容」在这里指每条 $G$ 轨道包含在一个 $R$ 类中，因而 $p(sx)=p(x)$。若仅指 $G$ 置换诸等价类，则结论一般不成立，例如平移作用下的逐点分解。
+
+先取正 Borel 函数 $h$ 使 $\widetilde\nu=h\nu$ 有限，与 $\nu$ 等价，并置 $\widetilde\lambda_b=h\lambda_b$。再取正 Haar 可积函数 $w$，使其积分为一，这是 $G$ 为 $\sigma$ 紧的结果。定义
+$$
+\omega=\int_G s_*\widetilde\nu\,w(s)\,d\beta(s),\qquad
+\omega_b=\int_G s_*\widetilde\lambda_b\,w(s)\,d\beta(s).
+$$
+这里可在 $\widetilde\lambda_b$ 有限的全测参数集上定义 $\omega_b$，在其余参数令它为零。积分的测度核可测：$T$ 为第二可数，$G\times T$ 中的开集是可数个可测矩形之并（按 $T$ 的可数基合并第一坐标开集），故每个 Borel 测试核 $g(sx)$ 是乘积可测的，继而由核积分的单调类论证可积或取扩展积分。所有有限 Borel 测度在波兰局部紧空间 $T$ 上皆 Radon。
+
+由 Fubini，$\omega=\int\omega_b\,d\nu'(b)$，而 $\omega_b$ 仍集中于纤维 $p^{-1}(b)$，因为作用保持纤维。各 $s_*\widetilde\nu$ 与 $\nu$ 等价，故 $\omega\sim\nu$。取 $\omega=k\nu$，其中 $k>0$ $\nu$ 几乎处处。纤维上分解的唯一性给 $\omega_b=k\lambda_b$ 几乎处处。这里唯一性直接由在各 $p^{-1}(D)$ 上测试及连续紧支承测试函数族的可数测度判定性得到，即使伪象测度未选作原测度的像也成立。且对几乎每个 $b$，$k>0$ $\lambda_b$ 几乎处处，所以 $\omega_b\sim\lambda_b$。
+
+对任意 $t\in G$，由左 Haar 换元，$t_*\omega_b$ 只将平均的权重 $w(s)$ 改为 $w(t^{-1}s)$，两权重均 Haar 几乎处处正。故 $t_*\omega_b\sim\omega_b$ 对所有 $t$ 成立，且无需进一步去除依赖 $t$ 的例外纤维。这证明拟不变性。
+
+若 $\nu$ 相对不变，连续乘子 $\chi$ 给 $s_*\nu=\chi(s^{-1},\cdot)\nu$。对固定 $s$，两种纤维分解的唯一性给 $s_*\lambda_b=\chi(s^{-1},\cdot)\lambda_b$ 几乎处处。用可数个测度判定测试及 Fubini 可交换两个「几乎处处」；测试的联合可测性由上述核论证与乘子的连续性得到。于是对几乎每个 $b$，等式对 Haar 几乎每个 $s$ 成立。对固定这样的 $b$，任一紧支承连续测试的两个评价都是 $s$ 的连续函数：在 $s$ 的紧邻域内，左式的平移测试有共同紧支集，右式的乘子在测试支集上一致连续地变化。Haar 全支承，所以等式对所有 $s$ 成立，于是这些纤维以同一乘子相对不变。
+
 ---

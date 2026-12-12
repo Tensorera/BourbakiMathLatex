@@ -4,4 +4,10 @@
 
 ## 解答
 
+取 $E=\mathbf R^2$，$A=\operatorname{diag}(0,1)$，$\alpha=0$，$p(t)=(0,t^m)$。令 $D=d/dt$，取
+$$
+u(t)=\left(0,-\sum_{j=0}^{m}D^j(t^m)\right).
+$$
+由于 $D^{m+1}(t^m)=0$，逐项相消得 $u'=Au+p$。$u$ 与 $p$ 的次数都是 $m$，而 $\alpha=0$ 确为 $A$ 的特征值；强迫项位于另一个特征空间。
+
 ---

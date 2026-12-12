@@ -4,4 +4,6 @@
 
 ## 解答
 
+$r_n(x)=\varepsilon_n\lfloor x/\varepsilon_n\rfloor$，即不超过 $x$ 的最大网格点。若 $\varepsilon_n/\varepsilon_{n+1}$ 为整数，则第 $n$ 层网格包含于下一层，因而最大网格点不减。反之将 $x=\varepsilon_n$ 代入，$r_n(x)=x$，而 $x\ge r_{n+1}(x)\ge r_n(x)$，故 $x$ 是下一层网格点。
+
 ---

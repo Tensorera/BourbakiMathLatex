@@ -38,4 +38,10 @@ $$
 
 ## 解答
 
+只须用无挠泛环 $R=\mathbf Z[\mathbf X]$。
+
+**a)** 习题 29 给所有 $n$ 的 $\Phi_n(F_p(\mathbf X))=\Phi_{pn}(\mathbf X)\equiv\Phi_n(\mathbf X^p)\pmod{p^{1+w_p(n)}R}$。对 $p$ 进过滤应用习题 30(b) 且 $r=1$，得每个 Witt 坐标模 $pR$ 同余于 $X_n^p$。
+
+**b)** 写 $D_n=\Phi_{pn}(\mathbf X)-\Phi_n(\mathbf X)^p$，由习题 29 可定义 $u_n=D_n/p\in R$。为使用习题 32(b)，要证 $D_{qn}-\sigma_q(D_n)$ 被 $p q^{w_q(qn)}$ 整除。若 $q\ne p$，习题 29 分别比较 $\Phi_{pqn}(\mathbf X)$ 与 $\Phi_{pn}(\mathbf X^q)$，及 $\Phi_{qn}(\mathbf X)$ 与 $\Phi_n(\mathbf X^q)$，两项的差在 $q^{w_q(qn)}R$；取 $p$ 次幂保持后一同余。还知道整个差在 $pR$，互素即得。若 $q=p$，第一对的同余模数为 $p^{w_p(pn)+1}$；第二对的初始模数为 $p^{w_p(pn)}$，再取 $p$ 次幂，二项式引理使模数也增加一阶。所以也成立。于是 $u$ 有鬼原像 $b\in U(R)$；从 $\Phi(F_p(\mathbf X)-\mathbf X^{*p})=\Phi(pb)$ 及单射得等式。特化即证。
+
 ---

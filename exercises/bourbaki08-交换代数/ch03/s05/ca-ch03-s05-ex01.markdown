@@ -10,4 +10,15 @@
 
 ## 解答
 
+原文在两种概念之间给出蕴含：绝对 Hausdorff 必理想 Hausdorff，因为后者只需用有限生成理想作张量测试，前者用所有有限生成模。
+
+**(a)** 对 $N'\subseteq N$，张量积右正合给出
+$$
+(N\otimes_A M)/\operatorname{Im}(N'\otimes_A M)\simeq(N/N')\otimes_A M .
+$$
+左侧的商拓扑就是右侧的 $\mathfrak I$-进拓扑，故像闭当且仅当该右侧分离。绝对 Hausdorff 时 $N/N'$ 有限生成，故此条件成立。反向取 $N'=0$，零子模闭即 $N\otimes_A M$ 分离。
+
+**(b)** 对有限生成 $A$ 模 $N$，$B\otimes_A N$ 为有限生成 $B$ 模，且
+$N\otimes_A M\simeq(B\otimes_A N)\otimes_BM$。右边 $\mathfrak L$-进分离，而 $\mathfrak I^n$ 所乘子模包含于 $\mathfrak L^n$ 所乘子模，故其 $\mathfrak I$-进滤过也分离。
+
 ---

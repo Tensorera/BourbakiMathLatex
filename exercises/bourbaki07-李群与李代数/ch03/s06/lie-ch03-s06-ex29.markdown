@@ -6,4 +6,8 @@
 
 ## 解答
 
+记 $\mathfrak h=L(H)$，则 $\mathfrak h+i\mathfrak h$ 是包含 $\mathfrak h$ 的最小复李子代数，因为原括号复双线性。取其复积分子群 $H^*$。$H$ 由 $\mathfrak h$ 的指数邻域生成，故包含于它。若另一复积分子群 $L$ 包含 $H$，则 $L(L)$ 包含 $\mathfrak h$。可如下直接验证这一点，即使某积分子群的拓扑比环境诱导拓扑细：对任一 $X\in\mathfrak h$，曲线 $\exp(tX)$ 在 $L$ 中。$L$ 作为连通有限维积分群可以用可数多个紧局部嵌入片覆盖。在参数区间内，各片的原像闭，故由 Baire 有一个片含某个开子区间的曲线。微分再左平移到单位，给出 $X\in L(L)$。由于后者为复子代数，含 $\mathfrak h+i\mathfrak h$，故其积分群 $H^*\subset L$。这证明最小性。
+
+例取 $G=\mathbb C^2/\mathbb Z^2$，令 $v=(1,\sqrt2)$，$H$ 为 $i\mathbb R v$ 的像。在 $G\simeq(\mathbb R^2/\mathbb Z^2)\times i\mathbb R^2$ 中，$H$ 是实环面坐标为零、虚部为一条直线的闭子群。它的复包络 $H^*$ 是 $\mathbb Cv$ 的像。其实部是二维实环面内的无理直线，稠密而不闭（在竖直圆上的交只可数），虚部仍为原虚直线。因此 $H^*$ 不闭。
+
 ---

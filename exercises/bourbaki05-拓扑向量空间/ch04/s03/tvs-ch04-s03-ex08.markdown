@@ -6,4 +6,16 @@
 
 ## 解答
 
+本题结论中的旧称“第一可数公理”指 $E$ 可分；普通的第一可数性已由 Fréchet 假设给出。
+
+$E'_b$ 为 (DF)，又按假设可分，故由第 7 题 (c) 次桶型，再由第 3 题 (b) 有界型。取有界基 $K_n$ 为 $E$ 的零邻域的极集，各 $K_n$ 弱紧。对每个满足 $u_j\notin 2H$ 的组合
+$$
+u_j=x_j',\qquad H=\sum_{r=1}^m t_r K_{n_r},\qquad t_r>0\text{ 有理},
+$$
+选 $x_{j,H}\in E$ 使
+$\operatorname{Re}u_j(x_{j,H})>2\sup_{v\in H}|v(x_{j,H})|$。
+此处 $2H$ 弱紧绝对凸，所以可由分离定理做到。这组测试向量是可数的。
+
+给任意 $0\ne u\in E'$，取强绝对凸零邻域 $V$ 使 $u\notin3V$。选正有理数 $t_n$ 使 $t_nK_n\subset2^{-n}V$，于是 $\bigcup_n t_n K_n$ 的绝对凸包 $U$ 含于 $V$，且吸收每个强有界集。$E'_b$ 有界型使 $U$ 为零邻域，故存在 $u_j\in u+U$。取有限个不同指标，使 $u_j-u\in H=\sum t_nK_n\subset V$。若 $u_j\in2H$，则 $u\in3H\subset3V$，矛盾。因此有对应 $x_{j,H}$，并且 $\operatorname{Re}u(x_{j,H})>\sup_H|v(x_{j,H})|\ge0$。故这可数族分离 $E'$；由 Hahn–Banach，其线性张成在 $E$ 中稠密，再取有理（复数情形为高斯有理）线性组合，得到可数稠密集。
+
 ---

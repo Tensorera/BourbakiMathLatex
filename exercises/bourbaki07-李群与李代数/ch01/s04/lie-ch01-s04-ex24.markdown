@@ -8,4 +8,6 @@
 
 ## 解答
 
+在 $\mathfrak g_4$ 中，$(\operatorname{ad}x_1)^2(x_2)=x_4$。然而对任何 $a\in\mathfrak g_4$，$[a,x_2]$ 只是 $x_3$ 的倍数。故 $(\operatorname{ad}x_1)^2$ 不是内导子，违反 $2$-映射的首条公理。
+
 ---

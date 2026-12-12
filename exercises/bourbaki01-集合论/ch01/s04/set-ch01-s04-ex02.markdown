@@ -6,4 +6,6 @@
 
 ## 解答
 
+由于 $x$ 不是理论常量，对定理 $B\Rightarrow A$ 应用 C31，得 $(\exists x)B\Rightarrow(\exists x)A$。$x$ 不出现在 $A$，故 $(\exists x)A$ 与 $A$ 相同（按定义代入的见证项没有可替换的位置）。合成蕴涵即得。
+
 ---

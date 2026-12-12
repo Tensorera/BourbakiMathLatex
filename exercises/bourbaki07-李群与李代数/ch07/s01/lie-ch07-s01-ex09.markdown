@@ -28,4 +28,18 @@ $$
 
 ## 解答
 
+**(a)** 先由 Engel 定理给 $\mathfrak g$ 的伴随模选完整旗 $F_i=\langle e_i,\ldots,e_n\rangle$ 且 $[\mathfrak g,F_i]\subseteq F_{i+1}$，即得所需基。取各 $q(i)$ 足够大便得到相应中心元。题面（a）后半在原书单列为（b）。对其中的表示，按组成列化归简单模：若所有次商上的 $\rho(x)$ 幂零，本身也幂零。简单模上，$e_n$ 中央，$\rho(e_n)$ 的核非零且是子模，因为它幂零；故它作用为零。商掉 $ke_n$，其余基保持同类条件，按 $\dim\mathfrak g$ 归纳，得所有 $\rho(x)$ 幂零。
+
+**(b)** 在 $H=\operatorname{Hom}_k(V_1,V_2)$ 上，$e_i$ 的作用是左乘 $\rho_2(e_i)$ 减右乘 $\rho_1(e_i)$。因二者的单一本征值相同，标量抵消，余下两个可交换幂零算子的差，故幂零。由（a），整个 $\mathfrak g$ 的作用均幂零，Engel 定理给非零不变元 $h\in H$，即模同态。对任何 $x$，$\operatorname{im}h\ne0$ 是 $V_1,V_2$ 中相应表示的非零次商／子模，故 $x$ 在它上的唯一本征值既是 $\lambda_1(x)$ 又是 $\lambda_2(x)$，得到 $\lambda_1=\lambda_2$。若两模简单，$h$ 必为同构。
+
+**(c)**（原书（d））现设 $k$ 代数闭。简单模由广义权分解只能有一项，并且 $e_i^{q(i)}$ 的标量值等于 $x_\rho(i)^{q(i)}$。任给坐标 $t_i$，令 $\alpha(z_i)=t_i^{q(i)}$，由第 8 题（d）得到简单模。因 $q(i)$ 是 $p$ 的幂，Frobenius 的幂在 $k$ 上单射，故它的坐标就是 $t_i$。唯一性来自（b）。
+
+**(i)** 每个极大理想 $\mathfrak m$ 的余域为 $k$。有限维代数 $B=U/\mathfrak mU$ 恰有一个简单模同构类，由 Artin–Wedderburn 定理，$B/\operatorname{rad}B$ 即一个矩阵代数。
+
+**(ii)** $B$ 的左正则模的每个组成因子都是该唯一简单模，所以其维数是简单模维数的整数倍。由 PBW 自由基，$\dim B=\prod_i q(i)$ 是 $p$ 的幂，从而简单模维数也是 $p$ 的幂。
+
+**(iii)** 每个 $\alpha:A\to k$ 由唯一简单模的中央作用产生一个扩张。若另有 $\gamma:C\to k$ 扩张 $\alpha$，第 8 题（d）给出实现它的简单模；由已经证明的唯一性，其中央作用与原来相同。因此扩张唯一。
+
+**(iv)** 在有限型 $k$-代数 $C\otimes_A C$ 中，任一闭点等价于一对在 $A$ 上相同的 $k$-点；由（iii）这两点相同。因此对每个 $c\in C$，$c\otimes1-1\otimes c$ 在全部闭点处消失，由零点定理是幂零元。对有限多个生成 $C$ 的 $A$-代数生成元统一选取 $p^N$ 消去这些差，Frobenius 随即给对所有 $c$ 有 $c^{p^N}\otimes1=1\otimes c^{p^N}$。再在 $L\otimes_K L$（$K=\operatorname{Frac}A,\ L=\operatorname{Frac}C$）中读此等式。由选一个含 $1$ 的 $K$-基可知，元素 $a\in L$ 满足 $a\otimes1=1\otimes a$ 时必在 $K$，故 $c^{p^N}\in K$。它又整于 $A$，而 $A$ 为整闭多项式环，遂得 $c^{p^N}\in A$。
+
 ---

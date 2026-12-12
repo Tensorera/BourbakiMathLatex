@@ -12,4 +12,6 @@
 
 ## 解答
 
+若 $Z(\lambda)$ 有非零真子模，在其中取下降高度最小的非零权向量，它是最高权向量，权 $\mu\ne\lambda$ 且 $\lambda-\mu\in Q_+$。中心在整个 $Z(\lambda)$ 上按 $\chi_\lambda$ 作用，也在该向量生成的最高权模上按 $\chi_\mu$ 作用。中心角色定理给 $\mu+\rho=w(\lambda+\rho)$，于是 $(\lambda+\rho)-w(\lambda+\rho)\in Q_+$ 且 $w\ne1$，矛盾。
+
 ---

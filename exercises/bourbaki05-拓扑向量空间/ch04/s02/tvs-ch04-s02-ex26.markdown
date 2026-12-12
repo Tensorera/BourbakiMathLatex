@@ -4,4 +4,12 @@
 
 ## 解答
 
+$V$ 是闭绝对凸吸收集，其 Minkowski 泛函 $q$ 是有限半范数，且 $V=\{q\le1\}$。赋范商 $H=E/\ker q$ 的完备化 $\widehat H$ 是 Banach 空间。每个 $x'\in V^\circ$ 恰由某个 $\widehat H$ 对偶单位球元素拉回：它受 $q$ 控制，在商上下降且有唯一延拓；反向由双极定理，或直接由 $q$ 的定义得到。此对偶单位球分离 $\widehat H$ 的点。
+
+设 $x_n\to x$ 于 $E$、$\pi(x_n)\to y$ 于 $\widehat H$。任取 $\phi$ 在 $\widehat H$ 对偶单位球内，$\phi\circ\pi\in V^\circ\subset E'$，故
+$$
+\phi(y)=\lim_n\phi(\pi x_n)=(\phi\circ\pi)(x)=\phi(\pi x).
+$$
+由分离性 $y=\pi x$，所以图是序列闭的。性质 (GDF) 给 $\pi$ 连续，从而 $q(x)=\|\pi x\|$ 连续。于是 $V$ 为零邻域。任一桶皆如此，故 $E$ 桶型。
+
 ---

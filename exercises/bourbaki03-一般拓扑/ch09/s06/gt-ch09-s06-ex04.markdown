@@ -20,4 +20,20 @@ h) 设 $\alpha > 0$ 是可数的偶（相应地，奇）序数，$(\mathbf{A}_n)
 
 ## 解答
 
+**a)** 令 $\mathcal F$ 为所述最小族。所有开集是可数个闭集的并（例如用到闭余集的距离的正阈值），故 $\mathcal F$ 同时包含开集和闭集。令 $\mathcal G=\{A\in\mathcal F:X\setminus A\in\mathcal F\}$。由 De Morgan 律，$\mathcal G$ 为 $\sigma$ 代数，含闭集，故含所有 Borel 集。另一方面 Borel 集族满足定义 $\mathcal F$ 的封闭性，所以两者相等。
+
+**b)** 同理闭集均为 $G_\delta$，故原最小族 $\mathcal F$ 含开、闭集。对 $\mathcal G$ 作同一构造。若 $A_n\in\mathcal G$，将其并拆成不交的 $A_n\cap\bigcap_{j<n}(X\setminus A_j)$，各项在 $\mathcal F$ 中，由不交可数并封闭性得并在 $\mathcal F$ 中。其补集则是诸 $X\setminus A_n$ 的可数交，也在 $\mathcal F$。从而 $\mathcal G$ 是含开集的 $\sigma$ 代数，反向包含仍由最小性。
+
+**c)** 各阶集合都是 Borel 集。反过来，$\bigcup_{\alpha<\omega_1}\mathfrak F_\alpha$ 包含闭集，并对可数交与可数并都封闭：给定可数多个秩，选一个严格大于它们且奇偶适合所需运算的可数序数即可。由 a) 得到全部 Borel 集。对 $\mathfrak G_\alpha$ 同理，或用下文 d) 的补集对应。若 $X$ 可数型，度量化给可数基，故开集与闭集的数目至多为 $\mathfrak c=2^{\aleph_0}$。按可数序数递推，每一阶仍至多有 $\mathfrak c$ 个集合，因为可数多个先前族的并至多有 $\mathfrak c$ 个成员，且 $\mathfrak c^{\aleph_0}=\mathfrak c$。最后 $\omega_1$ 的势 $\le\mathfrak c$，故全体 Borel 集数目也至多为 $\mathfrak c$。
+
+**d)** 补集对偶由 De Morgan 律归纳得到。每边的类别随秩递增（把一个低阶集合写成常值序列的并或交）。对有限并、交同时归纳：低于固定正秩的类别之并因单调性对两种有限运算都封闭；对可数并形式，有限交可以分配进各可数并，得到可数个低阶集合的并，而有限并只是并列指标。可数交形式用对偶论证；秩零的开、闭集本身已对两种有限运算封闭。交叉包含 $\mathfrak F_\alpha\subset\mathfrak G_{\alpha+1}$、$\mathfrak G_\alpha\subset\mathfrak F_{\alpha+1}$ 也归纳：秩零时由闭集为 $G_\delta$、开集为 $F_\sigma$；对正秩 $\alpha$，把定义式中每个低秩 $\xi$ 的成员经归纳放入另一侧的 $\xi+1$ 阶，这些阶均 $<\alpha+1$。由于两侧在相邻秩使用同一种运算，得到对应的交叉包含。和同侧单调性合并就是所述式。
+
+**e)** 秩零由连续性；较高秩按定义归纳，因为逆像与任意并、交交换。
+
+**f)** $A\times B=\operatorname{pr}_1^{-1}(A)\cap\operatorname{pr}_2^{-1}(B)$，用 e) 与 d) 的有限交封闭性。
+
+**g)** 每个 $\operatorname{pr}_n^{-1}(A_n)$ 为 Borel 集（连续逆像），其可数交就是 $\prod_n A_n$。
+
+**h)** 记题中使用可数并来定义的 $\alpha$ 阶为加性一侧（偶数时 $\mathfrak G_\alpha$，奇数时 $\mathfrak F_\alpha$）。将每个 $A_n$ 写为低阶同侧成员 $E_{n,k}$ 的可数并；由 d)，每个 $E_{n,k}$ 都属于两侧的 $\alpha$ 阶。枚举所有 $E_{n,k}$ 并从每项去掉前面有限项的并，得到不交的 $D_m$。由有限并、交及补集对偶，每个 $D_m$ 仍在两侧。令 $B_n$ 为所属原指标为 $n$ 的 $D_m$ 之并（未选到时取空集）。其并覆盖 $X$，且 $B_n\subset A_n$。每个 $B_n$ 与其补集都是这些 $D_m$ 的可数并，故都在加性一侧，再由对偶得到 $B_n$ 属于两侧。
+
 ---

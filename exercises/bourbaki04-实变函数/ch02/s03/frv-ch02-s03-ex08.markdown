@@ -12,4 +12,12 @@ $3^{\circ}$ 若对含于 I 的每个紧区间 $\mathrm{H}$ 令 $\mathbf{u}_{\mat
 
 ## 解答
 
+对紧区间 \(H\subset I,K\subset J\)，记 \(A(H,K)=\int_K\int_H f\)。紧矩形上可交换积分。设 \(u(y)=\int_I f(x,y)dx\)。假设 1 保证 \(u_H\to u\) 在每个 \(K\) 上一致，从而
+\[
+\lim_H A(H,K)=\int_K u .
+\]
+假设 3 说网 \(A(H,K)\) 对 \(K\) 的极限关于 \(H\) 一致。令 \(B(H)=\lim_K A(H,K)\)。给定 \(\varepsilon>0\)，从一致性取 \(K_0\)，使 \(K\supset K_0\) 时 \(\|B(H)-A(H,K)\|\le\varepsilon\) 对所有 \(H\) 成立。先固定 \(K=K_0\)，利用上式可知 \(B(H)\) 为柯西网，故收敛至某个 \(B\)。再让 \(H\) 趋向 \(I\) 得 \(\|B-\int_K u\|\le\varepsilon\)，所以 \(\int_J u=B\)。
+
+另一方面，假设 2 保证 \(v(x)=\int_J f(x,y)dy\) 在紧 \(x\) 区间上由一致极限得到，故 \(B(H)=\int_H v\)。让 \(H\) 趋向 \(I\)，得到 \(\int_I v=B\)，并得所求等式。
+
 ---

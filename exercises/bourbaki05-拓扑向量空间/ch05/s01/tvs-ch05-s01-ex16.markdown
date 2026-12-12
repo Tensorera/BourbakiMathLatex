@@ -6,4 +6,8 @@
 
 ## 解答
 
+正交投影由 Pythagoras 不等式有范数至多 $1$。反过来，若 $u\in\operatorname{ran}P,v\in\ker P$，则对所有标量 $t$ 有 $\|u\|=\|P(u+tv)\|\le\|u+tv\|$。展开平方在 $t=0$ 处取一阶变化，对实、复标量分别取足够的方向，得到 $\langle u,v\rangle=0$。故是正交投影。
+
+若像空间 $M$ 有限维，取 $F=M\oplus(\ker P\cap M^\perp)$。第二项在 $M^\perp$ 中闭且有限余维，因为 $\ker P$ 在 $E$ 中有限余维。因此 $F$ 闭且有限余维，包含 $M$，并且 $P$ 在 $F$ 上恰是这一正交分解的投影。
+
 ---

@@ -6,4 +6,10 @@ b) 给出两个一致邻域滤子 $\mathcal{U}_{\overline{\omega}}$、$\mathcal{
 
 ## 解答
 
+**(a)** $\mathcal U\cap\mathcal U'$ 的滤子基可取 $V\cup V'$，因为任一共同邻近集可作为两个代表使用。若它是一致结构，针对 $V\cup V'$ 选共同的 $H$ 满足 $H^2\subseteq V\cup V'$，令 $W=W'=H$ 即必要性。
+
+反向只需检查基元素中 $V,V'$ 对称的情形。由条件选 $W,W'$，可缩成对称的，且再缩使 $W^2\subseteq V$、$(W')^2\subseteq V'$。又 $WW'\subseteq V\cup V'$，取逆得 $W'W\subseteq V\cup V'$。因此共同邻近集 $W\cup W'$ 的平方包含于 $V\cup V'$。滤子本已含对角线，且取逆保持，故满足一致结构公理。
+
+**(b)** 取 $X=\{a,b,c\}$，分别用划分 $\{\{a,b\},\{c\}\}$、$\{\{a\},\{b,c\}\}$ 的等价关系 $V,V'$ 定义两个主滤子。$VV'$ 含 $(a,c)$，但 $V\cup V'$ 不含。任何 $W,W'$ 分别包含 $V,V'$，所以条件失败。
+
 ---

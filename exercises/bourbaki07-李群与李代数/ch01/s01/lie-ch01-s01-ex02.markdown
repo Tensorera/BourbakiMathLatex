@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $Z=Z(\mathfrak g)$。若 $Z=\mathfrak g$，结论已经成立。否则 $\mathfrak g/Z$ 为一维，任选 $x$ 使 $\mathfrak g=Z+Kx$。由于 $Z$ 与一切元素交换且 $[x,x]=0$，对任意 $z,w\in Z,\ a,b\in K$，都有 $[z+ax,w+bx]=0$。
+
 ---

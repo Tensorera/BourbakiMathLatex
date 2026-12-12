@@ -8,4 +8,6 @@
 
 ## 解答
 
+若 $\mathfrak g$ 不交换，取导出列末尾非零的交换理想 $\mathfrak a=\mathcal D^{k-1}\mathfrak g$，其中 $k\ge2$，并置 $\mathfrak b=\mathcal D^{k-2}\mathfrak g$。对 $x\in\mathfrak b,\ y\in\mathfrak a$，因 $[x,y]\in\mathfrak a$ 且 $\mathfrak a$ 交换，$[[x,y],y]=0$，所以 $[x,y]=0$。于是 $\mathfrak a=[\mathfrak b,\mathfrak b]$ 中心化 $\mathfrak b$。再对任意 $x,y\in\mathfrak b$ 应用同一假设，可得 $[x,y]=0$，违反 $[\mathfrak b,\mathfrak b]=\mathfrak a\ne0$。
+
 ---

@@ -6,4 +6,10 @@
 
 ## 解答
 
+设 $a=1+t$，$t\in\mathfrak I$。若 $ax=0$，则 $x=-tx$，反复得 $x\in\mathfrak I^n M$ 对所有 $n$ 成立；分离性令 $x=0$。对任意 $x$，
+$$
+x-(1+t)\sum_{j=0}^{n-1}(-t)^j x=(-t)^n x\in\mathfrak I^n M,
+$$
+故 $aM$ 稠密。用第 1 题 (a) 取 $N=A,N'=aA$，其张量像即 $aM$，知它又闭。所以 $aM=M$，乘 $a$ 双射。这对每个 $a\in S$ 成立，正是 $M\to S^{-1}M$ 为同构的条件。
+
 ---

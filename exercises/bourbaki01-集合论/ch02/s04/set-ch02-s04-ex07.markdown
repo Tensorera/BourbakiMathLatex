@@ -8,4 +8,6 @@ $$
 
 ## 解答
 
+若 $(x,z)\in(H\circ G)\cap K$，取 $y$ 使 $(x,y)\in G$、$(y,z)\in H$。又有 $(x,z)\in K$，所以 $y\xrightarrow{G^{-1}}x\xrightarrow K z$ 证明 $(y,z)\in K\circ G^{-1}$，而 $x\xrightarrow K z\xrightarrow{H^{-1}}y$ 证明 $(x,y)\in H^{-1}\circ K$。因此同一个 $y$ 同时见证两项交集的复合，得所求包含。
+
 ---

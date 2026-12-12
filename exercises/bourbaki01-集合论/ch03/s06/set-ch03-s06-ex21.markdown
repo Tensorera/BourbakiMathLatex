@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 若 $\mathfrak a=\aleph_0$，较小基数都有限，结论直接成立。若 $\mathfrak a>\aleph_0$，给 $\mathfrak m,\mathfrak n<\mathfrak a$ 取无限 $\kappa=\max(\mathfrak m,\mathfrak n,\aleph_0)<\mathfrak a$。则 $\mathfrak m^{\mathfrak n}\le(2^\kappa)^\kappa=2^\kappa<\mathfrak a$。反过来，由定义在底数取 $2$ 可知题中的充分条件也是必要的。
+
+**(b)** 由 Cantor 定理，$(\mathfrak a_n)$ 严格增加，其基数和等于上确界 $\mathfrak b$。对每个 $\mu<\mathfrak b$，取 $n$ 使 $\mu\le\mathfrak a_n$，则 $2^\mu\le\mathfrak a_{n+1}<\mathfrak b$，故 $\mathfrak b$ 支配。$\aleph_0$ 显然支配；任何大于 $\aleph_0$ 的支配基数必须逐次大于所有 $\mathfrak a_n$，因而至少为 $\mathfrak b$。所以这确为两个最小者。
+
+**(c)** 指数与基数和相容，故 $2^{\mathfrak b}=\prod_n2^{\mathfrak a_n}=\prod_n\mathfrak a_{n+1}\le\mathfrak b^{\aleph_0}$。反向由 $\mathfrak b^{\aleph_0}\le(2^{\mathfrak b})^{\aleph_0}=2^{\mathfrak b}$。同样 $2^{\mathfrak b}\le\aleph_0^{\mathfrak b}\le(2^{\mathfrak b})^{\mathfrak b}=2^{\mathfrak b}$。这些等式给出题末的等式，而 $\mathfrak b<2^{\mathfrak b}$ 与 $\aleph_0<\mathfrak b$ 都严格。
+
 ---

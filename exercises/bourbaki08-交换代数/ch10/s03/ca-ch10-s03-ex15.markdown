@@ -10,4 +10,8 @@
 
 ## 解答
 
+**a)** 在 $\mathfrak p\in\operatorname{Supp}M$ 处，非零有限模 $M_\mathfrak p$ 有限内射维。Bass 公式给其内射维 $a=\operatorname{prof}A_\mathfrak p$，且 $\operatorname{Ext}^a_{A_\mathfrak p}(\kappa(\mathfrak p),M_\mathfrak p)\ne0$。沿长度 $b=\dim A/\mathfrak p$ 的素链，用 §1 第 7 段引理 3 传播到 $\operatorname{Ext}^{a+b}_A(\kappa_A,M)\ne0$。所以 $a+b\le\operatorname{id}_A M=\operatorname{prof}A$。反向由环的深度局部化不等式得出，故相等。全支撑时选使 $\dim A/\mathfrak p=\dim A$ 的极小素点，那里环深度为零，于是 $\operatorname{prof}A=\dim A$。
+
+**b)** grade 等于 $\inf_{\mathfrak p\in\operatorname{Supp}M}\operatorname{prof}A_\mathfrak p$。由 a) 这就是 $\operatorname{prof}A-\sup_{\mathfrak p\in\operatorname{Supp}M}\dim(A/\mathfrak p)=\operatorname{prof}A-\dim M$。
+
 ---

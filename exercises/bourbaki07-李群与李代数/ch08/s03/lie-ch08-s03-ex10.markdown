@@ -14,4 +14,14 @@
 
 ## 解答
 
+**a)** 交换的可对角化算子可同时对角化，且 $\mathfrak c$ 自身在零权空间。若 $\mathfrak c=0$ 且 $\mathfrak a\ne0$ 结论也显然。Killing 配对把权 $\lambda$ 与 $-\lambda$ 配对，故权集对称。取权集的有限维有理线性张成上的实线性判别（先选有理基），使每个非零权的值不为零。取正值权给 $M$，满足两项条件。
+
+对任一这样的 $M$，先扩到代数闭域，取包含 $\mathfrak c$ 的 Cartan $\mathfrak h$，其根系记为 $R$。零权空间为
+$$
+\mathfrak l=\mathfrak h+\sum_{\alpha|_{\mathfrak c}=0}\mathfrak a^\alpha .
+$$
+零限制根构成闭对称子系，因此 $\mathfrak l$ 在大代数中约化。它含大代数的一个 Cartan，其所有 Cartan 可以在 $\mathfrak l$ 的相应约化子群中共轭，故仍为大代数 Cartan；反向包含在 $\mathfrak l$ 中的大代数 Cartan 当然也是它的 Cartan。令 $P$ 为根的限制落在 $M\cup\{0\}$ 的集合。由 $M$ 的两项性质，$P$ 闭且 $P\cup(-P)=R$，故是抛物根集。其不与负根成对的部分恰给 $\mathfrak a^M$，因此这是 $\mathfrak p^M$ 的幂零根基。Levi 中心的非零元素在某个正向根空间有非零特征值，故根基内的幂零元素正是此幂零根基；也可用抛物根基的 Levi 分解直接看出。诸结论均由扩标量下降。
+
+**b)** 分裂情形，过 $\mathfrak p^M$ 取一个分裂 Cartan $\mathfrak h$。记 $\mathfrak u=\mathfrak a^M$，投影 $\mathfrak p^M=\mathfrak l\oplus\mathfrak u\to\mathfrak l$ 给 $\mathfrak h'$。说明它同 $\mathfrak h$ 在大代数中共轭：取 $x\in\mathfrak h$ 在大代数中正则，记 $x=x'+v$。由于 $\mathfrak h\cap\mathfrak u=0$，$\operatorname{ad}x$ 在 $\mathfrak u$ 各下中心列商上可逆。$\operatorname{ad}v$ 在这些商上为零，故 $\operatorname{ad}x'$ 也可逆。先在 $\mathfrak u/[\mathfrak u,\mathfrak u]$ 选择 $b$ 使 $[b,x']$ 消去 $v$ 的投影，用 $\exp(\operatorname{ad}b)$ 共轭；继而在下一层重复。这些指数有限，最终把 $x$ 送到 $x'$，且整个过程在 $\mathfrak l$ 投影上恒等。共轭后的 $\mathfrak h$ 中心化 $x'$，因 $x'$ 在 $\mathfrak u$ 上无零特征值，故它落在 $\mathfrak l$，恰为 $\mathfrak h'$。所以 $\mathfrak h'$ 是大代数的分裂 Cartan。$\mathfrak c$ 中心化 $\mathfrak l$，遂在 $\mathfrak h'$ 中。任一满足题给包含式的 $\mathfrak l$ 的 Cartan 必包含投影 $\mathfrak h'$，而 Cartan 自中心化，故唯一。
+
 ---

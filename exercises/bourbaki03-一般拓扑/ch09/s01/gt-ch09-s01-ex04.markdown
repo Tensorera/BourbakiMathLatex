@@ -8,4 +8,8 @@ b) 若 $\mathcal{U}$ 是任一与 X 的拓扑相容的一致结构，则与 $\ma
 
 ## 解答
 
+**a)、b)** 取任一相容一致结构 $\mathcal U$，且令 $E=\bigcap_{V\in\mathcal U}V$。若 $y\in\overline{\{x\}}$，则对每个对称围域 $V$，$x\in V(y)$，从而 $(x,y)\in V$。反过来，若 $(x,y)\in E$，则 $y$ 的每个邻域都含 $x$，所以 $E=R$。对称性和可任意缩小的合成围域表明 $E$ 自反、对称且传递。连续映射保持闭包关系，所以到 Hausdorff 空间的任一连续映射在每个 $E$-类上恒定。
+
+记 $q:X\to X/E$。伴随 Hausdorff 一致结构的围域基是 $(q\times q)(V)$。每个开集是 $E$-饱和的，因为同类点具有相同的邻域。又对称围域 $W$ 若满足 $W^3\subset V$，则 $E\circ W\circ E\subset V$。因此 $q^{-1}(((q\times q)(W))(q(x)))\subset V(x)$；另一方面，每个 $(q\times q)(V)$-球的逆像含 $V(x)$。这两种包含关系表明一致商的拓扑就是商拓扑。该一致空间 Hausdorff，故它的拓扑完全正则。
+
 ---

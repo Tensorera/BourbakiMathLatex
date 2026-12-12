@@ -4,4 +4,12 @@
 
 ## 解答
 
+这里右侧应为 $E'$ 的强范数拓扑可分。左侧的通常第一可数性可保留，甚至只需检查 $0$。
+
+若 $E'$ 可分，取范数稠密的序列 $(u_n)$。在 $B$ 上，$u\in E'$ 可由 $u_n$ 一致逼近，因为 $\sup_B|u-u_n|\le\|u-u_n\|$。故 $B$ 的弱拓扑由可数多个标量坐标 $u_n$ 生成，因而可度量且第一可数。
+
+反过来，给 $0$ 在 $B$ 中的可数相对邻域基，每个基邻域取一个所包含的由有限个 $E'$ 元素定义的弱基本邻域，将所用元素合成可数集 $D$。给 $u\in E'$ 与 $\varepsilon>0$，存在某有限集 $D_0\subset D$，使 $B\cap\bigcap_{v\in D_0}\ker v\subset\{|u|\le\varepsilon\}$。按 Hahn–Banach，$u$ 到 $\operatorname{span}D_0$ 的范数距离等于 $u$ 在此共核子空间上的限制范数：可把该限制按同范数延拓回 $E$，其与 $u$ 的差是 $\operatorname{span}D_0$ 的元素。因此这一距离至多 $\varepsilon$，故 $E'=\overline{\operatorname{span}D}$ 可分。
+
+照中文把右侧解释成第一可数则反向命题失败，因为任意 Banach 对偶在强范数下都第一可数，而例如 $E=\ell^1(\mathbb N)$ 的对偶 $\ell^\infty$ 不可分，以上论证说明其单位球弱拓扑在 $0$ 不第一可数。
+
 ---

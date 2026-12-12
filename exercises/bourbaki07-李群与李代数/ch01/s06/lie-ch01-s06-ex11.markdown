@@ -12,4 +12,10 @@
 
 ## 解答
 
+**(a)** $\mathfrak s\cap\mathfrak m$ 是半单代数 $\mathfrak s$ 的理想，选其直和余理想 $\mathfrak t$。因为 $\mathfrak r\subseteq\mathfrak m$ 且 $\mathfrak g=\mathfrak r+\mathfrak s$，有 $\mathfrak g=\mathfrak m\oplus\mathfrak t$。在商 $\mathfrak g/\mathfrak r\simeq\mathfrak s$ 中，$\mathfrak m$ 与 $\mathfrak t$ 的像是两个对易的理想，故 $[\mathfrak m,\mathfrak t]\subseteq\mathfrak r$。
+
+**(b)** 沿任意次不变链分别细化即可，故先设 $\mathfrak a\triangleleft\mathfrak g$。在 $\mathfrak g/\mathfrak a$ 中，先按其半单商的简单因子逐个删去，直至到达根基；再对根基逐步取余维一理想直至为零，这可行因为非零可解代数的交换化非零。把链提升到 $\mathfrak g$。
+
+上述任一满射将根基映到商的根基：根基的像可解，而除以此像是原半单商的一个商，仍半单。在细化链的可解段，相邻层的商一维，且上层根基满射到这一维商，因此取根基中一个提升所张成的直线为补子代数。在半单段，下层包含上层的根基，因此（a）给出简单补子，并保证括号在上层根基中。该括号也在下层，因为下层是理想；两者的交正是下层的根基（§5 第 10 题）。故得所求条件。
+
 ---

@@ -8,4 +8,8 @@
 
 ## 解答
 
+**a)** $M\times N$ 用和范数。在其中令 $D=\{(u,v):u+v=0\}$；加法到 $E$ 连续，故 $D$ 闭，其商是 Banach 空间。商范数正是题给的下确界；加法诱导从商到 $E$ 的连续单射，因而在像 $M+N$ 上给所需范数。对交空间则以闭子空间 $\{(u,v):u=v\}$ 的范数，经共同坐标识别即可。
+
+**b)** 因 $M+N$ 闭，$\overline M\subset M+N$。若 $x=m+n\in\overline M$，则 $n=x-m\in\overline M\cap N$；反向包含显然。因此 $\overline M=M+(\overline M\cap N)$。又 $N=\overline N$，正是两个所求等式。
+
 ---

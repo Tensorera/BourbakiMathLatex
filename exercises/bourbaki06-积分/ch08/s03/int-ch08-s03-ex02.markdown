@@ -4,4 +4,11 @@
 
 ## 解答
 
+这里 $E$ 的拓扑细于 $\mathcal M(X)$ 在 $\mathcal K(X)$ 中紧子集上一致收敛的拓扑。按本章定义，等度连续表示包含作用连续及 $\{\gamma_E(s):s\in G\}$ 等度连续这两项条件。因此由 VI §1 命题 17，$\int\gamma_E(s)\mu\,d\nu(s)$ 是 $E$ 中的积分。还须检查作用映射 $(s,x)\mapsto sx$ 的可积性。取 $0\le f\in\mathcal K(X)$，由于 $|\mu|\in E$ 且评价 $\lambda\mapsto\lambda(f)$ 连续，
+$$
+\sup_{s\in G}\int f(sx)\,d|\mu|(x)
+=\sup_{s\in G}(\gamma_E(s)|\mu|)(f)<\infty .
+$$
+故再对有限的 $|\nu|$ 积分，得 $f(sx)$ 关于变差乘积测度可积，给出可卷积性。应用同一评价泛函于 $E$ 中的积分并用 Fubini，即得 $\nu*\mu=\gamma_E(\nu)\mu$。
+
 ---

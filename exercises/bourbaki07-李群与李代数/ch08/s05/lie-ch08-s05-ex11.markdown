@@ -12,4 +12,8 @@
 
 ## 解答
 
+取 Smith 标准形 $Q=\bigoplus_i\mathbf Z d_i p_i\subset P=\bigoplus_i\mathbf Z p_i$。限制映射的余群是 $\prod_i k^\times/(k^\times)^{d_i}$。实数域情形每个因子至多二阶，复数域情形各因子都平凡。非阿基米德情形，离散赋值部分的余群是 $\mathbf Z/d_i\mathbf Z$。单位群紧，且在充分小的主单位群上 $p$ 进对数把取 $d_i$ 次幂化为乘 $d_i$，其像包含零的开邻域。故单位部分的余群也有限。由 §5 命题 6 和 §7 习题 26(d)，整个自同构余群还只多出有限的图自同构商。
+
+对 $\mathbf R$ 取符号，限制映射剩下 $P/2P$ 与 $Q/2Q$ 的对偶之间的映射，正数部分由实对数保证满射。其余群为 $Q/2Q\to P/2P$ 的核的对偶，即题中的对偶。对 $\mathbf C$，$f(T_Q)$ 是连通复环面，其切空间由 $(d\chi)(\alpha)=\alpha(H)$ 与 $\operatorname{ad}\mathfrak h$ 识别。连通整子群由李代数唯一确定。
+
 ---

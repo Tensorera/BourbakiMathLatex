@@ -6,4 +6,10 @@
 
 ## 解答
 
+取 $J$ 的有限生成组 $\mathbf x$。Koszul 上同调的第一个非零次数等于深度。因为 $P$ 平坦，
+$$
+H^i(\mathbf x,P\otimes_A M)\simeq P\otimes_A H^i(\mathbf x,M).
+$$
+消失的次数仍消失，所以深度不降；当 $P$ 忠实时，任何非零的次数仍非零，故相等。两边全消失时同样适用。
+
 ---

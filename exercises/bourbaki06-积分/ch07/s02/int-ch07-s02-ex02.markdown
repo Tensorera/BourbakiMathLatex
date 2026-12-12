@@ -10,4 +10,18 @@ $$
 
 ## 解答
 
+令 $S'=\operatorname{supp}f'$。$f=f'\circ\theta$ 连续且 $\operatorname{supp}f\subseteq\theta^{-1}(S')$。若 $K\subset X$ 紧，由等变性 $\theta(KH)=\theta(K)H$，故
+\[
+\operatorname{supp}f\cap KH
+\subseteq \theta^{-1}\bigl(S'\cap\theta(K)H\bigr).
+\]
+右侧因 $\theta$ 真而紧；左侧闭，因为真作用的商 Hausdorff，$KH$ 是紧像 $\pi(K)$ 的逆像。因此左侧紧，得到支集条件。
+
+对 $x\in X$，以同一个左 Haar 测度 $\beta$ 在轨道上取平均，得到
+\[
+f^b(\pi(x))=\int_Hf'(\theta(x)\xi)\,d\beta(\xi)
+=f'^{\,b}(\pi'(\theta(x)))=(f'^{\,b}\circ\theta')(\pi(x)).
+\]
+所以末式应读作复合 $f^b=f'^{\,b}\circ\theta'$。
+
 ---

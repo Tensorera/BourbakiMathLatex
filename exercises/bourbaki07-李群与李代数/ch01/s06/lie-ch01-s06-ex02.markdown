@@ -8,4 +8,6 @@
 
 ## 解答
 
+每个 $\mathfrak a_i$ 可解，因为它由前一项扩张一个交换代数而得，所以 $\mathfrak a_i\subseteq\mathfrak r$。稳定时 $\mathfrak g/\mathfrak a_p$ 没有非零交换理想。若它有非零可解理想，则该理想最后一个非零导出项是交换特征理想，因而是整个商的非零交换理想，矛盾。因此商半单，$\mathfrak r$ 在商中的像为零，故 $\mathfrak r=\mathfrak a_p$。
+
 ---

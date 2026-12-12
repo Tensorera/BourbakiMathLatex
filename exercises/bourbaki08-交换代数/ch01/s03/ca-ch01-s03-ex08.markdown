@@ -6,4 +6,6 @@
 
 ## 解答
 
+$A=\mathbb Z[1/p]$ 为局部化，故在 $\mathbb Z$ 上平坦。可取 $E=\mathbb Z\oplus\mathbb Z/p$，它因含非平坦直因子 $\mathbb Z/p$ 而不平坦。张量后第二项消失（$p$ 成为单位），所以 $A\otimes_{\mathbb Z} E\simeq A$，在 $A$ 上自由。
+
 ---

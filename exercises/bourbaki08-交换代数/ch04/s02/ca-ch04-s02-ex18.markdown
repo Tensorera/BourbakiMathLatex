@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 由弱伴随素的局部化定理，$M_\mathfrak p$ 的弱伴随素理想只含 $\mathfrak pA_\mathfrak p$，因为 $\mathfrak p$ 在 $\operatorname{Ass}_f(M)$ 中极小。令 $Q=\ker(M\to M_\mathfrak p)$，则 $M/Q$ 是 $M_\mathfrak p$ 的非零 $A$ 子模（某个非零局部分式的分子像也非零）。$\mathfrak p$ 外的元素均在局部化上可逆，而 $\mathfrak p$ 内的元素在那里殆幂零。因此 $Q$ 为 $\mathfrak p$-准素。
+
+**(b)** 在 $A/\mathfrak p^n$ 中，$\mathfrak p$ 是零理想上的极小素，由元素 $1$ 给出，且任何支撑素都包含它。应用 (a)，再拉回 $A$，便得到 $\mathfrak p^{(n)}$ 为 $\mathfrak p$-准素。
+
+**(c)** 对 $M/N$ 应用 §1 第 17 题 (i)，零是各弱伴随素的饱和之交。所有素理想都极大时，每个弱伴随素都为极小成员，故这些饱和由 (a) 皆准素。拉回便给 $N$ 的所述分解，允许一般无限交。
+
 ---

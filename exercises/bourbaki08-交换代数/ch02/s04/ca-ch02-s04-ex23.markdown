@@ -6,4 +6,6 @@
 
 ## 解答
 
+取 $M=\mathbb Q$、$N=\mathbb Z/p\mathbb Z$。两者在 $(p)$ 处的局部化分别仍为 $\mathbb Q$、$\mathbb Z/p\mathbb Z$，都非零。但 $M\otimes_{\mathbb Z}N=M/pM=0$，因为 $p$ 在 $\mathbb Q$ 上可逆。
+
 ---

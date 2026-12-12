@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 任取 $\mathfrak p\in\operatorname{Spec}A$，忠实平坦性给出上方的 $\mathfrak q\in\operatorname{Spec}B$。$A_{\mathfrak p}\to B_{\mathfrak q}$ 平坦且是局部同态，因而忠实平坦。$B_{\mathfrak q}$ 正则，故由习题 2、3，$A_{\mathfrak p}$ 的同调维数有限，因而正则。于是 $A$ 正则。
+
+**(b)** 题面只检查 $A$ 的极大理想上的纤维，按这个表述不成立。取 $A=k[t]_{(t)}$、$K=k(t)$，令 $B=A\times K[\epsilon]/(\epsilon^2)$，通过对角映射视为 $A$-代数。它 Noether 且忠实平坦，因为第二分量是 $K$ 上自由模而第一分量就是 $A$。$A$ 正则，唯一极大理想 $(t)$ 的纤维是 $k$，但 $B$ 的第二分量是非约化零维局部环，故不正则。这个分量的极大理想在 $A$ 中收缩为非极大的零理想。
+
+若改为检查所有 $\mathfrak p$ 上的纤维 $B\otimes_A\kappa(\mathfrak p)$，则结论成立。事实上对 $\mathfrak q$ 及其收缩 $\mathfrak p$ 局部化，记底环为 $(R,\mathfrak m)$，上环为 $(D,\mathfrak n)$。平坦局部维数公式给出 $\dim D=\dim R+\dim D/\mathfrak mD$。提升纤维的一组正则坐标，再加入 $R$ 的一组正则坐标的像，便生成 $\mathfrak n$，故其嵌入维数至多这个等于 $\dim D$ 的数。已知嵌入维数总不小于维数，所以 $D$ 正则。如果另有条件保证每个 $B$ 的极大理想在 $A$ 中收缩为极大理想，例如 $B$ 整于 $A$，则原纤维假设也足够，由习题 6(a) 对极大理想检查即可。
+
 ---

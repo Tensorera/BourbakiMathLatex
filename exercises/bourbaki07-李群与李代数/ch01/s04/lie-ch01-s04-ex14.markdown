@@ -12,4 +12,10 @@
 
 ## 解答
 
+记 $L=\mathcal C^\infty\mathfrak b,\ Z=Z_{\mathfrak g}(L)$。由 §1 第 14 题，$L$ 是 $\mathfrak g$ 的理想，故 $Z$ 也是理想。
+
+**(a)** 首先 $Z\cap\mathfrak b\subseteq L$，否则第 13 题用于 $\mathfrak b$ 可知 $Z(\mathfrak b)\ne0$，违反 $Z_{\mathfrak g}(\mathfrak b)=0$。若 $Z\not\subseteq L$，从而 $Z\not\subseteq\mathfrak b$。令 $\mathfrak c=\mathfrak b+Z$，将次不变链逐项同 $\mathfrak c$ 相交，在其末端找到真包含 $\mathfrak b$ 且以之为理想的项。取该项中不在 $\mathfrak b$ 的元素，再从它减去 $\mathfrak b$ 分量，可得 $x\in Z\setminus\mathfrak b$ 正规化 $\mathfrak b$。令 $\mathfrak b'=\mathfrak b+Kx$。由于 $[x,\mathfrak b]\subseteq Z\cap\mathfrak b\subseteq L$，从 $k=2$ 起逐项有 $\mathcal C^k\mathfrak b'=\mathcal C^k\mathfrak b$：额外的括号都落在 $L$，它包含于每一项。因此 $\mathcal C^\infty\mathfrak b'=L$。但 $x$ 中心化 $L$，且 $x\notin L$，第 13 题给出 $\mathfrak b'$ 中的非零中心元素，后者必中心化 $\mathfrak b$，矛盾。
+
+**(b)** 伴随表示给 $\mathfrak g\to\operatorname{Der}L$，核为 $Z$。由（a），$Z\subseteq L$，所以 $Z=Z(L)=\mathfrak a$。取维数即得结论。
+
 ---

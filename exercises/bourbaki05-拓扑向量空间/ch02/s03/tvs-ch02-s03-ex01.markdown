@@ -4,4 +4,10 @@
 
 ## 解答
 
+若存在 $g$，则对 $x=v+u\in M\cap(V+P)$ 有 $f(x)=g(v)+g(u)\ge-p(v)>-1$。反之定义
+$$
+q(x)=\inf_{u\in P}p(x+u).
+$$
+由 $P$ 为含零凸锥，$q$ 为有限次线性函数，且 $0\le q\le p$。若有 $x\in M,u\in P$ 使 $f(x)>p(x+u)$，在两值间取 $t>0$。此时 $-x/t=-(x+u)/t+u/t\in M\cap(V+P)$，但 $f(-x/t)<-1$，矛盾。故 $f\le q$ 于 $M$。实 Hahn–Banach 定理将 $f$ 延至 $g\le q$。由 $g\le p$ 及 $-g(x)=g(-x)\le p(x)$ 得范数约束；若 $u\in P$，则 $g(-u)\le q(-u)=0$，故 $g$ 在 $P$ 上为正。
+
 ---

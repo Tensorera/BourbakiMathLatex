@@ -20,4 +20,19 @@ $d)$ 称 $m$ 是可数可加的，如果 $m(A) = \sum_{n\geqslant 1}m(A_n)$ 对�
 
 ## 解答
 
+**a)** 对任一有限划分，将各个 $m(A_i)\ge0$ 的项并成 $B$，将其余项并成 $C$。则 $\sum_i|m(A_i)|=m(B)-m(C)\le m_+(A)+m_-(A)$。反向，对任一 $B\subset A$ 属于 $\Phi$，有 $-m(A\setminus B)=m(B)-m(A)$，故 $m_-(A)=m_+(A)-m(A)$。而两块划分 $B,A\setminus B$ 的绝对和至少为 $m(B)-m(A\setminus B)=2m(B)-m(A)$。取上确界，即得两边相等，包括上确界无穷的情况。
+
+**b)** 若 $\alpha$，由 a)，$|m|(A)$ 有限。任一被正阶梯函数 $h$ 控制的 $g$，即 $|g|\le h$，均支于 $h$ 的支集 $A\in\Phi$（此处支集指非零点集），且 $|J(g)|\le\|h\|_\infty |m|(A)$，只须把 $g$ 按有限值写为不交块的和。故 $\beta$。若 $\beta$，令 $J^+(h)=\sup_{0\le g\le h}J(g)$ 对 $h\ge0$ 定义。任意 $0\le k\le h_1+h_2$ 都可分为 $\min(k,h_1)$ 与余项，分别受 $h_1,h_2$ 控制；反向可将任意两个这样的次函数相加。故 $J^+$ 在正锥上可加且齐次，线性延拓后 $J^+$ 及 $J^+-J$ 都正。将其限制到特征函数得 $\gamma$。若 $\gamma$，$m=m'-m''$，则对 $B\subset A$ 有 $m(B)\le m'(A)$、$-m(B)\le m''(A)$，故 $\delta$。最后 $\delta$ 直接给出 $|m(B)|\le |m|(A)$，即 $\alpha$。
+
+**c)** 对 不交的 $A,C\in\Phi$，所有属于 $\Phi$ 的 $B\subset A\cup C$ 可分成独立选取的 $B\cap A$ 与 $B\cap C$。由加法及取上确界，得 $m_+(A\cup C)=m_+(A)+m_+(C)$；对 $-m$ 同理。于是 $|m|$ 可加，且 a) 中的补集关系给出 $m=m_+-m_-$。若 $m=m'-m''$ 如题，则 $m(B)\le m'(A)$、$-m(B)\le m''(A)$ 对每个 $B\subset A$ 成立。取上确界得所需两个不等式。
+
+**d)** 若 $A_n\downarrow\varnothing$，令 $D_n=A_n\setminus A_{n+1}$。可数可加性给出 $m(A_n)=\sum_{j\ge n}m(D_j)$，为收敛级数的尾，故趋零。反之，对任一可数不交划分 $A=\bigcup_jA_j\in\Phi$，余集 $A\setminus\bigcup_{j\le n}A_j$ 递减至空，故上述连续性加有限可加性也推出可数可加性。
+
+若 $m$ 可数可加，有限可加的变差给出 $|m|(A)\ge\sum_j|m|(A_j)$（先对有限子族）。反向，对 $A$ 的任一有限划分 $(B_i)$，将每个 $B_i$ 再按 $A_j$ 分割，由
+$$
+\sum_i|m(B_i)|\le\sum_i\sum_j|m(B_i\cap A_j)|
+\le\sum_j|m|(A_j)
+$$
+并取有限划分的上确界即得反向，故 $|m|$ 可数可加。
+
 ---

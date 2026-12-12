@@ -42,4 +42,14 @@ $$
 
 ## 解答
 
+**a)** $w_0\rho=-\rho$，故 $d^*=J(e^{-\rho})=\epsilon(w_0)d=(-1)^Nd$。分母乘积式再给 $d^*d=\prod_{\alpha\in R}(1-e^\alpha)$。
+
+**b)–c)** 从 $d^*J(e^{\lambda+\rho})$ 取常数项，只有等式 $w\rho=u(\lambda+\rho)$ 的配对贡献。当 $\lambda=0$，$\rho$ 正则故 $w=u$，每项符号积为一，共 $|W|$ 项；当 $\lambda\ne0$ 两个正则占优权不同，没有配对。
+
+**d)** 任何角色是简单角色按整数重数相加。不变量维数正是平凡角色重数，b)–c) 给出所求。虚角色同理给整数值。
+
+**e)** $E(\lambda)^*\otimes E$ 的不变量就是 $\operatorname{Hom}_{\mathfrak g}(E(\lambda),E)$，维数为相应重数。由 d) 即得正交性与按重数计算维数的公式。
+
+**f)** 对 $E=E(\lambda)\otimes E(\mu)$ 应用 e)，按重数写出各单因子，得两个公式。
+
 ---

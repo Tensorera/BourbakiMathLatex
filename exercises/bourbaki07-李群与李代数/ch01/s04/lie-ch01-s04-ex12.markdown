@@ -26,4 +26,12 @@ $$
 
 ## 解答
 
+**(a)** 有限维使下降列 $\mathcal C^k\mathfrak g$ 在有限步稳定，所以商在该步的下中心列为零。
+
+**(b)** 对维数归纳，若 $\mathfrak g$ 幂零，取 $\mathfrak h=\mathfrak g$。否则 Engel 定理给出 $x$ 使 $D=\operatorname{ad}x$ 非幂零。Fitting 分解给 $\mathfrak g=I\oplus\mathfrak n$，其中 $I=\bigcap_k\operatorname{im}D^k\ne0,\ \mathfrak n=\bigcup_k\ker D^k$。$D$ 是导子，Leibniz 二项展开表明两向量分别被 $D^r,D^s$ 消去时，其括号被 $D^{r+s}$ 消去，故 $\mathfrak n$ 是子代数。因为 $\operatorname{im}D^k\subseteq\mathcal C^{k+1}\mathfrak g$，有 $I\subseteq\mathcal C^\infty\mathfrak g$。对真子代数 $\mathfrak n$ 应用归纳，得 $\mathfrak n=\mathfrak h+\mathcal C^\infty\mathfrak n$，而 $\mathcal C^\infty\mathfrak n\subseteq\mathcal C^\infty\mathfrak g$，故结论成立。
+
+**(c)** 由 $x_2,x_3,x_4,x_5$ 张成的空间是三维 Heisenberg 代数与 $Kx_2$ 的直和。题中 $x_1$ 的作用是其导子：在唯一非零基本括号 $[x_3,x_4]=x_5$ 上，两个本征值 $1,-1$ 抵消，而 $x_2\mapsto x_5$ 保持所有零关系。故表定义了可解半直积。导出理想为 $L=\langle x_3,x_4,x_5\rangle$，且 $[\mathfrak g,L]=L$，所以 $L=\mathcal C^\infty\mathfrak g$。
+
+若有补子代数，则其中有 $x_1+a,x_2+b$（$a,b\in L$）的一对提升，二者须对易，因为商为交换且补子与 $L$ 交零。考察其括号的 $x_3,x_4$ 分量，得 $b$ 无这两分量，于是 $b\in Kx_5$。但这时整个括号为 $x_5\ne0$，矛盾。
+
 ---

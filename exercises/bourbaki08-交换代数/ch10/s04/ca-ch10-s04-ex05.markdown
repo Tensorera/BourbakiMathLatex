@@ -6,4 +6,6 @@
 
 ## 解答
 
+设 $d=\operatorname{dh}(A)<\infty$，$e=\dim_k\mathfrak m/\mathfrak m^2$。代数第 X 章所引习题给自然外代数 $\bigwedge_k^*(\mathfrak m/\mathfrak m^2)$ 到 $\operatorname{Tor}_*^A(k,k)$ 的单射，故 $\operatorname{Tor}_e^A(k,k)\ne0$，从而 $e\le d$。另一方面，有限总体同调维数由剩余域的投射维数给出；对 $k$ 的 Auslander–Buchsbaum 公式给 $d=\operatorname{prof}A$。一般有 $\operatorname{prof}A\le\dim A\le e$，合并迫使 $\dim A=e$，即正则。
+
 ---

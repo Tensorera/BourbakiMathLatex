@@ -8,4 +8,19 @@
 
 ## 解答
 
+**(a)** 若 $B$ Azumaya，则 $B'=A'\otimes_A B$ 依然有限投射，且忠实平坦性随基变换保持（张量任一非零 $A'$-模时可按 $A$-模计算）。有限投射对偶公式给
+$$
+A'\otimes_A\operatorname{End}_A(B)\simeq\operatorname{End}_{A'}(B'),
+$$
+而 $B'^0=A'\otimes_A B^0$。所以包络作用就是原同构的基变换，仍为同构。反之若 $A'$ 忠实平坦且 $B'$ Azumaya，有限生成和有限表示由忠实平坦下降：如第 8 题，先从 $B'$ 的有限生成元取有限张量分子生成 $B$，再对有限自由模到 $B$ 的映射的核作同样论证。平坦与忠实也由张量后检验下降，故 $B$ 有限投射且忠实平坦。上述 End 基变换式适用，原包络作用张量 $A'$ 后同构，故已同构。由第 14 题得到所求。
+
+**(b)** 两个有限投射忠实平坦模的张量仍有限投射忠实平坦。包络代数重排为
+$$
+(B\otimes_A C)\otimes_A(B\otimes_A C)^0
+\simeq (B\otimes_A B^0)\otimes_A(C\otimes_A C^0).
+$$
+两因子的包络作用为同构。又有限投射模的对偶公式（或局部自由矩阵计算）给
+$\operatorname{End}_A(B)\otimes_A\operatorname{End}_A(C)\simeq\operatorname{End}_A(B\otimes_A C)$。
+复合同构在纯张量上就是 $B\otimes_A C$ 的包络作用，故它 Azumaya。
+
 ---

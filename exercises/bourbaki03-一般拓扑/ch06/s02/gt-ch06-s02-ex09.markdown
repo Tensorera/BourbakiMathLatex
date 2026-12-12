@@ -6,4 +6,10 @@
 
 ## 解答
 
+取 $e\in E$，定义 $f(x)=(e,x)$。当 $E$ 至少两点时，它的像是真子集。若有延拓，复合第二投影就延拓了圆周恒等映射，违反第 8 题。
+
+对于 $\mathbf R^n$ 和闭球 $\mathbf B_n$，每个圆周映射都可按第 3 题 (a) 延拓，闭球情形利用凸性保证延拓不出闭球。因此它们不可能同胚于任何非空的 $E\times\mathbf S_1$，包括 $E$ 单点。对 $\mathbf S_n$，第 3 题 (b) 表明任何遗漏一点的映射都延拓，故排除 $E$ 至少两点；若 $E$ 是单点且 $n>1$，第 5 题排除同胚。$E=\varnothing$ 也不可能。取 $E=\mathbf S_1^{n-1}$ 得相应结论（球面的结论要求 $n>1$，球的结论对 $n\ge1$ 有效）。
+
+平面去掉一点后，平移再用极坐标给 $\mathbf R^2\setminus\{0\}\simeq\mathbf S_1\times(0,+\infty)$，故与 $\mathbf R^2$ 不同胚。若 $\mathbf S_2\simeq\mathbf B_2$，删去对应闭球中心的球面点，就会有 $\mathbf R^2\simeq\mathbf B_2\setminus\{0\}\simeq\mathbf S_1\times(0,1]$，也矛盾。
+
 ---

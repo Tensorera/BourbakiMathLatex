@@ -18,4 +18,12 @@ $$
 
 ## 解答
 
+**(a)** 令 $C=Z_{\mathfrak g}(\mathfrak r)$。它在伴随作用下稳定，且 $\mathfrak r$ 在它上面的作用为零，所以成为半单代数 $\mathfrak q=\mathfrak g/\mathfrak r$ 的模。若 $D|_{\mathfrak r}=0$，则对 $w\in\mathfrak r$，$[Dx,w]=D[x,w]-[x,Dw]=0$，故 $Dx\in C$。于是 $D$ 下降为 $D^*:\mathfrak q\to C$。导子条件给
+$$
+D^*([\bar x,\bar y])=\bar x\cdot D^*(\bar y)-\bar y\cdot D^*(\bar x).
+$$
+由第 1 题（b），该一次上循环为余边界，存在 $a\in C$ 使 $D^*(\bar x)=\bar x\cdot a=[x,a]$。因此 $D=-\operatorname{ad}a$。
+
+**(b)** 从 $D$ 减去在 $\mathfrak r$ 上与它重合的内导子，对差应用（a）。
+
 ---

@@ -8,4 +8,12 @@
 
 ## 解答
 
+假设 (v)，并设 $x$ 属于 (v′) 箭头的核。对固定 $k$，由 Artin–Rees 取 $n\ge k$ 使
+$$
+N'\cap\mathfrak I^n N\subseteq\mathfrak I^k N'.
+$$
+令 $M_n=M/\mathfrak I^n M$，则 $x$ 的第 $n$ 级分量在 $N'\otimes_A M_n$ 中，且映到 $N\otimes_A M_n$ 为零。由 (v) 的平坦性，$(N'/(N'\cap\mathfrak I^nN))\otimes_A M_n$ 单射至 $(N/\mathfrak I^n N)\otimes_A M_n$。故该分量来自 $(N'\cap\mathfrak I^nN)\otimes_A M_n$ 的像。以上包含使它下投到第 $k$ 级后为零。任意 $k$ 如此，故完备化中的 $x=0$。
+
+反向取 $N=A/\mathfrak I^n$、$N'$ 为它的任意理想。两个张量积均被 $\mathfrak I^n$ 零化，所以它们已有分离离散拓扑，与自身的完备化相同。(v′) 给出该理想到正则模的包含与 $M_n$ 张量后单射。对商环的所有这些理想用平坦性判据，得 (v)。
+
 ---

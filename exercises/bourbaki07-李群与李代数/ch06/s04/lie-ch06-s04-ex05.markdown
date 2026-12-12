@@ -8,4 +8,12 @@
 
 ## 解答
 
+由 §1 习题 8，\(P'\) 是字符 \(P/Q\to\tfrac12\mathbb Z/\mathbb Z,\ \bar p\mapsto\langle p,\rho^\vee\rangle\bmod\mathbb Z\) 的核，其中 \(\rho^\vee\) 为正余根半和。用各标准模型计算：
+
+- \(A_l\) 的商由 \(\omega_1\) 生成，\(\langle\omega_1,\rho^\vee\rangle=l/2\)。故偶 \(l\) 时全为核，奇 \(l\) 时为唯一的指数二子群。当 \(l=1\) 该核为零，即 \(P'=Q\)。题面第二处笼统的 \(A_l\) 应读成 \(A_1\)，与英文印本一致。
+- \(B_l\) 的商由旋量权 \(\tfrac12\sum_i e_i\) 生成，\(\rho^\vee=(l,l-1,\ldots,1)\)，配对为 \(l(l+1)/4\)。恰在 \(l\equiv0,3\pmod4\) 时为整数，其余时商的核为零。
+- \(C_l\) 的商由 \(e_1\) 生成，\(\rho^\vee=(l-\tfrac12,l-\tfrac32,\ldots,\tfrac12)\)，配对为半整数，故 \(P'=Q\)。
+- \(D_l\) 有 \(\rho^\vee=(l-1,l-2,\ldots,0)\)。向量类 \(e_1\) 配对为整数，两旋量类配对均为 \(l(l-1)/4\)。所以 \(l\equiv0,1\pmod4\) 时全为核，另两种余数时恰留下零类与向量类。奇 \(l\) 时商循环四阶，向量类是唯一二阶类。偶 \(l\equiv2\pmod4\) 时图自同构交换两个旋量类、固定向量类，故该子群是唯一稳定二阶子群。
+- \(G_2,F_4,E_8\) 的商平凡，\(E_6\) 的商阶为 \(3\)，故皆为零字符。在 \(E_7\) 中商由 \(\omega_7\) 生成，正根和的第 \(7\) 系数为 \(27\)（解 Cartan 方程 \(Ca=2\boldsymbol1\)）。故 \(\langle\omega_7,\rho^\vee\rangle=27/2\)，得 \(P'=Q\)。
+
 ---

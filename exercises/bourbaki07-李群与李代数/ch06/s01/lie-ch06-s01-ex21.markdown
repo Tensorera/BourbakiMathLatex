@@ -16,4 +16,6 @@
 
 ## 解答
 
+按题面允许中间的 \(\alpha_i\) 为任意根。将 \(w\) 写成简单反射的乘积 \(w=s_{\beta_{n-1}}\cdots s_{\beta_1}\)，其中 \(\beta_i\in B\)。置 \(w_i=s_{\beta_i}\)，从 \(\alpha_1=\alpha\) 递推 \(\alpha_{i+1}=w_i\alpha_i\)。根集在反射下稳定，故这是根序列，末项为 \(w\alpha=\beta\)。另一方面每个 \(w_i\) 本身就是 \(\langle s_{\alpha_i},s_{\beta_i}\rangle\) 的生成元之一，满足 (iv)。若 \(w=1\)，取只有 \(\alpha=\beta\) 的单项序列。
+
 ---

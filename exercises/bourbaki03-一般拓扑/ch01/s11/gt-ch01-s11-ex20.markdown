@@ -4,4 +4,6 @@
 
 ## 解答
 
+因 $A$ 在 $Y$ 中开，可取 $X$ 的开集 $U$ 满足 $U\cap Y=A$。对每个 $a\in A$ 取开闭基本邻域 $V_a\subset U$。由 $A$ 紧，有限个 $V_a$ 即覆盖它；这些 $V_a$ 的并 $B$ 开闭，且 $A\subset B\cap Y\subset U\cap Y=A$。空 $A$ 可直接取空集。
+
 ---

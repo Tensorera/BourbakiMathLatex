@@ -10,4 +10,19 @@
 
 ## 解答
 
+**(a)** 取 \(T=X=\mathbf R/\mathbf Z\)，\(H\) 为全体平移，\(\lambda=\varepsilon_0\)。若 \(\pi_a(x)=x+a\)，则 \(\pi_a\) 在 \(a\to0\) 时一致趋于恒等，但 \(\pi_a(\lambda)=\varepsilon_a\)。任意非零 \(a\) 有 \(\|\varepsilon_a-\varepsilon_0\|=2\)。紧空间上拟强拓扑就是变差范数拓扑，故不连续。因 \(T\) 紧，共同原像的条件自动成立。
+
+**(b)** 固定测试函数 \(f\in\mathcal K(X)\)，支撑为 \(K\)，并取紧 \(L\subset T\) 包含题设的所有 \(\pi^{-1}(K)\)。函数 \(f\circ\pi\) 全部支撑于 \(L\)。当 \(\pi\to\pi_0\) 紧收敛时，\(f\circ\pi\to f\circ\pi_0\) 一致于 \(L\)：连续紧支撑函数对任一相容一致结构一致连续，或在固定的紧像附近按紧性取有限个值邻域。测度有界性给出 \(\sup_{\lambda\in B}|\lambda|(L)<\infty\)。于是
+\[
+ \lambda(f\circ\pi)-\lambda_0(f\circ\pi_0)
+ =\lambda(f\circ\pi-f\circ\pi_0)+(\lambda-\lambda_0)(f\circ\pi_0).
+\]
+第一项一致趋零，第二项按淡收敛趋零，故联合连续。
+
+**(c)** 若 \(\lambda\ge0\)，取 \(\varphi\in\mathcal K_+(T)\) 使 \(\varphi\ge1\) 于 \(L\)。因 \(\lambda(L)\le\lambda(\varphi)\)，在 \(\lambda_0\) 的一个淡邻域内有统一界。因此 (b) 的同一估计适用，得到正测度空间上的联合淡连续性。
+
+**(d)** 仍取圆群，取实连续函数 \(f(x)=\sum_{n\ge1}2^{-n}\cos(2\pi nx)\)。任意不同的有限多个平移 \(f(x+a_j)\) 线性无关：若线性组合为零，取频率 \(n=1,\ldots,m\) 的复 Fourier 系数，所得矩阵为对不同的非零 \(e^{2\pi i a_j}\) 的 Vandermonde 矩阵乘一个可逆对角矩阵，故所有系数为零。因而在任意小的平移参数邻域中，平移函数族不包含在任何固定有限维空间中。
+
+给定零测度的一个基本淡邻域，其约束函数张成某有限维子空间 \(E\)。在恒等映射的任意邻域中取 \(\pi_a\)，使 \(f\circ\pi_a\notin E\)。由 Hahn–Banach 定理与 Riesz 表示，存在实测度 \(\lambda\) 在 \(E\) 上为零而 \(\lambda(f\circ\pi_a)=1\)。它满足给定淡约束，却使像测度对固定的 \(f\) 的评价为 \(1\)。故在 \((\mathrm{id},0)\) 不联合淡连续。
+
 ---

@@ -4,4 +4,11 @@
 
 ## 解答
 
+若 $(x,u_\beta(x))\in G_\beta$，其经积过渡映射的像为
+$$
+(f_{\alpha\beta}(x),\,g_{\alpha\beta}(u_\beta(x)))
+=(f_{\alpha\beta}(x),\,u_\alpha(f_{\alpha\beta}(x)))\in G_\alpha,
+$$
+其中等号是给定映射的相容性。故各 $G_\alpha$ 组成子系统。把极限中相容的 $(x_\alpha,y_\alpha)$ 分拆为两个坐标族，分别得到 $x\in\varprojlim E_\alpha$ 和 $y\in\varprojlim F_\alpha$，而每项在 $G_\alpha$ 中等价于 $y_\alpha=u_\alpha(x_\alpha)$，即 $y=u(x)$。反向把图中的一对坐标逐层组合，与分拆互逆。
+
 ---

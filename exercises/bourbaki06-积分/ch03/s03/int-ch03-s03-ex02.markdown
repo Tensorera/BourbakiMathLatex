@@ -4,4 +4,6 @@
 
 ## 解答
 
+对任给的 $n$ 个淡测试函数 $g_1,\ldots,g_n$，取 $n+1$ 个互异的正整数 $j_\ell$。由齐次线性方程组欠定，可取不全为零的复数 $c_\ell$，使 $\sum_\ell c_\ell g_k(1/j_\ell)=0$ 对各 $k$ 成立。置 $\lambda=\sum_\ell c_\ell\delta_{1/j_\ell}$，则 $\int f\,d\lambda=\sum_\ell(c_\ell/j_\ell)e_{j_\ell}\ne0$。把 $\lambda$ 任意放大仍消去所有这些测试，却使积分范数任意大。淡零邻域只由有限测试限制，故积分映射不连续。
+
 ---

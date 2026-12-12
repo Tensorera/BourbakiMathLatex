@@ -6,4 +6,14 @@
 
 ## 解答
 
+题意中的连通分支是闭包 $\overline{AH}$ 的单位连通分支。令 $G_1=\overline{AH}$。正规性使一维积分子群 $H=h(\mathbb R)$ 的共轭按实特征 $\chi:G_1\to\mathbb R^\times$ 作用，即 $g h(t)g^{-1}=h(\chi(g)t)$。该特征的连续性来自 $\operatorname{Ad}$ 在参数直线上的限制。反设 $\chi$ 在 $G_1^0$ 上非平凡；若 $H$ 是圆群，$\chi$ 只取 $\pm1$，已矛盾。所以 $h:\mathbb R\to H$ 单射。
+
+先记录一个在商中也有效的观察。若 $B\lhd G_1$ 闭、$B\cap H=1$，则 $h$ 在 $G_1/B$ 中的像 $\widetilde H$ 必为闭的拓扑嵌入直线。否则有 $|t_j|\to\infty$ 使 $\widetilde h(t_j)\to1$：若无这种回返，则参数的逆在单位处连续（有界参数可取收敛子列并用单射），而任一趋向闭包点的像序列的参数因取差为 Cauchy，故像已闭。商有可数的局部基，所以序列足够。选择代表 $u_j\in G_1$，使 $u_j\to1$ 且 $u_j B=\widetilde h(t_j)$，这是因为商映射开。又可取充分接近单位的 $a_0\in G_1$，令 $d=\chi(a_0)-1$ 满足 $0<|d|<1$：任何单位邻域生成的开闭子群含 $G_1^0$，故 $\chi$ 不可能在其中恒等。
+
+在环境李群的小坐标球内，映射 $C(u)=a_0u a_0^{-1}u^{-1}$ 满足 $\|C(u)\|_{\rm coord}\le c\|u\|_{\rm coord}$，可令 $c<1$。这是交换子的小参数双线性估计，见第 23 题 (b) 的证明。因而所有迭代 $C^k(u_j)$ 一致趋向单位，而在商中的像是 $\widetilde h(d^k t_j)$。选 $k_j$ 使 $|d|\le |d^{k_j}t_j|\le1$，取一个非零参数极限，便得到 $\widetilde h$ 将非零参数映为单位，矛盾。这证明该观察。
+
+先应用观察于 $B=1$，知 $H$ 在 $G_1$ 闭且为通常实直线。令 $C_G=Z_{G_1}(H)$、$B=A\cap C_G$。$B$ 闭且在 $A$ 中正规，并与 $H$ 交换，故在稠密的 $AH$ 中正规，继而在 $G_1$ 中正规。又 $\chi(G_1^0)$ 的像不平凡且为正，故由 $AH$ 稠密，可取 $a\in A$ 使 $|\chi(a)|\ne1$。$A\cap H$ 是通常实直线的闭子群，不能是保持于此缩放的非零离散格；也不能等于 $H$，否则 $AH=A$ 闭。故 $B\cap H=1$。
+
+取商 $G_2=G_1/B$。$\widetilde A$ 闭且交换，因为 $A$ 的交换子落入 $A\cap\ker\chi=B$。由观察，$\widetilde H$ 闭且为拓扑直线。$G_2/\widetilde H$ 是交换群，因为 $\widetilde A$ 的像在其中稠密且交换。取前述 $a$ 的像，由第 21 题 (c) 的代数计算，$G_2=C(a)\widetilde H$。而其 $C(a)$ 分量可连续求出：由 $(g,a)\in\widetilde H$，解唯一的 $h^{-1}(a^{-1}ha)=(g,a)^{-1}$，并取 $gh\in C(a)$。这个连续映射在 $C(a)$ 上恒等，又将稠密的 $\widetilde A\widetilde H$ 送到 $\widetilde A$，因为 $\widetilde A$ 交换并含 $a$。由 $\widetilde A$ 闭，有 $C(a)=\widetilde A$，于是 $G_2=\widetilde A\widetilde H$，提升得 $G_1=AH$，与原非闭性矛盾。因此 $\chi$ 在 $G_1^0$ 平凡，亦即所求中央性。
+
 ---

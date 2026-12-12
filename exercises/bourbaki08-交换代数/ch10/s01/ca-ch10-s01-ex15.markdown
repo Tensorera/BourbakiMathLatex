@@ -12,4 +12,8 @@ $$
 
 ## 解答
 
+设 $M\ne0$（从而各数有限）。记 $I=\operatorname{Ann}M$、$g=\operatorname{prof}_A(I;A)$。若 $g=0$，取包含 $I$ 的相伴素理想 $\mathfrak q$。深度局部化上界给 $\operatorname{prof}A\le\dim(A/\mathfrak q)\le\dim M$。若 $g>0$，取 $A$-正则元 $x\in I$。过到 $A/(x)$ 后，环深度和 $M$ 的 grade 均减一（对后者用相对深度公式，且商环中同一生成元的 Koszul 计算不变），$M$ 维数保持。归纳即得第一个不等式。
+
+对 $\mathfrak p\in\operatorname{Supp}M$，有 $g\le\operatorname{prof}A_\mathfrak p\le\dim A_\mathfrak p$；选 $\dim(A/\mathfrak p)=\dim M$，将两段素链连接给 $\dim A_\mathfrak p+\dim(A/\mathfrak p)\le\dim A$，得到第二个不等式。
+
 ---

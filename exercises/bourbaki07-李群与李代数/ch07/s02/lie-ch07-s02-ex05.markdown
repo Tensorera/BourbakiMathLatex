@@ -14,4 +14,6 @@ $$
 
 ## 解答
 
+设 $J=[\mathfrak g,\mathfrak r]$。商 $\mathfrak g/J$ 的根基为 $\mathfrak r/J$，因为后者是可解理想而再商掉它得到半单代数。该根基中央，另一方面中心必含于根基，故恰为商的中心。满射下 Cartan 子代数的像仍是 Cartan 子代数（命题 4 的推论 2），且任何 Cartan 子代数都包含中心。因此每个 $r\in\mathfrak r$ 可模 $J$ 用 $\mathfrak h$ 中元素 $h$ 表示。因 $J\subseteq\mathfrak r$，这个 $h$ 也在 $\mathfrak r$ 中，得所求。
+
 ---

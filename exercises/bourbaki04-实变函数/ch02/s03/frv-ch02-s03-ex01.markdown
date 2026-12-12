@@ -12,4 +12,32 @@ c) 设 $I = [a, +\infty[$ 其中 a > 0，$A = [0, +\infty[,$ 并且 $g(t, \alpha
 
 ## 解答
 
+a) 对任一紧区间 \([u,v]\subset I\)，第二中值定理给出 \(c\) 属于 \(f\) 的某个积分原函数 \(F\) 在 \([u,v]\) 上值域的闭凸包，使
+\[
+\int_u^v f(t)g(t,\alpha)\,dt
+=g(v,\alpha)(F(v)-F(u))+
+(g(u,\alpha)-g(v,\alpha))(c-F(u)).
+\]
+若 \(\sup_{u\le t\le v}\|\int_u^t f\|\le\eta\)，上式范数至多 \(M\eta\)。在每个需取反常极限的端点，原积分的柯西判据正保证这项 \(\eta\) 一致趋零。由此得到一致收敛。
+
+b) 在同一式中可取 \(\eta=k\)，得到界 \(k g(u,\alpha)\)。当 \(u\to\infty\) 这对 \(\alpha\) 一致趋零，故得到一致的柯西判据。
+
+c) 先对每个 \(\alpha>0\) 用 b)，因为 \(h'\) 有界且 \(\int_u^v h''=h'(v)-h'(u)\)。这里沿用 \(f=h''\) 局部规则的设定；等式也可在 \(h'\) 局部绝对连续时按 Lebesgue 积分理解。记 \(L=\varphi(0+)\)。令 \(q_\alpha(t)=-\alpha\varphi'_+(\alpha t)\)，它非负递减，且由凸性
+\[
+0\le q_\alpha(a)\le(2/a)(\varphi(\alpha a/2)-\varphi(\alpha a))\longrightarrow0.
+\]
+分部积分并在无穷端用 \(h'\) 有界，得
+\[
+\int_a^\infty h''(t)\varphi(\alpha t)\,dt
+=-h'(a)\varphi(\alpha a)+\int_a^\infty h'(t)q_\alpha(t)\,dt .
+\]
+对最后一个积分用第二中值定理，其绝对值至多 \(2\|h\|_\infty q_\alpha(a)\)，因为 \(h\) 是 \(h'\) 的有界原函数。故极限为 \(-Lh'(a)\)。若 \(\varphi\) 在 \(0\) 右连续，则 \(L=1\)，即题求结论。若仅按题面要求 \(\varphi(0)=1\)，凸性允许在端点跳跃。例如 \(\varphi(x)=0\) 对 \(x>0\)，令 \(h(t)=e^{-t}\)，便使所有积分为零但 \(-h'(a)\ne0\)。
+
+d) 令 \(q=\alpha c\)。由 \(t^{i-1}=(t^i)'/i\) 分部积分并换元，得到
+\[
+\int_1^\infty e^{-qt}t^{i-1}\,dt
+=i e^{-q}-i q^{-i}\int_q^\infty e^{-s}s^i\,ds .
+\]
+最后积分趋于 \(\Gamma(1+i)\ne0\)，例如欧拉乘积极限给出其模为 \(\prod_{m=1}^\infty(1+m^{-2})^{-1/2}>0\)。因 \(q^{-i}=e^{-i\log q}\) 在 \(q\downarrow0\) 时可沿子列取 \(1\) 与 \(-1\)，上式有不同子列极限。其实每个 \(c>0\) 都可以。
+
 ---

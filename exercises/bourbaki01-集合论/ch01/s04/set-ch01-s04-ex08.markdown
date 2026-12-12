@@ -6,4 +6,6 @@
 
 ## 解答
 
+记 $R_T=(T|x)R$、$A_T=(T|x)A$，且 $A_T$ 已是定理。假设 $R_T$，则 $A_T\land R_T$ 为真，可用 $T$ 作见证，得到 $(\exists x)(A\land R)=(\exists_A x)R$。反过来假设 $(\forall_A x)R=(\forall x)(A\Rightarrow R)$，以 $T$ 实例化得 $A_T\Rightarrow R_T$，利用 $A_T$ 得 $R_T$。两方向各用 C14 解除临时假设。
+
 ---

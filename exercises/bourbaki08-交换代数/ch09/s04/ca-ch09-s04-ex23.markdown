@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $S$ 为 $A$ 的非零因子集，则 $R=S^{-1}A$。完备化平坦使每个 $s\in S$ 在 $\widehat A$ 中仍为非零因子，故 $\widehat A\to R\otimes_A\widehat A=S^{-1}\widehat A$ 单射。一边若既约，则它的任意子环也既约；另一方向由既约性在局部化下保持。
+
 ---

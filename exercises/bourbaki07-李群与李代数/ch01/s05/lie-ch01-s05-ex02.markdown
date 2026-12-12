@@ -10,4 +10,8 @@
 
 ## 解答
 
+**(a)** $\mathfrak n=\langle y,z\rangle$ 是交换理想，而 $\operatorname{ad}x|_{\mathfrak n}$ 为实平面的四分之一转动，没有实不变直线。若一维理想不在 $\mathfrak n$，其生成元的 $x$ 分量非零，与 $\mathfrak n$ 取括号得到整个 $\mathfrak n$，也不可能。所以没有一维理想，所求链不存在。
+
+**(b)** 取基满足 $[x,y]=y$，则理想链是 $\mathfrak g\supset Ky\supset0$。但下中心列从第二项起恒为 $Ky\ne0$。
+
 ---

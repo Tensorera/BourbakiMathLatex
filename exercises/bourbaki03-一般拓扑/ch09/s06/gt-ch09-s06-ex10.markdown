@@ -12,4 +12,14 @@ b) 给出连续映射 $f$（从 [0, 1] 到自身）与几乎开集 $\mathbf{B} \
 
 ## 解答
 
+**a)** 若苏斯林集 $S$ 非空，由习题 6 a) 选连续满射 $h:\mathbf J\to S\subset X$。对每个有限序列 $s$，令 $F_s=h([s])$，其中 $[s]$ 为 $\mathbf J$ 中以 $s$ 开头的柱集。$F_s=\bigcup_iF_{s^\frown i}$。置
+\[
+W_s=D(F_s)\cup F_s.
+\]
+由 §5 习题 3 c)，$F_s\setminus D(F_s)$ 贫，$D(F_s)$ 闭，故 $W_s$ 几乎开，并且 $F_s\subset W_s\subset\bar F_s$。令 $V_s=W_s\setminus\bigcup_iW_{s^\frown i}$。它几乎开且与 $F_s$ 不交，所以 $V_s\subset D(F_s)$。若开集 $O$ 满足 $V_s\triangle O$ 贫，则 $F_s\cap O$ 贫（包含于 $O\setminus V_s$），故 $O$ 不遇到 $D(F_s)$。于是 $V_s$ 不遇到 $O$，从而因其对称差贫而本身贫。
+
+若 $x\in W_\varnothing$ 且不在任何 $V_s$ 内，可递归选一条分枝 $z\in\mathbf J$，使 $x\in W_{z|n}\subset\overline{h([z|n])}$ 对每个 $n$ 成立。由 $h$ 在 $z$ 连续，对 $h(z)$ 的任一小球，足够深的柱集整个映入该球，所以 $x=h(z)$。故 $W_\varnothing\setminus S$ 包含于可数个贫集 $V_s$ 的并；又 $S\subset W_\varnothing$。因此 $S$ 几乎开。空集情形显然。
+
+**b)** 取康托尔函数 $f:[0,1]\to[0,1]$，其对康托尔三分集 $K$ 的限制仍为满射。由 §5 习题 18 d) 取不几乎开的集 $Z\subset[0,1]$，令 $B=K\cap f^{-1}(Z)$。$K$ 无处稠密，故 $B$ 贫，从而几乎开，而 $f(B)=Z$。
+
 ---

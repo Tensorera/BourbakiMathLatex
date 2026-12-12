@@ -10,4 +10,6 @@
 
 ## 解答
 
+对偶表示对 $y$ 的无穷小作用在多项式上是把 $f$ 与 $\exp(-t\,\operatorname{ad}y)$ 复合后取一次项。它在 $x$ 处给 $D_xf(-[y,x])=D_xf([x,y])$。若 $f$ 不变，一次项为零；让 $y$ 变化即消掉 $\operatorname{Im}\operatorname{ad}x$。
+
 ---

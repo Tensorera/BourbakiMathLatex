@@ -6,4 +6,8 @@
 
 ## 解答
 
+令 $V_\iota$ 为各赋值环、$A=\bigcap_\iota V_\iota$。对 $x\in K^\times$，只有有限多个 $\iota$ 使 $v_\iota(x)<0$。用给定近似条件选 $a$，在这些指标上取值 $-v_\iota(x)$，其余取非负值。于是 $a,ax\in A$，所以 $\operatorname{Frac}A=K$。三个 Krull 条件现已满足，故 $A$ 为 Krull 环。
+
+固定 $\iota$，令 $\mathfrak p_\iota=\{a\in A:v_\iota(a)>0\}$，其中含 $0$。它是非零素理想，非零性由在 $\iota$ 上取值 $1$ 的近似元得到。显然 $A_{\mathfrak p_\iota}\subseteq V_\iota$。若 $x\in V_\iota\setminus0$，再次补偿各负值，同时额外要求 $v_\iota(a)=0$。则 $a\in A\setminus\mathfrak p_\iota$、$ax\in A$，故 $x\in A_{\mathfrak p_\iota}$。因此局部环恰为 $V_\iota$，是离散赋值环，$\mathfrak p_\iota$ 高为一，$v_\iota$ 本性。反过来此表示中的赋值已经包含全部本性赋值（第 4 节命题 6 推论 2）。
+
 ---

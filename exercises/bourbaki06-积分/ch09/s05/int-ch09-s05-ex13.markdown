@@ -10,4 +10,21 @@
 
 ## 解答
 
+**a)** $(x,\gamma)\mapsto\overline{\gamma(x)}$ 在 $G\times\widehat G$ 上连续，且绝对值为 1。No. 6 命题 13 的推论应用于此函数，给出 $\mathcal F\mu$ 连续有界，并且 $\mu\mapsto\mathcal F\mu$ 对正测度紧收敛与变换紧集上一致收敛连续。
+
+**b)** 对 $u\in\mathcal K(\widehat G)$ 定义
+\[
+v_u(x)=\int_{\widehat G}\overline{\gamma(x)}u(\gamma)\,d\alpha(\gamma).
+\]
+由 Riemann–Lebesgue，$v_u\in\mathcal C_0(G)$。功能分析部分的稠密性应当使用定义在 $\widehat G$ 上的紧支集函数 $u$，所得变换定义在 $G$ 上。所有 $v_u$ 构成子代数，因乘积来自 $u$ 的卷积、复共轭来自共轭反演；$\mathcal K(\widehat G)$ 对这些运算封闭。它们分离 $G$ 的点且不同时在任意一点消失：由对偶性选相关字符 $\gamma$，在其小邻域以非负紧支集函数聚集积分，便能保留所需的非零值或两点评价之差。局部紧版本的 Stone–Weierstrass 给出它们在 $\mathcal C_0(G)$ 中一致稠密。
+
+题设在 $0$ 处收敛意味着总质量 $\lambda(1)$ 沿滤子有界。因此有一成员落在总质量一致有界的正测度集合内，而该集合对淡拓扑紧。借 Fubini 和题设的淡收敛，
+\[
+\lambda(v_u)=\int_{\widehat G}(\mathcal F\lambda)u\,d\alpha
+\ \longrightarrow\ \int_{\widehat G}\Phi u\,d\alpha.
+\]
+由于稠密性，所有淡聚点在 $\mathcal C_0(G)$ 上相同，故滤子淡收敛到唯一有限正测度 $\mu$。再由同一积分等式，$\mathcal F\mu=\Phi$ 在 Haar 几乎处处成立；两者连续而 Haar 在每个非空开集上为正，故处处相等。特别 $\mu(1)=\Phi(0)=\lim\lambda(1)$。局部紧空间上，正测度的淡收敛加总质量收敛给出紧收敛：以 $0\le h\le1$ 的紧支集函数使 $\mu(1-h)$ 小，$\lambda(1-h)$ 也趋同一个数，遂可用 $hf$ 逼近任一 $f\in\mathcal C^b(G)$ 的积分。
+
+**c)** 必要性由 **a)**。反之，逐点极限在 $0$ 的值就是质量极限，故滤子某一成员中质量一致有界，且 $\Phi$ 有界。对每个 $u\in\mathcal K(\widehat G)$，积分 $\int(\mathcal F\lambda)u\,d\alpha$ 沿滤子趋于 $\int\Phi u\,d\alpha$：若失败，取一个递减可数基，从每一基成员选出一个使积分偏差保持正下界的 $\lambda_n$；这些变换仍逐点收敛并统一有界，紧支集上的主导收敛给出矛盾。这就是 **b)** 所需的淡收敛，另一个假设也已成立，结论随之得到。
+
 ---

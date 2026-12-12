@@ -24,4 +24,18 @@ $$
 
 ## 解答
 
+**a)** 对 $k\ge1,h\ge1$，反复使用 $s_{n+1}^{(k)}-s_n^{(k)}=s_n^{(k-1)}$ 得精确式
+$$
+s_{n+h}^{(k)}=\sum_{i=0}^{k-1}\binom hi s_n^{(k-i)}
++\sum_{j=0}^{h-1}\binom{h-1-j}{k-1}a_{n+j}.
+$$
+$k=1$ 是普通望远镜和。对 $k+1$，把 $s_{n+l}^{(k)}$ 的公式从 $l=0$ 到 $h-1$ 求和，再加 $s_n^{(k+1)}$；二项系数的逐列求和恒等式给出上式的下一阶。余项各权重非负、总和 $\binom hk$，故取模得到题式（超出上指标的二项系数取零）。
+
+**b)** $k=2$ 给
+$$
+\left|s_n-\frac{s_{n+h}^{(2)}-s_n^{(2)}}h\right|
+\le\frac{h-1}{2}\frac{C}{n}\qquad(n\ge1).
+$$
+固定 $\delta>0$，令 $h=\lfloor\delta n\rfloor$（对充分大的 $n$ 为正）。由 $s_j^{(2)}=j\sigma+o(j)$，而 $h/n\to\delta$，中间差商趋于 $\sigma$。故 $\limsup_n|s_n-\sigma|\le C\delta/2$。令 $\delta\downarrow0$，得到普通部分和趋于 $\sigma$。
+
 ---

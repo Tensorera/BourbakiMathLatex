@@ -14,4 +14,14 @@
 
 ## 解答
 
+a) 取 \(D\) 的非零正向量 \(d\)，则 \(\Delta=\{g:g d\in C\}\) 开，右乘 \(G_D\) 保持它。若 \(g_1,g_2\in\Delta\) 且 \(g_2=wg_1\)，则 \(g_2d\in C\cap wC\)，由基本室的自由性 \(w=1\)。故到左商 \(W\backslash G\) 的映射单射。
+
+b) 取紧邻域 \(K\subset\Delta\)，Haar 测度 \(\mu(K)>0\)。幺模性使每个右平移 \(Kh\) 有相同测度，且 \(h\in G_D\) 时 \(Kh\subset\Delta\)。因此能选一族极大的两两不交 \(Kh_i\)，其个数至多 \(\mu(\Delta)/\mu(K)\)。每个 \(Kh\) 与某个 \(Kh_i\) 相交，故 \(G_D\subset\bigcup_i K^{-1}Kh_i\)。射线稳定子在 \(G\) 中闭（非零向量的正半射线在去掉零的空间中闭），因此 \(G_D\) 紧。
+
+c) \(\nu\) 可按
+\[
+F\longmapsto \int_{W\backslash G}\sum_{w\in W} F(wg)\,d\nu([g])
+\]
+提升为非零右 Haar 测度。和对紧支集局部有限，因为 \(W\) 离散，且该式在右平移下不变；幺模性使它也是左 Haar 测度。对 \(\mathbf1_\Delta\) 应用此式（或用非负紧支近似），由 a) 每条轨道的和至多为 \(1\)，故 \(\mu(\Delta)\le\nu(W\backslash G)\)，按 b) 即得。
+
 ---

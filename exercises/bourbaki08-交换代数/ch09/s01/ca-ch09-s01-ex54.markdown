@@ -26,4 +26,12 @@ $$
 
 ## 解答
 
+**a)** 限制标量不改变底层 $C$-模，并保持短正合列。故它把表示类和定义 Grothendieck 群的正合关系分别送到同类和同关系，得到 $\alpha_*$。两次限制是沿复合限制，所以有反向复合律。
+
+**b)** $\varepsilon_*$ 忘掉 $A$ 的作用。若有 $C$-代数同态 $\gamma:A\to C$，则 $\gamma\varepsilon=\operatorname{Id}_C$，由 a) 得 $\varepsilon_*\gamma_*=\operatorname{Id}$。
+
+**c)** 有限投射模是有限自由模的直和因子，故换基后仍有限投射。正合表示列的商在 $C$ 上投射，所以其底层 $C$-模正合列分裂；因此任意换基均保持这些正合列。由自然的 $(c'\otimes a)(d'\otimes e)=c'd'\otimes ae$ 定义换基作用，于是能降到 Grothendieck 群。张量的结合识别给所写复合律。
+
+**d)** 指明 (*) 的非平凡箭头：$\ker h\to\ker g$ 送 $e\mapsto f(e)$；$\ker g\to\operatorname{coker}f$ 把 $y$ 取模 $f(E)$；$\operatorname{coker}f\to\operatorname{coker}h$ 由 $g$ 诱导；末箭头是自然商。第一项的像正是核；第二项的核是 $\ker g\cap f(E)$，正来自 $\ker h$。若 $g(y)\in h(E)$，则 $g(y-f(e))=0$ 对某个 $e$ 成立，故中间亦正合。末端的核由 $g(F)/h(E)$ 给出，显然是上一个像，且末箭头满。若 $f,g$ 单，则只余三个余核的短正合列，底层 $C$-模因末项投射而分裂，故中项也是有限投射。该正合列正给题述类的等式。
+
 ---

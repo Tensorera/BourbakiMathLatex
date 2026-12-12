@@ -10,4 +10,14 @@
 
 ## 解答
 
+**(a)** 原文的包含式是 $[\mathfrak z,\mathfrak b]\subseteq\mathfrak z$。事实上对 $z\in\mathfrak z,\ b\in\mathfrak b,\ c\in\mathfrak c$，有
+$$
+[[z,b],c]=[z,[b,c]]-[b,[z,c]]=0
+$$
+因为 $[b,c]\in\mathfrak c$。中心化子自身是子代数，故 $\mathfrak b+\mathfrak z$ 是子代数且 $\mathfrak z$ 是其理想。题面照字面读的 $[\mathfrak b,\mathfrak b]\subseteq\mathfrak z$ 在 $\mathfrak a=\mathfrak b=\mathfrak c=\mathfrak{sl}_2(\mathbb Q)$ 时不成立。
+
+**(b)** 置 $\mathfrak h=\mathfrak a+\mathfrak z$。由（a）它是子代数。把从 $\mathfrak g$ 到 $\mathfrak a$ 的次不变链逐项与 $\mathfrak h$ 相交，得到从 $\mathfrak h$ 到 $\mathfrak a$ 的链。若 $\mathfrak z\ne0$，由 $\mathfrak a\cap\mathfrak z=0$ 知链末端有一项 $\mathfrak a'$ 真包含 $\mathfrak a$ 且以 $\mathfrak a$ 为理想。取 $a'\in\mathfrak a'\setminus\mathfrak a$，写成 $a+z$。则 $0\ne z\in\mathfrak a'\cap\mathfrak z$，所以 $[z,\mathfrak a]\subseteq\mathfrak a$。又对 $x\in\mathfrak a,\ b\in\mathfrak b$，$[[z,x],b]=[z,[x,b]]-[x,[z,b]]=0$。因此 $[z,\mathfrak a]\subseteq\mathfrak a\cap\mathfrak z=0$，与 $\mathfrak a$ 在 $\mathfrak g$ 中的中心化子为零矛盾。
+
+**(c)** 记 $\mathfrak D_0=\mathfrak g$。第 12 题（b）递归给出相邻包含 $\mathfrak D_j\triangleleft\mathfrak D_{j+1}$，且 $\mathfrak D_j$ 在 $\mathfrak D_{j+1}$ 中的中心化子为零。固定 $i$，从 $\mathfrak D_{i-1}$ 向下归纳：若 $\mathfrak D_j$ 在 $\mathfrak D_i$ 中的中心化子为零，对 $(\mathfrak D_i,\mathfrak D_j,\mathfrak D_{j-1})$ 应用（b），即可下降一层，直到 $\mathfrak D_0$。
+
 ---

@@ -16,4 +16,12 @@ $$
 
 ## 解答
 
+a) 若 \(\alpha\) 长，习题 13 给 \(c_i/p\in\mathbb Z\) 对各短指标 \(i>r\)。反过来，令
+\[
+L=\sum_{i\le r}\mathbb Z\alpha_i+\sum_{i>r}p\mathbb Z\alpha_i.
+\]
+它在 \(W\) 下稳定。在长简单根方向反射只减去某个整数倍的长简单根；在短简单根 \(\alpha_j\) 方向，来自长根 \(\alpha_i\) 的配对为 \(\langle\alpha_i,\alpha_j^\vee\rangle=p\langle\alpha_j,\alpha_i^\vee\rangle\)，来自短根项的系数也自带 \(p\)。所以各反射保持格 \(L\)。但没有短简单根属于 \(L\)，而每条短根都共轭于某条短简单根，故 \(L\) 不含短根。这证明充分性。
+
+b) 命题 33 给 Coxeter 循环群在根上的 \(l\) 个轨道，每个大小 \(h\)，代表元 \(\theta_i=s_l\cdots s_{i+1}\alpha_i\) 与 \(\alpha_i\) 等长。因此长轨道有 \(r\) 个、短轨道有 \(l-r\) 个，得到题式。
+
 ---

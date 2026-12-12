@@ -16,4 +16,18 @@
 
 ## 解答
 
+写 $\mathfrak g=Kx\ltimes W$，其中 $W=\mathfrak g'$ 交换。
+
+**(a)** 对 $r\ge2$，有 $\mathcal C^r\mathfrak g=u^{r-1}W$，由 $[W,W]=0,\ [x,w]=u(w)$ 归纳即得。故幂零性恰为 $u$ 的幂零性。
+
+**(b)** 相对 $Kx\oplus W$，$\operatorname{ad}(ax+w)$ 的块矩阵为
+$$
+\begin{pmatrix}0&0\\-u(w)& a u\end{pmatrix}.
+$$
+故 Killing 形式在 $(ax+w,bx+w')$ 上取值 $ab\operatorname{Tr}(u^2)$。
+
+**(c)** 取 $W=K^3$，取 $u$ 为循环置换三基向量的矩阵。它可逆，但 $u^2$ 的对角全零，于是得到所求例子。
+
+**(d)** 取 $W=Ky+Kz+Kw,\ u(y)=z,\ u(z)=u(w)=0$。此时 $p=3$，而 $\mathcal C^2\mathfrak g=Kz$ 与 $\mathcal C_1\mathfrak g=Kz+Kw$ 不同。
+
 ---

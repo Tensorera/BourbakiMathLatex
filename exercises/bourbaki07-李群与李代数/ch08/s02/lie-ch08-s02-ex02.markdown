@@ -14,4 +14,8 @@
 
 ## 解答
 
+**a)** 记 $\mathfrak g=\mathfrak{sl}_2(k_1)$ 视为 $k$-代数。任一非零 $k$-理想 $I$ 的 $[\mathfrak g,I]$ 非零且为 $k_1$-线性理想，因为 $a[x,y]=[ax,y]$。故 $I=\mathfrak g$。若它在 $k$ 上分裂，分裂简单代数的重心只能为 $k$：重心算子保持根空间，在一维根空间乘纯量，根括号和不可约性迫使这些纯量相同（或扩到代数闭域后用绝对单性再下降）。可是 $k_1$ 中的纯量乘法嵌入其 $k$-重心，矛盾。
+
+**b)** 用 $k_1$ 在自身上的左乘正则表示嵌入 $M_n(k)$。特征零保证可分；过到代数闭域，各嵌入的权线使 $k_1$ 成为全对角代数，因此其迹零部分 $\mathfrak h_1$ 成为标准对角 Cartan，故原域也是 Cartan。取 $z\in k_1\setminus k$ 并减去 $\operatorname{Tr}(z)/n$，可设迹零。$\operatorname{ad}z$ 的特征值包括各嵌入值 $\sigma_i(z)-\sigma_j(z)$。若这些差全部在 $k$，利用 $\sum_j\sigma_j(z)=0$ 可得每个 $\sigma_i(z)\in k$，迫使 $z\in k$，矛盾。因此该 Cartan 非分裂。
+
 ---

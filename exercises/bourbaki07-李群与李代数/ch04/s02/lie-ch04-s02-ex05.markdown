@@ -14,4 +14,14 @@
 
 ## 解答
 
+**a)** 若 $b\in B$ 且正规化 $N$，则 $n'=bnb^{-1}\in N$ 与 $n$ 在同一 $B$ 双陪集。Bruhat 唯一性给 $n'n^{-1}\in T$。于是 $n^{-1}bn\in B$ 对所有 $n\in N$ 成立，故 $b\in\widetilde T=\bigcap_{n\in N}nBn^{-1}$。因为 $T$ 在 $N$ 中正规而 $\widetilde T\subset B$，有 $\widetilde T\cap N=T$。
+
+**b)** 为避免题面重用符号，令 $N^*=N\widetilde T$。$N$ 置换上述交的因子，故正规化 $\widetilde T$，从而 $N^*$ 是群且 $\widetilde T$ 正规。若 $n t\in B$、$t\in\widetilde T$，则 $n\in N\cap B=T$，故 $N^*\cap B=\widetilde T$。商群同构由 $N\cap\widetilde T=T$ 得到。
+
+**c)** Weyl 群代表仍可选于 $N$，因此双陪集与全部 Tits 公理保持。又
+$$
+\bigcap_{a\in N^*}aBa^{-1}=\bigcap_{n\in N}nBn^{-1}=\widetilde T ,
+$$
+因为右因子 $\widetilde T$ 包含于 $B$。这正是饱和性。
+
 ---

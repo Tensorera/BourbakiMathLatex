@@ -20,4 +20,22 @@ $$
 
 ## 解答
 
+**(a)** 将 $\mathbb C^n$ 看作实欧氏空间，以 $\operatorname{Re}(\cdot\mid\cdot)$ 为内积。$\alpha$ 正是其单位球面的球面距离，满足三角不等式。对所有单位向量取上确界便给 $d$ 的三角不等式与对称性；$d(s,t)=0$ 则 $sx=tx$ 对所有单位向量成立，故 $s=t$。左乘酉变换保持 $\alpha$，右乘则只是置换所取上确界的单位向量，故 $d$ 双侧不变。
+
+**(b)** 正交分解 $x=\sum_j x_j$（$x_j\in V_j$）给出
+$$
+\operatorname{Re}(x\mid sx)=\sum_j\|x_j\|^2\cos\theta_j\ge\cos\theta(s).
+$$
+取某个达最大绝对辐角的特征空间内单位向量可取等。因此 $d(1,s)=\theta(s)$。
+
+**(c)** 采用 $(s,t)=s^{-1}t^{-1}st$。若它与 $s$ 对易，则 $s$ 与 $t^{-1}st$ 对易，再共轭知 $s$ 与 $tst^{-1}$ 对易。故后者的各特征空间 $W_j=tV_j$ 在 $s$ 下稳定，于是按 $s$ 的谱投影分解为 $(W_j\cap V_j)\oplus(W_j\cap V_j^\perp)$。若 $w=tv\in W_j\cap V_j^\perp$ 且 $0\ne v\in V_j$，有 $(v\mid tv)=0$；但 (b) 给出 $\operatorname{Re}(v\mid tv)\ge\|v\|^2\cos\theta(t)>0$，矛盾。故 $W_j\subset V_j$，由维数相等即为相等。于是 $t$ 保持 $s$ 的每个特征空间，二者对易。
+
+**(d)** 取足够小的算子范数闭球 $V=\{t\in\mathrm U(n):\|t-I\|\le r\}$，使它包含在第 10 题的邻域中，并取 $r<1/2$ 且 $\theta(t)<\pi/2$ 在其上成立（由 $|e^{i\theta}-1|$ 和 (b)）。它紧且共轭不变。对 $s,t$ 有
+$$
+\|(s,t)-I\|=\|st-ts\|\le 2\|s-I\|\|t-I\|,
+$$
+所以还可保证两个 $V$ 元的交换子仍在 $V$。而 (c) 的逆否命题给出所述不对易性质。
+
+**(e)** 先对 $F$ 平均正定厄米内积，换成相应正交基，便可设 $F\subset\mathrm U(n)$。若 $x,y\in F\cap V$ 不对易，迭代取 $y_{j+1}=(x,y_j)$。由 (d) 所有项在 $F\cap V$ 且 $x$ 与每项不对易；另一方面由第 10 题它们趋于单位。有限群中这要求最终为单位，矛盾。因此 $F\cap V$ 两两交换，生成交换子群 $A$；共轭不变性给出正规性。取彼此不同的 $F/A$ 陪集代表 $s_i$。开集或紧集 $s_i V_1$ 两两不交，因为若相交则 $s_i^{-1}s_j\in V_1^2\cap F\subset V\cap F\subset A$。故 $[F:A]\beta(V_1)\le1$。由 $\beta(V_1)>1/p$ 得 $[F:A]<p$，特别满足所求上界。
+
 ---

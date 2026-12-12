@@ -20,4 +20,12 @@ $$
 
 ## 解答
 
+**a)** Koszul 微分的每项乘一个 $x_j$，把 $\mathfrak x^{p-i}M$ 送入 $\mathfrak x^{p-i+1}M$；这正是下一链次数的子模。取相邻两层的商，乘 $x_j$ 变为乘初始式 $\xi_j$，并且第 $i$ 个外幂生成元具有分次 $i$。所以直和分次复形就是所述 Koszul 复形。
+
+**b)** 伴随分次环、模为有限生成；分次 Koszul 同调被各 $\xi_i$ 杀掉（Koszul 显式链同伦），故被整个分次正阶理想杀掉。作为有限生成分次模，它只在有限个分次非零，且每一项有有限长度（来自 $M/\mathfrak xM$ 的有限长度）。取 $p_0$ 大于出现的分次，并至少为 $n$。有限截断的逐层 Euler 特征相加，给前两个 $\chi$ 相等；截断各链项为 $\binom ni$ 份 $M/\mathfrak x^{p-i}M$，按链项求长度的交替和即末式。
+
+**c)** 对充分大的 $p$，$p\mapsto\ell(M/\mathfrak x^p M)$ 是次数 $d=\dim M$ 的 Hilbert–Samuel 多项式，首系数 $e_\mathfrak x(M)/d!$。上式是其 $n$ 阶后向有限差分。$n>d$ 时为零，$n=d$ 时为首系数乘 $d!$。
+
+**d)** 自然包含的方向为 $F^{p+h}\hookrightarrow F^p$。逐层商在 $p\ge p_0$ 时正合，由长正合列得到所有这些包含都是同调同构。Koszul 的乘 $x_j$ 同伦也限制到 $F^p$，因加一个外幂指标只把所需的 $\mathfrak x$ 次数界减一，故 $H_i(F^p)$ 被 $\mathfrak x$ 杀掉，拓扑离散。对 $p\ge n$，$F^{p+h}_i=\mathfrak x^h F_i^p$。用 Artin–Rees，$Z_i(F^p)\cap \mathfrak x^hF_i^p$ 的滤链是 $\mathfrak x$-好的，取到同调的像仍是好滤链。其各项又因同调同构都等于 $H_i(F^p)$。够大的层因此满足 $H_i(F^p)=\mathfrak x H_i(F^p)=0$。于是 $K\to K/F^p$ 同调同构，最后结论由 b)、c) 得出。
+
 ---

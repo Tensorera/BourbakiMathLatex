@@ -4,4 +4,10 @@
 
 ## 解答
 
+取正测度 $\mu$ 与正整数 $k$。非负函数 $S=\sum_n\mathbf 1_{A_n}$ 可积，因为其有限部分和递增，积分上界为 $\sum_n\mu(A_n)<\infty$。集合 $G_k=\{S\ge k\}$ 可测，且 $k\mathbf 1_{G_k}\le S$，所以它可积且
+\[
+k\mu(G_k)\le \int S\,d\mu=\sum_n\mu(A_n).
+\]
+题面“每个整数”应理解为 $k\ge1$；例如在实直线勒贝格测度下取全部 $A_n=\varnothing$，$G_0=X$ 不可积。正性也为该估计的前提。
+
 ---

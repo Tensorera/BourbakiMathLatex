@@ -10,4 +10,14 @@
 
 ## 解答
 
+**(a)** 先换成 $A_\mathfrak m$，不改变 $\mathfrak m$-进商及完备化。符号幂与这一局部化交换，因为在 $\mathfrak pA_\mathfrak m$ 再局部化就是 $A_\mathfrak p$；而 $\mathfrak m^j$ 本已相对 $A\setminus\mathfrak m$ 饱和，故也可将所求包含收缩回去。于是设 $A$ 局部。完备化 $A\to\hat A$ 忠实平坦，取 $\hat A$ 中收缩为 $\mathfrak p$ 的素理想 $\mathfrak q$。若 $x\in\mathfrak p^{(n)}$，有 $s\notin\mathfrak p$ 使 $s x\in\mathfrak p^n$，故 $s\notin\mathfrak q$ 且 $sx$ 的像在 $\mathfrak q^n$，所以 $x$ 的像在 $\mathfrak q^{(n)}$。由于 $\hat A$ 整，可在 $\hat A_\mathfrak q$ 用 Krull 交定理，得 $\bigcap_n\mathfrak q^{(n)}=0$。这些理想在完备 Noether 局部环中均闭；其交为零，所以由第三章 §3 第 26 题的闭下降列论证，对任一 $j$，某个 $\mathfrak q^{(n)}\subseteq\hat{\mathfrak m}^{\,j}$。收缩后给 $\mathfrak p^{(n)}\subseteq\mathfrak m^j$，所求趋零。
+
+**(b)** 取 $x_k\in A$ 表示 $z$ 模 $\mathfrak n^k$。因其在 $A(\mathfrak m_0)$ 中像为零，且 $\mathfrak n^k\subseteq\mathfrak m_0^k$，可得 $x_k\in\mathfrak m_0^k$。又 $x_j-x_k\in\mathfrak n^k$ 对 $j\ge k$ 成立，所以 $x_k$ 位于 $\mathfrak n^k$ 的 $\mathfrak m_0$-进闭包。$\mathfrak p$ 也是 $\mathfrak n^k$ 上的极小素，其对应的准素分量为 $\mathfrak n^k$ 在 $\mathfrak p$ 处的饱和，包含于 $\mathfrak p^{(k)}$。因 $\mathfrak p+\mathfrak m_0\ne A$，第 8 题说明该分量在闭包公式中保留，于是 $x_k\in\mathfrak p^{(k)}$。由 (a) 这些元素在 $\mathfrak m$-进拓扑趋零，故 $z$ 在 $A(\mathfrak m)$ 的像为零。
+
+**(c)** 仅 $\operatorname{Spec}(A)$ 连通不足。取 $A=S^{-1}\mathbb Z$，$S$ 为与 $6$ 互素的整数，令 $\mathfrak r=6A$。$A$ 是 Noether 半局部整环，谱连通，$\mathfrak r$ 是 Jacobson 根，故是题定 Zariski 环。两个极大理想处的完备化分别为 $\mathbb Z_2,\mathbb Z_3$，都是整环，但 6-进完备化由中国剩余定理为 $\mathbb Z_2\times\mathbb Z_3$，并不整。
+
+题中传播论证在 $V(\mathfrak r)$ 连通时成立。把 $\mathfrak r$ 换成其根（Noether 性使两拓扑相同），设极小素为 $\mathfrak p_i$。有限族闭集 $V(\mathfrak p_i)$ 的相交图连通，否则它们会把 $V(\mathfrak r)$ 分成两个不交的闭开部分。若 $z$ 在某 $A(\mathfrak m)$ 像为零，取 $\mathfrak p_i\subseteq\mathfrak m$；由 (b)，对所有含 $\mathfrak p_i$ 的极大理想，其像均为零。相交图的一条边给同时包含两个极小素的极大理想，故重复 (b) 可沿图传播到所有含任何 $\mathfrak p_i$ 的极大理想，也就是所有极大理想。
+
+若 $z$ 在所有极大理想的完备化中像为零，取表示它模 $\mathfrak r^j$ 的 $x_j\in A$。与 (b) 同样，$x_j$ 在每个 $\mathfrak m$ 的 $\mathfrak m$-进拓扑中属于 $\mathfrak r^j$ 的闭包。局部化到 $A_\mathfrak m$ 再用 Krull 交定理，得 $x_j\in\mathfrak r^j A_\mathfrak m$ 对所有 $\mathfrak m$ 成立，因此 $x_j\in\mathfrak r^j$。任意 $j$ 如此，故 $z=0$，于是各映射 $\hat A\to A(\mathfrak m)$ 单射，得到整环结论。
+
 ---

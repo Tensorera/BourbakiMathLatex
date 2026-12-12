@@ -20,4 +20,10 @@
 
 ## 解答
 
+**(a)** 在 $g=1$ 时，第 5 题给出 $\dim\mathfrak m_1/\mathfrak m_1^2=\dim P(E)=0$。对任意 $g\in G$，第 6 题的 $L_g$ 对偶为 $E'$ 的自同构，且 $(L_g^*u)(1)=u(g)$，故它把 $\mathfrak m_g$ 及其平方分别送到 $\mathfrak m_1$ 及其平方，得到 $\mathfrak m_g=\mathfrak m_g^2$。
+
+**(b)** 余交换性使 $A=E'$ 为有限维交换 $K$-代数。对任一极大理想 $\mathfrak m$，商域 $A/\mathfrak m$ 是 $K$ 的有限扩张；由代数闭性，它等于 $K$。商同态是 $A$ 上的线性泛函。用有限维对偶，可唯一写成 $u\mapsto u(g)$。它保持单位给出 $\varepsilon(g)=1$，保持乘法给出 $c(g)=g\otimes g$（用 $A\otimes A$ 与 $E\otimes E$ 的完全对偶）。故极大理想恰为 $\mathfrak m_g$。
+
+局部化在每个 $\mathfrak m_g$ 处，极大理想等于其平方，又有限生成，故由 Nakayama 引理该局部极大理想为零。于是 $\bigcap_g\mathfrak m_g$ 的每个元素在全部极大理想处局部化为零，因而自身为零：若元素非零，其真零化理想包含在某个极大理想中，在该处不会变零。$G$ 由第 4 题线性无关，故它是有限集。中国剩余定理给出求值同构 $E'\simeq K^G$。其对偶表明各 $g$ 构成 $E$ 的基；在此基上的代数乘法为群乘法，余乘法为 $g\mapsto g\otimes g$，故 $E\simeq K[G]$ 为双代数同构。
+
 ---

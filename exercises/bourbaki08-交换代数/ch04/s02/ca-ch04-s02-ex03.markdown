@@ -8,4 +8,6 @@
 
 ## 解答
 
+设指标族非空。$M/Q$ 自然嵌入 $\prod_\lambda M/Q_\lambda$，所以任意 $s\notin\mathfrak p$ 在 $M/Q$ 上乘法单射。若指数统一至多 $n$，则 $\mathfrak p^nM\subseteq Q_\lambda$ 对所有 $\lambda$ 成立，故 $\mathfrak p^nM\subseteq Q$。由此 $M/Q$ 非零，且恰有一个伴随素理想 $\mathfrak p$，所以 $Q$ 为 $\mathfrak p$-准素。反向若 $Q$ 准素，有限生成 Noether 模的准素性给某个幂 $\mathfrak p^nM\subseteq Q$，于是每个指数不超过它。更确切地，$e(M/Q)$ 等于这些指数的上确界，因为幂包含于交恰当它包含于每个因子。若允许空族，空交为 $M$，结论须排除这一平凡情形。
+
 ---

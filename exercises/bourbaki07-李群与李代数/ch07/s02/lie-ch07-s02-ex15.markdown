@@ -16,4 +16,10 @@
 
 ## 解答
 
+若 $x$ 在某阶上中心项，则足够次逐次取括号即为零，特别 $(\operatorname{ad}y)^N x=0$ 对每个 $y$ 成立，故 (iii)⇒(ii)。若 $x$ 满足 (ii)，则对任一 Cartan 子代数 $\mathfrak h$，它属于 $\mathfrak g^0(\mathfrak h)=\mathfrak h$，故 (ii)⇒(i)。
+
+若满足 (i)，每个正则 $y$ 的 $\mathfrak g^0(y)$ 是 Cartan 子代数，所以 $(\operatorname{ad}y)^N x=0$ 对正则 $y$ 成立，可统一取 $N=\dim\mathfrak g$。左侧坐标是 $y$ 的多项式，正则集 Zariski 稠密，因此对所有 $y$ 都为零。这给 (i)⇒(ii)。
+
+最后令 $L=\mathfrak g^0(\mathfrak g)$。由 §1 第 5 题，它在伴随作用下稳定；每个 $y$ 在 $L$ 上作用幂零。Engel 定理给 $L$ 的完整旗使所有伴随算子严格降低旗，故以 $L$ 中任一元素为起点，任意足够长的逐次括号都为零。这说明 $L\subseteq C_\infty\mathfrak g$，即 (ii)⇒(iii)。
+
 ---

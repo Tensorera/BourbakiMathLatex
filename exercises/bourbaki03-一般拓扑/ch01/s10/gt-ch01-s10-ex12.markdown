@@ -18,4 +18,14 @@ c) 设 $(\mathbf{G},\mathbf{X},\mathbf{Y})$ 为逆紧对应。证明：若 $\mat
 
 ## 解答
 
+**(a)** 若 $\operatorname{pr}_2:G\to Y$ 逆紧，对任意 $Z$，映射 $\mathrm{id}_Z\times\operatorname{pr}_2$ 闭。因 $E$ 闭，$(E\times Y)\cap(Z\times G)$ 在 $Z\times G$ 中闭，其像 $G\circ E$ 亦闭。
+
+反之取任意 $Z$ 以及 $Z\times G$ 的闭集 $D$。在 $Z\times X\times Y$ 中取闭集 $F$ 与 $Z\times G$ 的交等于 $D$。重排因子，把 $F$ 当作从 $Z\times Y$ 到 $X$ 的闭对应。假设给 $G\circ F$ 在 $Z\times Y\times Y$ 中闭。沿连续映射 $(z,y)\mapsto(z,y,y)$ 的逆像为
+$\{(z,y):\exists x,\ (z,x,y)\in F,\ (x,y)\in G\}$，
+即 $D$ 经 $\mathrm{id}_Z\times\operatorname{pr}_2$ 的像。因此该映射闭，而第二投影本来连续，故逆紧。
+
+**(b)** 若 $G,H$ 是相继的逆紧对应，则对任意闭图 $E$，先得 $G\circ E$ 闭，再得 $H\circ(G\circ E)$ 闭。由结合律及 (a)，$H\circ G$ 逆紧。
+
+**(c)** 取从 $X$ 到自身的闭对角对应 $E=\Delta_X$（Hausdorff 性）。由 (a) $G=G\circ\Delta_X$ 闭。
+
 ---

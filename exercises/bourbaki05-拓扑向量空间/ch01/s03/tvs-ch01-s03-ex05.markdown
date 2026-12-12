@@ -4,4 +4,6 @@
 
 ## 解答
 
+令 $\Gamma$ 为 $u$ 的图。则 $N=\{y:(0,y)\in\overline\Gamma\}$，这是闭向量子空间。$\overline\Gamma$ 在每个 $x$ 上的纤维恰为 $u(x)+N$，因为可以减去 $(x,u(x))$。故 $N=0$ 当且仅当图闭，再由闭图定理等价于 $u$ 连续。商映射 $E\times F\to E\times(F/N)$ 开，而其下 $\overline\Gamma$ 饱和，故其像也闭。这个像就是 $u\bmod N$ 的图，闭图定理给它连续（闭子空间的商仍完备可度量）。若 $u\bmod M$ 连续，其闭图像的原像包含 $\Gamma$ 从而也包含 $\overline\Gamma$，在 $x=0$ 处即得 $N\subset M$。
+
 ---

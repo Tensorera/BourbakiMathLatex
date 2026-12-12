@@ -112,4 +112,70 @@ $$
 
 ## 解答
 
+以下记 $x_M$ 为 $x$ 在 $M$ 上的作用，$i_x=i(x)$。由交错性，$i_x^2=0$。
+
+**(a)** 伴随作用与给定作用诱导的公式为
+$$
+(\theta(x)f)(x_1,\ldots,x_p)=x_M f(x_1,\ldots,x_p)
+-\sum_{j=1}^p f(x_1,\ldots,[x,x_j],\ldots,x_p).
+$$
+这是李表示，因为值空间上的作用和不同槽位上的作用分别给出交换的表示。它保持交错性：两个输入相等时，无关槽位的项为零，相关两个槽位的项按变号抵消。比较在 $f$ 的首槽放入 $y$ 前后所得的两式，唯一额外项是 $f([x,y],x_1,\ldots)$，故 $[\theta(x),i_y]=i_{[x,y]}$。
+
+**(b)** 在 $C^0$ 上，插入恒等式迫使 $(dm)(y)=y_Mm$。一般若已在 $C^{p-1}$ 定义 $d$，则对 $f\in C^p$ 只能令 $(df)(y,x_1,\ldots,x_p)=(\theta(y)f-di_yf)(x_1,\ldots,x_p)$。存在性由下式核对：
+$$
+\begin{aligned}
+(df)(x_1,\ldots,x_{p+1})
+={}&\sum_{i<j}(-1)^{i+j}
+  f([x_i,x_j],x_1,\ldots,\widehat x_i,\ldots,\widehat x_j,\ldots,x_{p+1})\\
+&+\sum_i(-1)^{i+1}(x_i)_M
+  f(x_1,\ldots,\widehat x_i,\ldots,x_{p+1}).
+\end{aligned}
+$$
+它多线性。当两个相邻输入相等时，包含这两者的括号项为零，不涉及这两者的项因 $f$ 交错为零，而仅涉及一个的成对项因符号相反而相消。因此它交错，特征二也适用。将第一输入设为 $y$ 时，第一槽的作用项及与第一槽配对的括号项，在把括号移至正确槽位后，给出 $\theta(y)f$；其余项是 $-di_y f$。于是该式满足恒等式并由递推唯一。
+
+**(c)** 令 $E=d\theta(y)-\theta(y)d$，则（a）、（b）给出
+$$
+Ei_x+i_xE=[\theta(x),\theta(y)]+d i_{[y,x]}+i_{[y,x]}d
+=\theta([x,y])+\theta([y,x])=0.
+$$
+对阶数零，$i_xE=0$，所以 $E=0$ 在这一阶。归纳时 $i_xEf=-Ei_xf=0$，且正阶上链若被所有插入消去便为零，故 $E=0$。
+
+**(d)** 由（b）有 $d^2i_x-i_xd^2=d\theta(x)-\theta(x)d=0$。对上链次数作同样的归纳，得 $d^2=0$。
+
+**(e)** 有 $B^0=0$，而 $dm=0$ 等价于 $x_Mm=0$ 对所有 $x$ 成立，因此 $H^0=M^{\mathfrak g}$。公式（b）中，系数模只通过线性运算和 $x_M$ 的作用出现。模同态 $\phi$ 与它们都交换，故 $\phi'd=d\phi'$，从而保持上循环和上边界，诱导所述同调同态。
+
+**(f)** 每阶上链为 $\operatorname{Hom}_K(\bigwedge^n\mathfrak g,-)$。取 $N\to M$ 的线性截面可知 $p'$ 满射，逐值判断又可知 $\iota'$ 单射且其像恰为 $\ker p'$。若 $a$ 提升上循环 $z$，则 $p'(da)=dz=0$，故 $da$ 取值于 $L$，且 $d^2a=0$。更换提升会使 $da$ 改变一个 $L$-值边界。若更换代表为 $z+db$，先提升 $b$ 至 $M$，给 $a$ 加相应的边界，因 $d^2=0$ 不改变 $da$。因此定义出线性的 $\delta^n$。
+
+验证正合性时，若一个 $M$-值上循环 $m$ 的像在 $N$ 中是 $db$，提升 $b$ 后从 $m$ 减去其边界，所得是 $L$-值上循环，故 $\ker p^n=\operatorname{im}\iota^n$。若 $\delta^n[z]=0$，则提升 $a$ 的 $da$ 是某个 $L$-值边界，减去相应的 $L$-值上链可使 $a$ 成为上循环，故 $\ker\delta^n=\operatorname{im}p^n$。若 $L$-值上循环 $l$ 在 $M$ 成为 $da$，则 $p'(a)$ 是上循环且 $\delta^{n-1}[p'(a)]=[l]$，故 $\ker\iota^n=\operatorname{im}\delta^{n-1}$。这些像包含于对应核也由同一构造直接得到。在零阶没有边界，$\iota^0$ 因而单射。
+
+**(g)** 对 $\operatorname{Hom}_K(N,-)$ 作用于系数短正合列，逐值判断及线性截面给出新短正合列，且各箭头都是 $\mathfrak g$-同态。由（f）的正合性，$\delta^0[\mathrm{id}_N]=0$ 等价于存在 $\mathfrak g$-同态 $s:N\to M$ 且 $ps=1$。此时 $s(N)$ 是 $L$ 的稳定补子。反过来，若有稳定补子，$p$ 在其上的逆就是这样的截面。
+
+**(h)** 在伴随模中 $df(x,y)=[x,f(y)]-[y,f(x)]-f([x,y])$，所以 $df=0$ 是导子条件。零阶边界为 $x\mapsto[x,m]$，与所有内导子组成同一空间。
+
+**(i)** 把 $\mathfrak b$ 识别为交换理想。定义 $x\cdot b=[\nu x,b]$，因两个提升只差 $\mathfrak b$ 元素而与提升无关。Jacobi 恒等式表明它是 $\mathfrak a$ 的表示；这里应是 $\mathfrak b$ 为 $\mathfrak a$-模。定义的 $f(x,y)$ 在 $\mathfrak b$ 内，且交错。展开 $\nu x,\nu y,\nu z$ 的 Jacobi 公式，并用 $[\nu y,\nu z]=\nu[y,z]+f(y,z)$，得到
+$$
+\sum_{\mathrm{cyc}}\bigl(x\cdot f(y,z)+f(x,[y,z])\bigr)=0,
+$$
+即 $df=0$。若 $\nu'=\nu+h$ 且 $h:\mathfrak a\to\mathfrak b$，展开得 $f'=f+dh$，所以同调类与截面无关。
+
+反过来，取给定模 $B$ 的任一二上循环 $f$，在 $\mathfrak a\oplus B$ 上置
+$$
+[(x,b),(y,c)]=([x,y],\,x\cdot c-y\cdot b+f(x,y)).
+$$
+这是李括号：三重 $\mathfrak a$ 项由 $df=0$ 消去，含一个 $B$ 的项由表示条件消去，含至少两个 $B$ 的项为零。它实现给定的作用和类，且每个扩张通过选线性截面都具有这个形式。保持两端恒等的等价必形如 $(x,b)\mapsto(x,b+h(x))$，直接代入表明它存在当且仅当两个上循环差一个边界。于是同调类分类扩张；当且仅当类为零时，存在使 $f=0$ 的截面，即扩张分裂。
+
+**(j)** 两组基的配对为 $\beta(y_k,y'_l)=\delta_{kl}$。不变性给出 $\beta([x,y_k],y'_l)+\beta(y_k,[x,y'_l])=a_{kl}+a'_{lk}=0$，等价于
+$$
+\sum_k [x,y_k]\otimes y'_k+y_k\otimes[x,y'_k]=0.
+\tag{5}
+$$
+令 $A_k$ 表示对上链值作用 $(y_k)_M$，则 $\wp=\sum_k A_k i_{y'_k}$。由（b），
+$$
+d\wp+\wp d
+=\sum_k A_k\theta(y'_k)+\sum_k[d,A_k]i_{y'_k}.
+$$
+第一项作用在 $f$ 上等于 $t_M f$ 加上各槽位中的附加项 $\sum_k (y_k)_M f(\ldots,[x_i,y'_k],\ldots)$。由（b）的公式，$[d,A_k]$ 只留下作用项中的交换子 $[ (x_i)_M,(y_k)_M]=([x_i,y_k])_M$。在 $i_{y'_k}f$ 上将首槽 $y'_k$ 移回第 $i$ 槽时，移位符号与作用项的符号正好相消。所得附加项为 $\sum_k ([x_i,y_k])_M f(\ldots,y'_k,\ldots)$，与第一项的附加项按（5）相消。故 $d\wp+\wp d=\Gamma$。再用 $d^2=0$，得 $\Gamma d=d\Gamma$。
+
+最后，当 $\beta(x,y)=\operatorname{Tr}_M(x_M y_M)$ 是 $M$ 的迹形式，$\operatorname{Tr}_M(t_M)=\dim\mathfrak h\ne0$ 于 $K$。式（5）也说明 $t$ 是中心元，所以 $t_M$ 是简单模上的非零模自同态，必可逆。其逐值作用 $\Gamma$ 及其逆与 $d$ 交换。对任何上循环 $f$，$\Gamma f=d\wp f$ 为边界，意义是在上同调上 $\Gamma$ 同时可逆且为零，故所有 $H^p$ 都为零。
+
 ---

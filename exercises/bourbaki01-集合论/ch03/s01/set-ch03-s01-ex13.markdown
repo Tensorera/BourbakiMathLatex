@@ -10,4 +10,10 @@
 
 ## 解答
 
+**(a)** 由膨胀性与幂等性，$f(x)$ 是 $F_x$ 中的元素。若 $y\in F_x$，由递增性有 $f(x)\le f(y)=y$，故为最小元。反向，从定义有 $x\le g(x)$，且 $x\le x'$ 时 $g(x')$ 是 $x$ 之上的 $G$ 元素，故 $g(x)\le g(x')$。若 $y\in G$，在自身上方的 $G$ 元素中它最小，故 $g(y)=y$。这说明 $g(g(x))=g(x)$，且不动点正是 $G$。
+
+**(b)** 若 $m=\inf_{y\in S}y$，$S\subseteq F$，则 $f(m)\le f(y)=y$ 对每个 $y\in S$ 成立，所以 $f(m)\le m$，结合 $m\le f(m)$ 即得相等。若 $S=\varnothing$，上面的论证也适用，因为 $m$ 是最大元。
+
+**(c)** 由 $x\le f(x)$ 得 $f(x\vee y)\le f(f(x)\vee y)$。另一方面 $f(x)\le f(x\vee y)$、$y\le f(x\vee y)$，故 $f(x)\vee y\le f(x\vee y)$。再施用 $f$ 和幂等性即得相反不等式。
+
 ---

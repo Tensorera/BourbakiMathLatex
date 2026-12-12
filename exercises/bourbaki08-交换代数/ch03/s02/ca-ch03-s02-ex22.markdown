@@ -10,4 +10,12 @@
 
 ## 解答
 
+**(a)** 每个开理想 $I$ 的离散商 $A/I$ 是 Artin 环，由第 19 题。若 $I$ 为真，则该商局部，其极大理想 $\mathfrak m/I$ 幂零，故 $\mathfrak m^n\subseteq I$ 对某个 $n$ 成立。于是每个 $T$-开理想都是 $\mathfrak m$-进开邻域，所求粗细关系成立。
+
+**(b)** 若严格线性紧，按定义 Hausdorff 完备，各开商 $A/\mathfrak m^n$ 为 Artin，且 $\mathfrak m/\mathfrak m^2$ 为其中适当的子模，具有有限长度（交换 Artin 环作为正则模有有限长度）。反之，由 $\mathfrak m/\mathfrak m^2$ 的有限生成性，$\mathfrak m^n/\mathfrak m^{n+1}$ 由其生成元的 $n$ 次乘积生成，因而有有限长度。逐级扩张得 $A/\mathfrak m^n$ 是 Artin，结合完备性由第 19 题得严格线性紧。在这些条件下，$\operatorname{gr}_{\mathfrak m}A$ 是 $A/\mathfrak m$ 上有限生成代数，因而 Noether，由命题 12 推论 $A$ Noether。完备性使 $1-x$ 对任意 $x\in\mathfrak m$ 具有几何级数逆，故 $\mathfrak m$ 包含于 Jacobson 根中；$A/\mathfrak m$ 只有有限个极大理想，因此 $A$ 半局部。反向的“完备 Noether 半局部”表述须同时取其 Jacobson 根的进拓扑，或取具有同一根且给出等价拓扑的理想。
+
+**(c)** 变元再多，每个单项式只有有限个因子分解，故各乘法系数只依赖有限个输入坐标，乘法连续。对任意有限单项式坐标取其所有因子的有限闭包，所有这些坐标均为零的级数构成理想（乘积此处的每项含该级数的一个因子坐标），所以给出开理想基。商有限维，且积拓扑完备分离，由第 19 题严格线性紧。常数项非零的级数可递推求逆，所以极大理想 $\mathfrak m$ 为常数项零的级数。
+
+从 $I$ 取可数个互不交的有限变量块。在第 $n$ 块中选第 12 题 (c) 的齐次多项式 $F_n$，使所需乘积数随 $n$ 趋于无穷。即使允许全部形式级数，限制到第 $n$ 块并取 $n$ 次项时仍只涉及普通多项式的低次项，故 $F=\sum_n F_n$ 仍不在 $\mathfrak m^2$。其部分和因 $F_n\in\mathfrak m^n$ 而是 $\mathfrak m$-进 Cauchy，但若有极限，其系数必为 $F$ 的系数，因为 $\mathfrak m^n$ 在低于 $n$ 的次数系数为零。这与各部分和都在 $\mathfrak m^2$ 这个开闭理想中矛盾。
+
 ---

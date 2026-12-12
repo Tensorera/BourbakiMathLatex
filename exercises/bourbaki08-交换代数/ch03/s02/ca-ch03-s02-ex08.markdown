@@ -6,4 +6,10 @@
 
 ## 解答
 
+若 $a-b\in A_n$ 与 $x-y\in E_n$，则
+$$
+ax-by=(a-b)x+b(x-y)\in A_nE_0+A_0E_n\subseteq E_n .
+$$
+所需的输入差的邻域 $A_n\times E_n$ 只依赖于输出的零邻域 $E_n$，故关于滤过所定的平移一致结构一致连续。
+
 ---

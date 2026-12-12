@@ -6,4 +6,14 @@
 
 ## 解答
 
+**a)** 取 $\varphi\in\mathcal K(T)$、紧支集 $K$。由 Lusin 性取递增紧片 $K_n\subset K$，其上 $f$ 连续且 $\mu(K\setminus K_n)\to0$。各 $\int_{K_n}\varphi f\,d\mu$ 属于 $F$，因为 $f(K_n)$ 的闭绝对凸包完备有界，可用 §1 命题 8。强绝对连续性对每个等度连续极集给出尾积分的一致小量估计，因此这些向量对原拓扑为有界 Cauchy 列。拟完备性使极限在 $F$，从标量积分可知极限就是 $m(\varphi)$。在固定紧支集的单位球上，取值后有弱有界性，故得到 $F$ 值向量测度。Banach 情形的额外条件藉闭图定理给出 $F'\to L^p$，$z'\mapsto[\langle z',f\rangle]$ 的连续性；其图闭由逐点极限和 $L^p$ 收敛子列。于是 Hölder 估计如习题 14(a) 给出绝对连续性。
+
+**b)** 记 $X=\beta I_0$，$S_s=\{t:f(s,t)=0\}$，并令
+$$
+Q=\bigcup_{C\subset I_0,\ C\text{ 可数}}\overline C^{\,X}.
+$$
+离散子集的闭包在 $X$ 中开闭，故 $Q$ 开。$g(s)$ 的连续延拓是 $\mathbf1_{X\setminus\overline S_s}$。对任一有限正 Radon 测度 $\lambda$，由内正则和有限覆盖，每个紧子集 $L\subset Q$ 包含于某个可数 $C$ 的闭包；再取可数并，得到一个可数 $C_0$ 使 $\lambda(\overline C_0)=\lambda(Q)$。对于每个 $t\in C_0$，$t\notin S_s$ 的 $s$ 至多可数，所以对余可数的 $s$ 有 $C_0\subset S_s$，从而 $\lambda(\overline S_s)=\lambda(Q)$。对正负部分分别应用，得到所有标量化几乎处处等于常数 $\lambda(X\setminus Q)$，故 $g$ 标量可积，且 $g\cdot\mu=c\mu$，其中 $c=\mathbf1_{X\setminus Q}\in F''$。
+
+这里精确公式中的 $X\setminus Q$ 不能换成题面的 $X\setminus I_0$：在可数无穷 $C\subset I_0$ 上任一自由超滤点属于 $\overline C\setminus I_0$，而在该点用 Dirac 测试，上述积分等于零。另一方面，任一包含余可数滤子的超滤点不属于 $Q$，故 $c$ 非零；它在稠密集 $I_0$ 上为零，因而不连续，即 $c\notin F$。$c\mu$ 显然强绝对连续（其各标量密度由测试范数一致控制）。若有强可测的 $h$ 与 $g$ 标量几乎处处相等，则 (a) 使 $c\mu$ 取值于 $F$，特别是 $\int h\,d\mu=c\in F$，矛盾。
+
 ---

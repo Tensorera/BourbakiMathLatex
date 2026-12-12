@@ -8,4 +8,8 @@
 
 ## 解答
 
+**(a)** 对 $a$ 的下段大小归纳。若 $a$ 不可约，不必分解；否则 $a=x\vee y$，其中 $x,y<a$。分别沿归纳分解 $x,y$ 再合并，即得所求。
+
+**(b)** 显然 $x\le y$ 蕴含 $S(x)\subseteq S(y)$。反过来，由 (a) 可写 $x=\bigvee S(x)$，若 $S(x)\subseteq S(y)$ 就有 $x\le y$。所以映射为到其像的偏序同构。由 $q\le x\wedge y\iff q\le x,\ q\le y$，即得 $S(x\wedge y)=S(x)\cap S(y)$。
+
 ---

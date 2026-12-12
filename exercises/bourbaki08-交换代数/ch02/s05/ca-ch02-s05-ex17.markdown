@@ -12,4 +12,15 @@
 
 ## 解答
 
+**(a)** 由有限投射对偶公式，$B=\operatorname{End}_A(P)\simeq P\otimes_A P^*$ 为有限投射模。$P$ 忠实且有限生成，故其支撑为全谱，各局部自由秩均正。因此 $B$ 各局部秩为正平方数，作为平坦模也忠实平坦。每个极大理想处的纤维是正阶全矩阵代数，单中心。由第 14 题，$B$ 是 Azumaya。
+
+**(b)** $P$ 的配对值 $f(x)$（$x\in P,f\in P^*$）生成单位理想，因为任一极大理想处 $P$ 自由正秩，局部配对可取值 $1$。故可选有限组 $(x_i,f_i)$ 使 $\sum_i f_i(x_i)=1$。映射 $B^r\to P$ 将 $(T_i)$ 送到 $\sum_i T_i(x_i)$，有 $B$-线性截面 $x\mapsto(x\otimes f_i)_i$，其中 $x\otimes f_i$ 是算子 $y\mapsto f_i(y)x$。复合恰返回 $x$，所以 $P$ 是有限生成投射左 $B$-模。
+
+**(c)** 两个有限投射模的张量有限投射，且局部秩为两个正秩的积，故忠实。对偶公式 $(P\otimes P')^*\simeq P^*\otimes (P')^*$ 及有限投射的 End 公式表明，自然映射
+$$
+\operatorname{End}_A(P)\otimes_A\operatorname{End}_A(P')
+  \longrightarrow\operatorname{End}_A(P\otimes_A P')
+$$
+是同构；它保乘法可在纯张量上看出。若 $P'$ 秩一，其 End 典范为 $A$（第 9 题），所以 $u\mapsto u\otimes1$ 给 $\operatorname{End}_A(P)\simeq\operatorname{End}_A(P\otimes P')$。
+
 ---

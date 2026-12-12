@@ -6,4 +6,8 @@
 
 ## 解答
 
+对每个极大理想 $\mathfrak m$，令 $s=\gamma(E_{\mathfrak m})$。由习题 22(a) 有 $s\le r$。若 $s=r$，则 $e(E)A_{\mathfrak m}$ 是 $\bigwedge^rE_{\mathfrak m}$ 的零化理想（有限生成模的零化理想与局部化交换），也就是局部模的 $e$ 理想。由习题 22(b)，$(E/\mathfrak aE)_{\mathfrak m}$ 为 $A_{\mathfrak m}/\mathfrak aA_{\mathfrak m}$ 上自由模。若 $s<r$，则 $\bigwedge^r E_{\mathfrak m}=0$，此时 $e(E)A_{\mathfrak m}=A_{\mathfrak m}$，而 $\mathfrak aA_{\mathfrak m}$ 也为单位理想，商模为零。因此 $E/\mathfrak a E$ 在每个局部都平坦，故平坦。
+
+若所有剩余域纤维维数相同为 $s$，则习题 22(a) 表明各局部的 $r$ 都等于 $s$，因此全局 $r=s$。又 $\bigwedge^rE$ 在每个剩余域上有非零纤维，故 $e(E)$ 包含于每个极大理想。取 $\mathfrak a=\operatorname{Jac}(A)$，即得所需结论。
+
 ---

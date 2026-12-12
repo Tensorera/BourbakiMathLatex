@@ -10,4 +10,8 @@
 
 ## 解答
 
+**a)** $x\mapsto\varepsilon_x$ 对每个 $f$ 的坐标是连续函数 $f(x)$，故对积拓扑连续，$K$ 是紧区间的连续像。
+
+**b)** Riemann 和 $\lambda_n=n^{-1}\sum_{j=1}^n\varepsilon_{j/n}$ 在每个坐标趋向 $\lambda(f)$，故 $\lambda$ 在凸包的闭包中。若 $\lambda$ 是有限凸组合 $\sum_i a_i\varepsilon_{x_i}$，取连续函数 $f(t)=\prod_i(t-x_i)^2$；组合在其上取值为零，但 $f$ 非负且在有限集之外严格正，故其积分严格正，矛盾。
+
 ---

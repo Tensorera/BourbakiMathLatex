@@ -24,4 +24,25 @@ $$
 
 ## 解答
 
+**(a)** $\mathfrak g^{[k]}$ 依定义对所有导子稳定，迭代时可用 $E(Dv)=[E,D]v+D(Ev)$ 归纳验证，故这些空间是特征理想。若每个导子在 $\mathfrak g$ 上幂零，由 Engel 定理，所有导子关于同一完整旗严格三角，故任何足够长的导子复合为零，给出 $(1)\Rightarrow(2)$；逆命题由 $D^k(\mathfrak g)\subseteq\mathfrak g^{[k]}$ 得到。若全纯代数幂零，任意导子作为其中元素在理想 $\mathfrak g$ 上的伴随作用幂零，故 $(3)\Rightarrow(1)$。
+
+反过来，若（1）成立，对全纯代数中的元素 $x+D$，其伴随在 $\mathfrak g$ 上是 $\operatorname{ad}x+D$，它是导子，故幂零。在商 $\operatorname{Der}\mathfrak g$ 上，作用是 $[D,-]$，由于 $D$ 是幂零算子、其左乘与右乘可交换并且幂零，此交换子算子也幂零。因此整个伴随作用幂零，由 Engel 定理得（3）。$\mathfrak g$ 本身作为其子代数幂零。
+
+**(b)** 扫描原文中 $[x_1,x_7]=x_8$。题面所写的 $x_6$ 会使三元组 $x_1,x_2,x_5$ 的 Jacobi 和含 $x_6$ 分量，故必须改用原文值。改正后，在两两不同的基向量中，只有指标组 $(1,2,3),(1,2,4),(1,2,5),(1,3,4)$ 可能给出有非零项的 Jacobi 和。按循环形式 $[x_i,[x_j,x_k]]+\cdots$ 分别为 $x_6-x_6$、$x_8-x_7+(x_7-x_8)$、$x_8-2x_8+x_8$、$-x_8+x_8$，全为零。
+
+从表中逐个取括号，得各阶 $2,3,4,5,6,7$ 的下中心项分别为 $\langle x_3,\ldots,x_8\rangle,\langle x_4,\ldots,x_8\rangle,\langle x_5,\ldots,x_8\rangle,\langle x_6,x_7,x_8\rangle,Kx_8,0$，并有 $[\mathcal C^2,\mathcal C^2]=\langle x_7,x_8\rangle$，后者由 $-x_7+x_8,-x_8$ 张成。若元素的 $x_1$ 系数非零，其与 $x_3$ 的括号有非零 $x_4$ 系数，故不在传送子中；其余基向量与 $\mathcal C^2$ 的括号均在 $\mathcal C^4$，所以传送子为 $\langle x_2,\ldots,x_8\rangle$。下中心项、传送子及其余所列括号空间都是特征理想，给出完整旗，故 $Dx_i=\sum_{j\ge i}u_{ij}x_j$。
+
+令 $d_i=u_{ii}$。比较非零表项的首坐标，在依次使用 $[x_1,x_2]$、$[x_1,x_3]$、$[x_1,x_4]$、$[x_1,x_5]$、$[x_2,x_3]$、$[x_2,x_5]$ 时得到
+$$
+d_3=d_1+d_2,\quad d_4=d_1+d_3,\quad d_5=d_1+d_4=d_2+d_3,\quad
+d_6=d_1+d_5,\quad d_7=d_2+d_5.
+$$
+故 $d_i=i d_1$ 对 $2\le i\le7$ 成立。再比较 $(x_1,x_2)$ 的 $x_4$ 项、$(x_1,x_3)$ 的 $x_5$ 项、$(x_1,x_4)$ 与 $(x_2,x_3)$ 的 $x_6$ 项，得到 $u_{34}=u_{23},\ u_{45}=u_{12}+u_{34},\ u_{56}=u_{12}+u_{45}=u_{34}$。因此 $2u_{12}=0$；又 $(x_1,x_5)$ 的 $x_7$ 项给 $u_{67}=u_{12}$。在特征非二时这两项为零，于是由 $(x_1,x_6)$、$(x_1,x_7)$ 得
+$$
+d_8=d_1+d_6+2u_{12}+u_{67}=7d_1,\qquad d_8=d_1+d_7=8d_1.
+$$
+故所有 $d_i=0$，所有导子严格三角，从而幂零。
+
+**(c)** 若 $\mathfrak g=\mathcal D\mathfrak h$，对任意 $z\in\mathfrak h$，其伴随限制于 $\mathfrak g$ 是导子，故幂零；在 $\mathfrak h/\mathfrak g$ 上为零。因此 $\operatorname{ad}_{\mathfrak h}z$ 幂零，Engel 定理给出 $\mathfrak h$ 幂零。由于 $\mathcal D\mathfrak h=\mathfrak g$ 不交换，由第 7 题（c）取 $i=1$ 得 $\dim(\mathfrak g/\mathcal D\mathfrak g)\ge3$，但表给出该维数为 $2$，矛盾。
+
 ---

@@ -16,4 +16,16 @@
 
 ## 解答
 
+称与每个非零左理想相交非零的左理想为本质左理想。对 $a\ne0$，与 $Aa$ 相交非零正是存在题给 $b$，所以逐元素判准等价。若 $L$ 是极小非零左理想，与其相交非零即包含 $L$，故每个本质左理想包含左基座。左 Artin 环的每个非零左理想包含极小非零左理想，故反过来也成立。
+
+**(a)** 包含本质左理想的左理想仍本质。若 $I,J$ 本质，任一非零左理想先与 $I$ 相交成非零左理想，再与 $J$ 相交，证明 $I\cap J$ 本质。对 $(I:a)=\{x:xa\in I\}$，若非零左理想 $L$ 满足 $La=0$，则 $L\subseteq(I:a)$；否则取 $x\in L$ 使 $xa\ne0$，再取 $y$ 使 $0\ne yxa\in I$，则 $yx$ 给出所需非零交。因此 $\mathcal F$ 拓扑化。题给 $\mathfrak a=t_{\mathcal F}(A_s)$，由练习 17(b) 是双边理想。若非零幂等元 $e$ 属于其中，则某个本质左理想湮灭 $e$，但它必与 $Ae$ 有非零交，而 $Ae$ 的元素满足 $xe=x$，矛盾。
+
+若 $A$ 左 Noether，对 $a\in\mathfrak a$，$\operatorname{Ann}_l(a^n)$ 的升链稳定，取 $n$ 使 $\operatorname{Ann}_l(a^n)=\operatorname{Ann}_l(a^{n+1})$。若 $a^n\ne0$，本质左理想 $\operatorname{Ann}_l(a)$ 与 $Aa^n$ 有非零交，取 $0\ne xa^n$ 在其中，则 $x a^{n+1}=0$ 迫使 $x a^n=0$，矛盾。于是每个 $a$ 幂零，再用左 Noether 环中的 Levitzki 定理（题引《代数》习题）得 $\mathfrak a$ 幂零。
+
+在题给的例子中，记 $y,x_i$ 为各类。由于关系是单项式关系，每个元素唯一写成 $f(y)+\sum_{i\ge2}x_i f_i(x_i,y)$（有限和，且每个 $f_i$ 的 $y$ 次数 $<i-1$）。若 $f\ne0$，置 $r=\operatorname{ord}_y f$，取足够大的 $i$，避开和中的指标且 $i-2\ge r$。将原元素乘 $x_i y^{i-2-r}$，所得非零元被 $y$ 湮灭：只有 $f$ 的最低次项保留，其他指标的项积为零。若 $f=0$，选非零的第 $i$ 项，令 $r=\operatorname{ord}_y f_i$，再乘以 $x_i y^{i-2-r}$，同样得到非零且被 $y$ 湮灭的元。于是由逐元素判准，$y$ 的零化子本质，$y\in\mathfrak a$。但在 $A/(x_i:i\ge1)=K[Y]$ 中它仍为 $Y$，故不幂零。
+
+**(b)** 由 Zorn 引理取与 $\mathfrak m$ 交为零的极大左理想 $\mathfrak n$（链并仍交零）。如果 $\mathfrak m+\mathfrak n$ 不是本质的，取非零左理想 $L$ 与它交为零。则 $\mathfrak n+L$ 真包含 $\mathfrak n$，而与 $\mathfrak m$ 仍交为零：若 $m=n+\ell$，则 $\ell=m-n$ 同时属于 $L$ 与 $\mathfrak m+\mathfrak n$，所以为零，随后 $m=0$。这违背极大性。
+
+**(c)** 若 $\mathfrak l\in\mathcal F\mathcal F$，选 $\mathfrak n\in\mathcal F$ 使 $\mathfrak n/\mathfrak l$ 可忽略。对任一非零左理想 $\mathfrak m$，取 $0\ne x\in\mathfrak m\cap\mathfrak n$。有某个 $\mathfrak r\in\mathcal F$ 满足 $\mathfrak r x\subseteq\mathfrak l\cap\mathfrak m$，且 $\mathfrak r x\ne0$，否则 $x\in\mathfrak a=0$。故 $\mathfrak l$ 本质，得到 $\mathcal F\mathcal F\subseteq\mathcal F$，反向显然。
+
 ---

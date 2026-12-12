@@ -18,4 +18,10 @@ $$
 
 ## 解答
 
+取有限表示 $A^m\to A^n\to E\to0$，对 $F$ 取 $\operatorname{Hom}_A(-,F)$，得到右 $B$ 模正合列
+$$
+0\to\operatorname{Hom}_A(E,F)\to F^n\to F^m .
+$$
+因 $G$ 内射，再取 $\operatorname{Hom}_B(-,G)$ 后得以 $\operatorname{Hom}_B(\operatorname{Hom}_A(E,F),G)$ 为余核的右正合列。另一方面，与 $\operatorname{Hom}_B(F,G)$ 张量原有限表示，得以题给 $\sigma$ 的定义域为余核的列。在 $A^m,A^n$ 两个有限自由项上，$\sigma$ 是把双边都写为相应有限个 $\operatorname{Hom}_B(F,G)$ 的自然同构，由有限基逐坐标验证。自然性给出余核同构，正是 $\sigma$。
+
 ---

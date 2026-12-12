@@ -4,4 +4,9 @@
 
 ## 解答
 
+$0\le Q(x)\le(\sup_i\lambda_i)H(x)$，所以 $Q$ 是连续正二次型。对 $\ell^2(I)$ 的坐标标准正交基 $(e_i)_{i\in I}$，$Q(e_i)=\lambda_i$。习题 2 a) 的迹与基求和等式于是给
+\[
+\operatorname{Tr}(Q/H)=\sum_{i\in I}Q(e_i)=\sum_{i\in I}\lambda_i .
+\]
+
 ---

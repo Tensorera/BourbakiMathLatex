@@ -18,4 +18,8 @@ $$
 
 ## 解答
 
+若 \(w=w_J\)，它把子系统的简单根 \(J\) 置换为 \(-J\)；对 \(\alpha\in B\setminus J\)，\(W_J\) 的作用不改动 \(J\) 之外的简单根坐标，故 \(w_J\alpha\) 仍为正。这给必要性。
+
+反之，设 \(w(B)\subset R_+\cup(-B)\)，令 \(J_1=\{\alpha\in B:w\alpha\in-B\}\)，\(J=-w(J_1)\)。若 \(\alpha\in J_1\)，则 \(w_Jw\alpha\in J\)。若 \(\alpha\notin J_1\)，则 \(w\alpha\) 为正；若 \(w_Jw\alpha\) 为负，它的 \(J\) 外坐标本来就必须为零（因为不被 \(W_J\) 改变），故 \(w\alpha\in\operatorname{span}J\)。于是 \(\alpha\in\operatorname{span}J_1\)，与简单根独立性矛盾。故 \(w_Jw\) 将全部简单根送为正，从而保持正系统，只能是 \(1\)。因 \(w_J^2=1\)，即 \(w=w_J\)。
+
 ---

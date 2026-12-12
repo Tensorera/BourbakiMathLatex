@@ -4,4 +4,14 @@
 
 ## 解答
 
+令 $T=b/M+\varepsilon$，并取连续正函数
+$$
+g(x)=M+\frac{\pi^2}{4M\varepsilon^2}(x-b)_+^2 .
+$$
+对 $t\le b/M$ 取 $u(t)=Mt$；对 $b/M<t<T$ 取
+$$
+u(t)=b+\frac{2M\varepsilon}{\pi}\tan\!\left(\frac{\pi(t-b/M)}{2\varepsilon}\right).
+$$
+在连接点两个导数均为 $M$。右段求导给出 $u'=M\sec^2(\pi(t-b/M)/(2\varepsilon))=g(u)$。所以 $u$ 在题给区间上为严格积分，$g$ 在 $[-b,b]$ 上恒等于 $M$，且 $u(t)\to+\infty$ 当 $t\uparrow T$。题面中极限点的自变量应为 $t$。
+
 ---

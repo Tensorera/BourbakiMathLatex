@@ -6,4 +6,14 @@
 
 ## 解答
 
+**(a)** 对 $x\ge0$ 定义
+$S_a(x)=\sup\{L(z):0\le z\le x,\ z\perp a\}$。
+它取值在 $[0,L(x)]$。此函数加性：若 $z\le x+y$ 且 $z\perp a$，格的分解引理给 $z=z_1+z_2$，$0\le z_1\le x$、$0\le z_2\le y$，两项因受 $z$ 支配仍与 $a$ 奇异；反向可直接合并两边任意允许的项。故它延拓为正线性形式。置 $L_a=L-S_a$，即得题给下确界公式。若 $0\le x\le a$，这样的 $z$ 只能为零，故 $L_a(x)=L(x)$；若 $x\perp a$ 可取 $z=x$，故 $L_a(x)=0$。任一允许的 $M$ 对每个允许的 $z$ 都满足 $M(x)=M(x-z)\le L(x-z)$，所以 $M\le L_a$。正比例不改变奇异条件，故 $L_{\lambda a}=L_a$。
+
+若 $a\perp b$，对 $z,w\le x$ 正且分别与 $a,b$ 奇异，$z\wedge w$ 与 $a+b$ 奇异，且 $z\vee w\le x$。故
+$L(z)+L(w)=L(z\wedge w)+L(z\vee w)\le S_{a+b}(x)+L(x)$。
+取两边的上确界并移项得 $L_{a+b}\le L_a+L_b$。若 $E$ Dedekind 完备，$S_a(x)=L(P_{B_a^\perp}x)$，因为这个投影正好是 $[0,x]$ 中与 $a$ 奇异的最大元。因此 $L_a=L\circ P_{B_a}$，而奇异两带的投影之和就是其并带的投影，得等号。
+
+**(b)** 取 $a(t)=(1/2-t)^+$、$b(t)=(t-1/2)^+$。任一连续非负 $z\perp a$ 在左半区间为零，故也在 $1/2$ 为零；$z\perp b$ 同理。于是 $S_a=S_b=S_{a+b}=0$，故 $L_a=L_b=L_{a+b}=L$。在常数 $1$ 上比较可见 $L_{a+b}<L_a+L_b$。
+
 ---

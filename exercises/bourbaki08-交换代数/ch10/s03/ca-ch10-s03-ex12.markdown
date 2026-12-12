@@ -10,4 +10,8 @@
 
 ## 解答
 
+**a)** 若 $\operatorname{prof}N=0$，取分解末项次数 $d=\operatorname{pd}M$。其秩非零且微分的系数在极大理想中，故 $N$ 的非零 socle 在该末项张量中给非零同调，得 $q=d$。若 $\operatorname{prof}N>0$，取 $N$-正则元 $x\in\mathfrak m$。Tor 长列给 $\operatorname{Tor}_{q+1}(M,N/xN)\simeq 0:_{\operatorname{Tor}_q(M,N)}x$，高次为零。右端有原来非零的 socle，故深度零。归纳给 $\operatorname{prof}(N/xN)+q+1=d$，即所求。
+
+**b)** 各 Tor 的支撑都在 $\operatorname{Supp}M\cap\operatorname{Supp}N=\operatorname{Supp}(M\otimes N)$ 内，故非零者均有有限长度，最高项深度为零。由 a) 和 $\operatorname{pd}M=\operatorname{prof}A-\operatorname{prof}M$，得到所求最高次数。张量在局部非零，所以该次数非负，给最后不等式。
+
 ---

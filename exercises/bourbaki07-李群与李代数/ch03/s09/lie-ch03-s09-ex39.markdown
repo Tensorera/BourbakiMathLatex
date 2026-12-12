@@ -12,4 +12,10 @@
 
 ## 解答
 
+**(a)** 记 $B=\overline H$、$\mathfrak h=L(H)$。保持 $\mathfrak h$ 的矩阵在 $\operatorname{GL}(L(G))$ 中构成闭子群，故密度给出 $\operatorname{Ad}(B)$ 也保持 $\mathfrak h$，从而限制定义连续同态 $u:B\to\operatorname{Aut}(\mathfrak h)$。因 $H$ 具有性质 (F)，$u(H)=\operatorname{Ad}_H(H)$ 闭。由密度，$u(B)\subseteq\overline{u(H)}=u(H)$，反向包含显然。
+
+**(b)** $u$ 的核恰是 $B$ 中中央化 $H$ 的子群，因为 $H$ 由 $\exp\mathfrak h$ 生成。由密度，此中央化子就是 $C=Z(B)$。从 $u(B)=u(H)$ 得 $B=CH$。另有 $Z(H)=H\cap C$，仍由密度可知。为证它稠于 $C$，取 $x\in C$ 及 $x_n\in H$ 收敛到 $x$。则 $u(x_n)\to1$。映射 $u|_H$ 从带固有李群结构的 $H$ 到闭李子群 $u(H)$ 是满射李群态射，因而是次浸入；可在单位处取局部截面。于是对充分大的 $n$，可选 $y_n\in H$ 使 $y_n\to1$ 且 $u(y_n)=u(x_n)$。则 $y_n^{-1}x_n\in Z(H)$ 且趋于 $x$，故 $C=\overline{Z(H)}$。
+
+**(c)** 若 $H$ 闭，其中心也闭。反过来，若 $Z(H)$ 在 $G$ 中闭，则 (b) 给 $C=Z(H)\subseteq H$，再由 $B=CH$ 得 $B=H$。
+
 ---

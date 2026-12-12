@@ -16,4 +16,8 @@ $$
 
 ## 解答
 
+a) 以 \(T(v)=\langle v,y^*\rangle x\) 记秩一算子，则 \(T^2=\langle x,y^*\rangle T\)。当配对为 \(2\) 时，\((1-T)^2=1-2T+T^2=1\)，且 \((1-T)x=(1-2)x=-x\)。
+
+b) 有唯一分解 \(v=\langle v,y^*\rangle x+(v-\langle v,y^*\rangle x)\)，后项属于 \(H=\ker y^*\)。唯一性来自 \(\langle x,y^*\rangle=1\)，它也保证 \(a x=0\Rightarrow a=0\)，故 \(Kx\) 以 \(x\) 为自由基。算子 \(s=1-2T\) 在 \(H\) 恒等，在 \(Kx\) 为负恒等。若 \(2=0\) 于 \(K\)，则它等于恒等，因此按 a) 的定义不称为伪反射，所给作用公式仍成立。
+
 ---

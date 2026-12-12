@@ -10,4 +10,12 @@
 
 ## 解答
 
+**a)** 取 $J$ 中的 $N$-正则序列 $x,y$。乘 $x$ 在 $H=\operatorname{Hom}(M,N)$ 上单射，而且 $H/xH$ 嵌入 $\operatorname{Hom}(M,N/xN)$。该目标上 $y$ 单射，故 $x,y$ 为 $H$-正则序列。
+
+**b)** 写 $E=\operatorname{Ext}^1(M,N)$，由 $x$ 的短正合列得到
+$$
+0\to H/xH\to \operatorname{Hom}(M,N/xN)\to (0:_E x)\to0.
+$$
+第一项相对 $J$ 深度至少二，由假设及正则元公式。第二项上 $y$ 单射，故其相对深度至少一。对此列用 $\operatorname{Hom}(A/J,-)$ 的长正合列，得 $(0:_E x)$ 中没有非零被 $J$ 杀掉的元素。$x\in J$，所以 $E$ 中也没有，结论成立。
+
 ---

@@ -16,4 +16,12 @@ $$
 
 ## 解答
 
+若右边无穷，不等式直接成立。否则给定 $\epsilon>0$，由上积分定义取下半连续非负上界 $h\ge f,\ k\ge g$，满足 $\mu^*(h)\le\mu^*(f)+\epsilon,\ \mu^*(k)\le\mu^*(g)+\epsilon$。$\max(h,k)$、$\min(h,k)$ 仍下半连续，且分别控制 $\max(f,g)$、$\min(f,g)$。由下半连续函数上的上积分可加性，
+\[
+\mu^*(\max(f,g))+\mu^*(\min(f,g))
+\le\mu^*(\max(h,k)+\min(h,k))
+=\mu^*(h)+\mu^*(k).
+\]
+这里用到 $\max(h,k)+\min(h,k)=h+k$。令 $\epsilon\downarrow0$ 即得第一式。取 $f=\mathbf 1_A,g=\mathbf 1_B$，其最大、最小分别是并集、交集的指示函数，得到第二式。
+
 ---

@@ -24,4 +24,14 @@ $$
 
 ## 解答
 
+在 $\mathfrak p$ 处局部化不改变 $f$ 的非零性或 $\mathfrak P$ 的高度，且相关素理想局部化的公式允许从 $A_{\mathfrak p}$ 的结论回到 $A$。故设 $\mathfrak p$ 为极大理想。
+
+**a)–b)** 整闭包 $\overline A$ 由习题 10 是 Krull 环，故高度 $1$ 素理想 $\mathfrak P$ 为除子理想。再用习题 12 f) 的 Noether 情形，知 $\mathfrak p$ 也是除子理想。
+
+**c)** 由于 $f\in\mathfrak p$，$A:\mathfrak p$ 是 $f^{-1}A$ 的子模，故有限生成，并包含 $A$。由双冒号公式得到 $\mathfrak p=\bigcap_i(A\cap a_i^{-1}A)$。每个交因子都包含极大理想 $\mathfrak p$，因而或等于 $\mathfrak p$，或等于 $A$；必有一个因子等于 $\mathfrak p$。
+
+**d)** 取该 $a_i=h/g$，$h,g\in A$、$g\ne0$。理想 $\mathfrak p$ 正是 $h$ 在 $A/gA$ 中的类的零化子，而且该类不为零，故为相关素理想。
+
+**e)** 也可直接以同一 $a_i$ 处理 $f$：因 $f\in\mathfrak p$，$fa_i\in A$，但 $fa_i\notin fA$，因为 $a_i\notin A$。该类在 $A/fA$ 中的零化子仍为 $A\cap a_i^{-1}A=\mathfrak p$。
+
 ---

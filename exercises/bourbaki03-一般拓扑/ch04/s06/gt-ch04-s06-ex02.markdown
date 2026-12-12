@@ -4,4 +4,6 @@
 
 ## 解答
 
+Hamel 基坐标的加法按坐标进行，故 $f$ 是 $\mathbf Q$-线性的。每个 $b\in B$ 都是 $f(\varphi^{-1}(b))$，所以 $f$ 满射。题面所说的稠密集是纤维 $f^{-1}(z)$。任选 $\xi\in B\setminus C$，则 $\mathbf Q\xi\subseteq\ker f$，而 $\xi\ne0$，故该子群稠密。每个纤维都是 $\ker f$ 的一个陪集，因而也稠密。于是每个非退化区间上 $f$ 都取所有实数值。
+
 ---

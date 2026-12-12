@@ -4,4 +4,6 @@
 
 ## 解答
 
+令 $g_n=\inf_{k\ge n}f_k$，则 $g_n\uparrow\liminf_k f_k$。由于对 $k\ge n$ 有 $g_n\le f_k$，单调性给出 $p(g_n)\le\inf_{k\ge n}p(f_k)$。由定义 1(d) 取极限，得到所求 Fatou 不等式。
+
 ---

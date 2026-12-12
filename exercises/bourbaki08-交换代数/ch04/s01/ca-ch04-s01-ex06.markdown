@@ -10,4 +10,8 @@
 
 ## 解答
 
+**(a)** 若 $E_\mathfrak p\ne0$，选 $x$ 使 $x/1\ne0$，故 $\operatorname{Ann}(x)\subseteq\mathfrak p$。置 $F=\mathfrak p x$。$ax\in F$ 等价于 $ax=bx$ 对某个 $b\in\mathfrak p$，从而等价于 $a\in\mathfrak p$。所以 $x+F$ 的零化子恰为 $\mathfrak p$。反过来，若商中有这样的元素，其生成的 $A/\mathfrak p$ 在 $\mathfrak p$ 处非零，故商、继而 $E$ 在该处都非零。
+
+**(b)** 按 (a) 有 $F\subseteq F+Ax\subseteq E$，中间商为 $A/\mathfrak p$。Noether 条件给 $F$ 及 $E/(F+Ax)$ 有限生成，对二者用第 4 目定理 1 取素滤过，再把它们接到这一个中间商两侧，即为所求。
+
 ---

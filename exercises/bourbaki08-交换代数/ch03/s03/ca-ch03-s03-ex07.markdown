@@ -6,4 +6,10 @@
 
 ## 解答
 
+乘积幂理想的模邻域给出线性拓扑，且对固定 $x\in E$，$a\in\mathfrak a$ 时 $ax\in\mathfrak a E$，故标量作用连续。若 $x\ne0$，选极大理想 $\mathfrak m$ 包含 $\operatorname{Ann}(x)$，则 $x/1\ne0$ 在 $E_{\mathfrak m}$ 中。Krull 交定理在那里排除 $x/1$ 属于所有 $\mathfrak m^nE_{\mathfrak m}$，故某个 $\mathfrak m^n E$ 排除 $x$，证明分离。任意子模的商仍有限生成，且其商拓扑由同样的 $\mathfrak a$ 生成，故商分离，即子模闭。
+
+每个基子模 $\mathfrak a E$ 的商有限长度，因为 $A/\mathfrak a$ 由 §2 第 24 题为 Artin。反向，若 $E/F$ 有限长度，则其各合成因子由各自的极大理想消去，乘积这些极大理想即消去全商，从而 $F$ 包含某个基邻域。这给出所称开基。
+
+对 $M\subseteq E$，它也是有限生成。若 $E/U$ 有限长度，则 $M/(M\cap U)$ 有限长度，故诱导拓扑比 $\mathcal T_m(M)$ 粗。若 $V\subset M$ 且 $M/V$ 有限长度，则 $E/V$ 是上述的分离线性模，$M/V$ 的诱导拓扑因 Artin 性离散（§2 第 14 题 (c)）。故存在 $E/V$ 的开邻域与它只交于零，拉回 $E$ 即给诱导于 $M$ 的开邻域 $V$，从而两拓扑相同。
+
 ---

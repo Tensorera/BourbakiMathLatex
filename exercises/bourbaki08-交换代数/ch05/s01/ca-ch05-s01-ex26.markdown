@@ -12,4 +12,18 @@
 
 ## 解答
 
+**(a)** 设 $x=b/a\in\operatorname{Frac}A$ 整于（相应地，几乎整于）$A$，其中 $a\ne0$。这一条件也成立于每个 $A_{p_t}$，故由其整闭性（相应地，完全整闭性），$x\in A_{p_t}$。于是 $b\in AaA_{p_t}\cap A=q_t$ 对每个 $t$ 成立，因而 $b\in Aa$，即 $x\in A$。
+
+**(b)** 令 $I=Aa$。设 $q$ 是包含 $I$ 的 $p$-准素理想（特别是 $I$ 的相应准素分量），其中 $p\ne m$。选 $t\in m\setminus p$。对 $x\in I:m$，有 $tx\in I\subset q$，而 $t\notin p=\sqrt q$，故由准素性得 $x\in q$。这是关于 $I$ 的准素分量所需的包含关系。
+
+再设 $A$ 是整环，$p$ 在 $I$ 之上极小，且 $m$ 为浸入素理想，故 $p\subsetneq m$，$a\ne0$。选取 $t\in m\setminus p$ 并在 $p$ 处局部化，便有 $(I:m)A_p=IA_p$：一边由 $I\subseteq I:m$，另一边由 $t(I:m)\subset I$ 及 $t$ 可逆。如果 $p(I:m)=I$，局部化便得 $pA_p\cdot aA_p=aA_p$。在整环中消去 $a$ 给出 $pA_p=A_p$，矛盾。
+
+**(c)** 直接在 $A$ 中构造几乎整元。令 $I=Aa$，并取其强准素的既约分解。弱伴随素理想是这些分量的根。若 $m$ 是一个浸入的根，则存在 $b\notin I$ 使 $mb\subset I$：取 $x$ 属于其他分量的交而不属于 $m$ 分量，令 $k$ 是满足 $m^kx\subset I$ 的最小正整数（强准素性保证存在），再从 $m^{k-1}x$ 取 $b\notin I$。选取 $I$ 之上的极小素理想 $p\subsetneq m$。于是 $pb\subset I$，且 $b/a\in A_p$，因为可取 $m\setminus p$ 的一个元素清分母。故
+$$
+(b/a)p\subset A\cap pA_p=p .
+$$
+由此 $(b/a)^n p\subseteq p$ 对所有 $n$ 成立，尤其固定非零 $a\in p$ 可使 $a(b/a)^n\in A$。但 $b/a\notin A$，故 $A$ 非完全整闭。这个论证没有要求完全整闭性在任意局部化下保持。
+
+**(d)** 若 $A$ 为 Noether 整闭整环，则它完全整闭，故由 (c) 主理想无浸入伴随素理想；各局部化也整闭。反过来据假设，任一非零主理想的既约准素分解只有极小伴随素理想，且每个分量等于在该素理想处的扩张收缩（其他分量局部化后成为全环）。于是满足 (a) 的条件，从而 $A$ 整闭。
+
 ---

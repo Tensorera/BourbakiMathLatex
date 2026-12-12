@@ -82,4 +82,12 @@ $$
 
 ## 解答
 
+**a)** 由 $\lambda^B$ 的定义，先用 $E_B^{-1}$ 把输入送到 $U(B)$，再用 $\mu^B$ 并施两层 $E$。外层的对数导数 $L$ 在 $E$ 下等于外层鬼映射。其第 $n$ 分量由习题 41 正是 $F_n:U(B)\to U(B)$，内层再用 $E_B$ 便是习题 47 所定义的 $F_n$，得所求。
+
+**b)** $L$ 把普通乘积变为逐分量和，故 $\psi_n$ 可加；一次系数是 $a$。若 $A$ 为 $\lambda$-环，$\lambda:A\to\Lambda(A)$ 为保单位的单射环同态，且 $\Lambda(\lambda)\lambda=\lambda^A\lambda$。用外层 $L_n$ 得 $\lambda\psi_n=F_n\lambda$，所以 $\psi_n$ 保环运算，并由 $F_nF_m=F_{nm}$ 及单射得所需复合。模 $p$ 的式也可直接由 $L=\Phi E^{-1}$ 与习题 29 的 $n=1$ 同余得到：$\psi_p(a)\equiv\psi_1(a)^p=a^p$。
+
+**c)** 必要性已证。反之，$A$ 无整数挠，所以 $L$ 单射（零对数导数强制所有正次系数为零）。$(i),(ii)$ 连同已知加法性和 $\psi_1=\operatorname{Id}$ 说明 $\Psi$ 是环同态。因 $L$ 为单射环同态，$\lambda$ 就保环运算。$\Lambda(A)$ 也无加法整数挠（经 $L$ 嵌入 $A^J$），故外层同样可用 $L$ 检验等式。把 $\Lambda(\lambda)\lambda=\lambda^A\lambda$ 分别作外层和内层的 $L$，其在 $(n,m)$ 上恰为 $\psi_m\psi_n=\psi_{nm}$，其中用 $LF_n=f_nL$。由 (iii) 及单位指标情形，所有等式成立；两次单射传回，故 $A$ 是 $\lambda$-环。
+
+**d)** 若 $\lambda(a)=1+aT$，对数导数的第 $n$ 鬼分量是 $a^n$；加法性给有限和的说法。从题首的系数关系逐次解出 $\psi_n$，其首项系数是 $(-1)^n$，所以每一项是前 $n$ 个 $\lambda_i$ 的唯一整多项式。在 $\prod_i(1+X_iT)$ 上用对数导数，该整多项式等于幂和，按 Newton 公式和初等对称式代数独立性，它恰为 $v_n$。对任意 $a$ 代入 $\lambda_i(a)$ 即得结论。
+
 ---

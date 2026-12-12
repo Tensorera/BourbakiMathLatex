@@ -6,4 +6,6 @@
 
 ## 解答
 
+若 $0\ne\mathfrak m\ne A$，任取 $\mathfrak m$ 的非零元，它在分式域中可逆，故 $\mathfrak m^nK=K$ 对每个 $n$ 成立。$K$ 上所得拓扑为最粗拓扑，非 Hausdorff；它在 $A$ 上也只诱导最粗拓扑，而 $A$ 的 $\mathfrak m$-进拓扑有真开邻域 $\mathfrak m$。原题还需 $\mathfrak m\ne0$，否则两边的零理想进拓扑均离散。
+
 ---

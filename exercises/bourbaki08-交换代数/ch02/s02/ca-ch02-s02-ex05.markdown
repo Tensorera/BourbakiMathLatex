@@ -6,4 +6,6 @@
 
 ## 解答
 
+取 $P_n=2^n\mathbb Z$（$n\ge1$）。其交为零，所以 $S^{-1}(\bigcap_n P_n)=0$。但是每个 $S^{-1}P_n=\mathbb Q$，故右边的交为 $\mathbb Q$。
+
 ---

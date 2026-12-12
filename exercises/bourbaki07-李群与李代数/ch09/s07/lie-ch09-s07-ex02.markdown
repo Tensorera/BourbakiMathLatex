@@ -20,4 +20,19 @@ $d$ ) 证明同态 $u:\mathbf{Z}[\mathrm{X}_1,\dots ,\mathrm{X}_l]\to \mathrm{R}
 
 ## 解答
 
+**a)** 标准环面是 $l$ 个相互独立的实旋转平面，所以 $X(T)=\bigoplus_i\mathbf Z\varepsilon_i$。$B_l$ 的 $\varpi_i=\varepsilon_1+\cdots+\varepsilon_i$ 对 $i<l$，且 $2\varpi_l=\varepsilon_1+\cdots+\varepsilon_l$，是另一组整基。
+
+**b)** 每个变量的反演固定环为 $\mathbf Z[z_i+z_i^{-1}]$，因为 $z_i^m+z_i^{-m}$ 用二阶递推写成 $\eta_i$ 的整多项式。在各变量依次取反演不变量，再取置换不变量，得到所求。
+
+**c)** 对 $r\le l$，外幂拥有最高权 $\varepsilon_1+\cdots+\varepsilon_r$，Weyl 维数为 $\binom{2l+1}r$。第 VIII 章 §13 习题 6 的望远镜乘积也适用 $r=l$，最后的最高权为 $2\varpi_l$。故相应单模即全外幂。其余外幂由行列式平凡和自对偶识别到低次数。
+
+置
+$$
+F_r=\sum_{k=0}^{\lfloor r/2\rfloor}\binom{l-r+2k}{k}s_{r-2k}(\eta),
+\quad F_{-1}=0.
+$$
+由 $\prod_i(1+\eta_i t+t^2)$ 的 $t^r$ 系数得到这个式子：先挑 $r-2k$ 个线性项，再从剩余位置挑 $k$ 个二次项。奇维标准模另有一个零权，故其生成函数还须乘 $(1+t)$，实际角色为 $F_r+F_{r-1}$。题给式只含前者，例如 $r=1$ 时少了常数 $1$。
+
+**d)** 对 $r\le l$，$F_r+F_{r-1}$ 等于 $s_r$ 加上 $s_0,\ldots,s_{r-1}$ 的整线性组合，故这组角色与 $s_1,\dots,s_l$ 通过整三角换元互生成且代数独立。对照 b) 与角色同构即证。
+
 ---

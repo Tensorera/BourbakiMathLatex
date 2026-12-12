@@ -28,4 +28,18 @@ $$
 
 ## 解答
 
+**(a)** 记 $g_i=\widetilde f_i$、$b_i=\int_X f_i=\int_F g_i$。$F$ 的测度正，因为其可数平移覆盖且 $\mu\ne0$。对 $n\ge2$，Cauchy–Schwarz 给
+\[
+\int_F\left(\sum_i g_i\right)^2\ge \frac{(\sum_i b_i)^2}{\mu(F)}.
+\]
+同时 $\int_F g_i^2\le c_i b_i$。如果某 $c_i b_i=+\infty$，题给下界为 $-\infty$，无内容；若 $b_i=0$ 则该项可直接去掉（$g_i=0$ 几乎处处）。其余情形，展开平方减去各对角项，再除以有序对数 $n(n-1)$，即至少有一对达到题给下界。若交叉项本身无穷，结论当然也成立。
+
+对填充集取 $f_i=1_{A_i}$。每个 $g_i\le1$，因为同一点的两个不同变换若都落在同一个填充集中，会违反填充性质。故 $\sum_i b_i>\mu(F)$ 时得到某 $m_{ij}>0$。展开两个可数和，由 Tonelli 有某 $s,t\in G$ 使 $F\cap s^{-1}A_i\cap t^{-1}A_j$ 具有正测度。用 $t$ 平移，得到 $\mu((ts^{-1})A_i\cap A_j)>0$，即题意的某群平移与 $A_j$ 正相交。
+
+**(b)** 将右陪集写为 $G_0s_i$，则所有 $G_0$ 平移 $s_iF$ 正好把所有 $G$ 平移 $F$ 各列出一次。后者两两不交且覆盖全空间。故 $F_0=\bigcup_i s_iF$ 的 $G_0$ 平移也两两不交且覆盖。它可积且 $\mu(F_0)=h\mu(F)$。
+
+**(c)** 映射 $\mathbf Z^n\to(\mathbf Z/p\mathbf Z)^m$，$z\mapsto(u_i(z)\bmod p)_i$ 的核 $G_0$ 的指数等于其像大小，故 $\le p^m$。又核含 $p\mathbf Z^n$，所以是满秩格。由 (b) 应用于 $\mathbf Z^n$ 的单位方块，$G_0$ 的协体积就是指数。因 $rA$ 的体积为 $r^n\mu(A)\ge2^n p^m$，Minkowski 定理给 $rA\cap G_0$ 的非零点，即满足所有同余式。（尺度为零时集合为单点，体积条件不成立。）
+
+特别地 $n=2,m=1$、$A=[-1,1]^2$，取 $r=\sqrt p$，便存在不全为零的整数 $x_1,x_2$，各绝对值 $\le\sqrt p$，且 $c_{11}x_1+c_{12}x_2\equiv0\pmod p$，即相应的 Thue 定理。
+
 ---

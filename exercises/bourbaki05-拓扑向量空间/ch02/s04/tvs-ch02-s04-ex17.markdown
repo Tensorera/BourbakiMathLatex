@@ -12,4 +12,16 @@
 
 ## 解答
 
+**a)** 在环境局部凸空间取对称凸零邻域 $U$，再与子群相交。若 $nx=\sum_i x_i$ 且各 $x_i\in U\cap G$，则 $x=n^{-1}\sum_i x_i\in U$ 且 $x\in G$。这些交集构成所需邻域基。
+
+**b)** 若 $nx=0$，则对每个基本邻域 $V$，$nx$ 是 $n$ 个 $0$ 的和，故 $x\in V$。由 Hausdorff 性 $x=0$，所以 $G$ 无挠并可嵌入 $E=\mathbf Q\otimes_{\mathbf Z}G$。
+
+原文给出的径向集合 $\widetilde V=\{rx:x\in V,\ r\in[0,1]\cap\mathbf Q\}$ 对称，但一般不凸。即使没有真开子群也如此：取 $G=\mathbf Z+\alpha\mathbf Z\subset\mathbf R$，$\alpha$ 是 $(0,1)$ 内无理数，$V=(-1,1)\cap G$。$G$ 在 $\mathbf R$ 中稠密，任何包含 $(-\varepsilon,\varepsilon)\cap G$ 的开子群都等于 $G$：给 $g\in G$，用一个足够接近 $g/m$ 的 $h\in G$，可使 $h$ 和 $g-mh$ 都在该邻域，因而 $g$ 在该子群中。现在 $\alpha,1-\alpha\in V$，但它们的中点 $1/2$ 不在 $\widetilde V$：若等于 $r x$ 且 $r$ 有理，则 $x$ 有理，而 $G\cap\mathbf Q=\mathbf Z$，$V$ 只含整数 $0$。所以不能从题给径向集合直接得出凸性。
+
+将它替换为有理凸包 $W_V=\operatorname{conv}_{\mathbf Q}V$，嵌入结论成立。对 $x\in W_V\cap G$，把有理凸组合通分，得到 $nx$ 为 $n$ 个 $V$ 中元素的和，故 $x\in V$。于是 $W_V\cap G=V$。$W_V$ 有理绝对凸且吸收：$V$ 生成的子群开，故等于 $G$，而每个有限和可除以项数成为有理凸组合；再利用 $E$ 由 $G$ 有理张成。若 $V'+V'\subset V$，则 $W_{V'}+W_{V'}\subset W_V$，因为可将两个有理凸组合展开成对各点和的凸组合。有限交用邻域基缩小。各 $W_V$ 的 Minkowski 半范数定义有理局部凸拓扑，而这些 $W_V$ 本身构成零邻域基。确实 $\{p_{W_V}<1\}\subset W_V$，且给定 $\epsilon>0$，取整数 $m$ 使 $1/m<\epsilon$，再取 $mV'\subset V$ 即得 $p_{W_V}\le1/m$ 于 $W_{V'}$。由 $W_V\cap G=V$，在 $G$ 上诱导原拓扑。该有理拓扑 Hausdorff：若 $x\ne0$，取 $m\ge1$ 使 $mx\in G$ 非零，选 $V$ 不含 $mx$，再取 $V'$ 使 $mV'\subset V$（$m$ 重和）；则 $mW_{V'}\subset W_V$，故 $x\notin W_{V'}$。
+
+最后对该有理局部凸空间取 Hausdorff 一致完备化。各定义半范数连续延到完备化，实标量 $\lambda$ 对其中向量 $x$ 的乘积，可由任意有理数列 $q_n\to\lambda$ 的 $q_nx$ 之极限定义，因为每个半范数的差界为 $|q_n-q_m|p(x)$。乘积与选择无关，有理向量空间公理取极限给出实向量空间公理，半范数齐次与联合连续性也由同一估计得到。这构成 Hausdorff 实局部凸空间，保留 $G$ 的诱导拓扑。
+
+**c)** 字典序的区间拓扑在零处以 $\{0\}\times(-\varepsilon,\varepsilon)$ 为基；因为可将端点都取在纵轴上，且所有序开区间的局部邻域均含这类小区间。若 $n(a,b)$ 是其中 $n$ 点的和，则 $na=0$ 因而 $a=0$，而 $b$ 是 $n$ 个位于区间内的数的平均，仍在同一区间，故这些邻域对称且凸。取 $g=(1,0)$。若有到实 Hausdorff 拓扑向量空间的加法嵌入并赋诱导拓扑，由加法性和唯一可除性，$g/n$ 的像等于 $g$ 的像的 $1/n$，趋于零。但在字典序拓扑中 $g/n=(1/n,0)$ 从不进入上述纵轴邻域，矛盾。
+
 ---

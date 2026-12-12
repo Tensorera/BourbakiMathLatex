@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $L=B\otimes_A M$。张量拓扑的基子模为 $\mathfrak n^iL+\mathfrak m^j L$，因为两种张量像分别给出这两项。$A\to B$ 连续，所以对每个 $i$ 可取 $j$ 使 $\mathfrak m^j B\subseteq\mathfrak n^i$，则该和就是 $\mathfrak n^i L$。又每个和都包含相应的 $\mathfrak n^iL$，故这正是 $\mathfrak n$-进拓扑。$M$ 有限生成使 $L$ 是有限生成 $B$ 模；对 Noether 环 $B$ 的有限模完备化公式给出 $\hat L\simeq\hat B\otimes_B L\simeq\hat B\otimes_A M$，即所求。
+
 ---

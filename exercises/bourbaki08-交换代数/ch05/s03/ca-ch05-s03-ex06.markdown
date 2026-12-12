@@ -10,4 +10,13 @@
 
 ## 解答
 
+**(a)** 若 $C$ 是有限型整 $A$-代数，则 $C$ Noether，而每个 $C$ 上有限型整代数也是 $A$ 上有限型整代数，由定义其整闭包为有限模，故 $C$ 仍满足定义。若 $A_1=S^{-1}A\ne0$，任一 $A_1$ 上有限型整代数可写成 $S^{-1}(A[t_1,\ldots,t_m])$，其中在给定域中取同样的生成元（$\operatorname{Frac}A_1=\operatorname{Frac}A$）。整闭包与局部化交换，其有限性由原来的整闭包有限性得到，而 $A_1$ 仍 Noether。
+
+**(b)** 设 $E=\operatorname{Frac}B$。由于 $B$ 整于 $A$，$E$ 代数于 $K$。取 $K(t_1,\ldots,t_n)/K$ 的超越基 $\boldsymbol z$，则全扩张在 $K(\boldsymbol z)$ 上有限，而任一 $E$ 的有限子扩张 $E_0/K$ 满足
+$$
+[E_0:K]=[E_0(\boldsymbol z):K(\boldsymbol z)]
+\le [K(t_1,\ldots,t_n):K(\boldsymbol z)] .
+$$
+第一个等式因为纯超越延拓不改变代数域的次数。故 $E/K$ 本身有限。选 $E/K$ 的有限生成元，逐个乘以 $A$ 的非零元素使它们整于 $A$，并记所得生成代数为 $C$。$C$ 有限于 $A$ 且分式域为 $E$。$C$ 的整闭包由定义有限于 $C$，因而有限于 $A$；其中包含 $B$，因为 $B$ 整于 $A$。由 $A$ Noether，$B$ 作为子模也有限。
+
 ---

@@ -4,4 +4,13 @@
 
 ## 解答
 
+取内积对第一个变量线性。由酉性，$\|U(s)\|=1$ 且 $U(s)^*=U(s^{-1})$，故积分定义有界算子且
+$$
+\langle U(\mu)x,y\rangle
+=\int\langle U(s)x,y\rangle\,d\mu(s)
+=\overline{\int\langle U(s^{-1})y,x\rangle\,d\bar\mu(s)}
+=\langle x,U(\mu^*)y\rangle .
+$$
+这里反演推前与共轭交换，最后一式正是伴随定义。
+
 ---

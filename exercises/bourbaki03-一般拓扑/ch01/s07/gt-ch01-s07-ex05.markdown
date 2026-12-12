@@ -4,4 +4,6 @@
 
 ## 解答
 
+$y$ 是 $f$ 在 $x$ 处的聚点，当且仅当对 $x,y$ 的任意邻域 $U,V$ 有 $f(U)\cap V\ne\varnothing$。这等价于 $U\times V$ 遇图像 $G$。由积邻域基，又等价于 $(x,y)\in\overline G$，即 $y\in\overline G(x)$。
+
 ---

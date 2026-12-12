@@ -4,4 +4,8 @@
 
 ## 解答
 
+用 $(x,a)$ 表示元素，乘法为 $(x,a)(y,b)=(x+ay,ab)$。$\mathbf R\times\{1\}$ 是开子群且与实加法群同构，因此 $G$ 局部同构于 $\mathbf R$。
+
+取 $s=(0,a)$，内自同构 $i_s:g\mapsto s^{-1}gs$ 在开子群 $\mathbf R\times\{1\}$ 上为 $x\mapsto x/a$。$G$ 的左 Haar 测度限制到该开子群是 Lebesgue 测度的正倍数，故 $\operatorname{mod}i_s=|a|^{-1}$。由本节公式 $\Delta_G(s)=\operatorname{mod}i_s$，例如 $a=2$ 时不等于 $1$，所以 $G$ 不幺模。
+
 ---

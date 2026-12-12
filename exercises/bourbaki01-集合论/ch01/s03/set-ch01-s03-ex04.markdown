@@ -8,4 +8,6 @@ $$
 
 ## 解答
 
+把 $A|B$ 展开为 $\neg(A\land B)$（De Morgan 律）。于是 $A|A=\neg A$；$(A|A)|(B|B)=\neg(\neg A\land\neg B)=A\lor B$；$(A|B)|(A|B)=\neg(A|B)=A\land B$；最后 $A|(B|B)=\neg A\lor\neg\neg B=\neg A\lor B=A\Rightarrow B$。这些逐步的等价用 C22–C24 允许在原式中替换，故为所求定理。
+
 ---

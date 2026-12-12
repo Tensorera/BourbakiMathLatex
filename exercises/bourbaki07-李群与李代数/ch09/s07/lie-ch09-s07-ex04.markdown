@@ -14,4 +14,17 @@ $d$ ) 设 $(x_{i})_{1\leq i\leq n}$ 是 $\mathbf{C}^n$ 的典则基，$(y_{j})_{
 
 ## 解答
 
+**a)** 对称化和自然配对下的收缩都是 $\operatorname{GL}(E)$-等变，所以其所给共同核稳定。
+
+**d)** 用对称张量与双齐次多项式的识别，所有单指标收缩在对称化后只差一个非零常数，统一对应 $\Delta=\sum_i\partial_{x_i}\partial_{y_i}$。这给所求模型（$p=0$ 或 $q=0$ 时没有收缩）。
+
+**b)** 取 $n\ge2$。令 $L=\sum_i x_i y_i$，则 $[\Delta,L]=n+D_x+D_y$。这个交换式作用在 $L^j h$ 上给
+$\Delta L^j h=j(n+a+b+j-1)L^{j-1}h$，其中 $h$ 为双次数 $(a,b)$ 的调和多项式。对较小双次数归纳，即知 $\Delta:S^pE\otimes S^qE^*\to S^{p-1}E\otimes S^{q-1}E^*$ 满射（一个次数为零时目标为零）。最高向量 $x_1^p y_n^q$ 位于核，权为 $p\varpi_1+q\varpi_{n-1}$。Weyl 维数为
+$$
+\binom{n+p-2}{p}\binom{n+q-2}{q}\frac{p+q+n-1}{n-1},
+$$
+与 $\dim(S^pE)\dim(S^qE^*)-\dim(S^{p-1}E)\dim(S^{q-1}E^*)$ 相同（$n=2$ 时为 $p+q+1$）。故该最高权单模已占整个核。
+
+**c)** $\mathrm{SU}_3$ 的所有占优整权正好是 $p\varpi_1+q\varpi_2$，由最高权分类得结论。
+
 ---

@@ -16,4 +16,12 @@
 
 ## 解答
 
+先注意对正根幂零代数 $\mathfrak n=\sum_{\alpha>0}\mathfrak g^\alpha$，$\exp(\operatorname{ad}\mathfrak n)\subseteq E(\mathfrak h)$。按根高过滤 $\mathfrak n$，括号使高度相加；由 BCH 公式，在每一高度的相邻商中指数乘积对应于相加。因此给定 $x\in\mathfrak n$，先用各高度一的根空间指数匹配该层，再逐层用更高根空间指数纠正误差，直到最高高度，得到 $\exp(\operatorname{ad}x)$ 为所要求的乘积。
+
+**(a)** $\mathfrak h$ 也是 $\mathfrak b$ 的 Cartan 子代数，且 $[\mathfrak b,\mathfrak b]=\mathfrak n$。可解代数 Cartan 子代数的共轭定理给出某个 $\exp(\operatorname{ad}x)$（$x\in\mathcal C^\infty\mathfrak b\subseteq\mathfrak n$）将 $\mathfrak h$ 送到 $\mathfrak h_1$。由前述，它在 $E(\mathfrak h)$ 内。对任何自同构 $u$，根空间被一起搬运，故 $uE(\mathfrak h)u^{-1}=E(u\mathfrak h)$。取此 $u$，得到两群相等。
+
+**(b)** 取分别包含 $\mathfrak h,\mathfrak h'$ 的 Borel 子代数 $\mathfrak b,\mathfrak b'$。由 §3 命题 10，其交含一个分裂 Cartan 子代数 $\mathfrak h_1$，它在两个 Borel 中也都是 Cartan 子代数。分别应用（a），得 $E(\mathfrak h)=E(\mathfrak h_1)=E(\mathfrak h')$。因此这个群与所选分裂 Cartan 无关，即题中 $E(\mathfrak g)$。
+
+**(c)** 由本节定理 1 推论 2，幂零元素 $x$ 位于某 Borel 子代数中。取一个分裂 Cartan 子代数 $\mathfrak h_1$ 于其中；Borel 里的幂零元素恰是其导出代数 $\mathfrak n_1$（§3 命题 9）。因此 $\exp(\operatorname{ad}x)\in E(\mathfrak h_1)=E(\mathfrak h)$。由于这些指数生成 $\operatorname{Aut}_e(\mathfrak g)$，故相等。
+
 ---

@@ -16,4 +16,15 @@ $$
 
 ## 解答
 
+**a)** $W$ 的自然性给逐坐标的 $G$ 作用。一个向量不变当且仅当每个坐标在 $K=L^G$ 中，给出无限与截断两种等式。
+
+**b)** 若 $\operatorname{char}K\ne p$，鬼映射给 $W(L)\simeq L^{\mathbf N}$ 和 $W_n(L)\simeq L^n$，与系数环及 $G$ 作用相容。普通正规基逐项使用，即给所需的同构。
+
+若 $\operatorname{char}K=p$，取普通正规基 $\{g(\theta):g\in G\}$。对每个 $i\ge0$，$\{g(\theta)^{p^i}\}$ 仍为正规基：判定基的矩阵 $(h(g(\theta)))_{h,g\in G}$ 非奇异（由可分扩张的不同嵌入给出的张量分解），逐项取 $p^i$ 次幂只把行列式取同一幂。考虑
+$$
+W(K)^{(G)}\longrightarrow W(L),\qquad
+(a_g)_g\longmapsto\sum_g a_g\,\tau(g(\theta))
+$$
+左边此处取置换基版本的直和模。它按坐标滤链相容；在第 $i$ 个过滤商上，乘 $\tau(g(\theta))$ 使坐标乘 $g(\theta)^{p^i}$，故该次映射为同构。有限截断按短正合列归纳即为同构，取相容逆极限得无限版。$G$ 有限，置换基的直和模可规范与余诱导模 $\operatorname{Hom}_{\mathbf Z}(\mathbf Z[G],W(K))$ 识别（把基向量对应到相应的指标函数）；截断亦然。余诱导模由 Shapiro 引理在正次数没有群上同调，得到消失。
+
 ---

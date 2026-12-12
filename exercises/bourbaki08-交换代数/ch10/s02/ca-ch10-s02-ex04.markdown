@@ -10,4 +10,10 @@
 
 ## 解答
 
+**a)** 模 $z$ 后，需倒置的元素成为 $\mathfrak m_A\setminus\mathfrak p$。其余 $A\setminus\mathfrak p$ 中的元素原已为单位，所以商为 $A_{\mathfrak p}$。模 $z-1$ 后，倒置的像为 $1+a$，都是单位，故商为 $A$。
+
+**b)** $B[T]$ 是整环，若 $A$ Macaulay，则它作为多项式局部化也是 Macaulay，且非零元 $z(pT-1)$ 的商仍是 Macaulay。两个因子分别给素理想：商分别为 $A_{\mathfrak p}[T]$ 和 $B[1/p]$，互不包含，故恰有这两个不可约分支。交的坐标环为 $A_{\mathfrak p}[1/p]$。由于非零主素理想 $\mathfrak p=(p)$ 的高度为一，这个商是分式域，故交是单个闭点。在两个分支中此点分别由非零主素理想 $(pT-1)$、$(z)$ 定义，故都高一。$\dim A_{\mathfrak p}[T]=2$。
+
+法文原页 AC X.154 的后两处是普通斜体 $p$，写作 $A_p=A[1/p]$。第二分支模 $z-1$ 给 $A[1/p]$，所以 $\dim X_2\ge\dim A[1/p]$。取 $A=k[p,x_1,\ldots,x_n]_{(p,x_1,\ldots,x_n)}$，则 $(x_1,\ldots,x_n)$ 不含 $p$ 且高 $n$，而任何不含 $p$ 的素都不是 $A$ 的极大理想，故 $\dim A[1/p]=n$。若按整理题面将最后一个下标读成素理想 $\mathfrak p$，其维数恒为一，无法得到任意 $n$。
+
 ---

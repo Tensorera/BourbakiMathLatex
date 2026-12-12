@@ -4,4 +4,6 @@
 
 ## 解答
 
+对每个 $x\in X$，交为空保证存在 $F_x\in\mathfrak F$ 不含 $x$，从而 $X\setminus\{x\}\in\mathfrak F$。有限相交得每个余有限集都在 $\mathfrak F$ 中。
+
 ---

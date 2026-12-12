@@ -4,4 +4,6 @@
 
 ## 解答
 
+这里各不空的截面须为真区间，即 $[a,\infty)$ 或 $(a,\infty)$，下端 $a$ 为有限实数。必要性由定义立即得到。反过来，由截面定义 $f(x)=\inf F(x)$。对 $x,y\in X$，取 $s\in F(x)$、$t\in F(y)$，由 $F$ 凸，$(1-\lambda)s+\lambda t$ 在 $(1-\lambda)x+\lambda y$ 的截面中。使 $s\downarrow f(x)$、$t\downarrow f(y)$ 得 $f$ 的凸性。各截面的开闭性给出相应的严格或非严格上图。若容许“向右无界区间”为整条 $\mathbf R$，题面条件还须排除该情形；例如 $F=X\times\mathbf R$ 无法由有限实值 $f$ 表示。
+
 ---

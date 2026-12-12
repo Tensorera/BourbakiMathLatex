@@ -12,4 +12,10 @@ $$
 
 ## 解答
 
+**(a)** 空集有限，而在有限集上加一个元素仍有限，所以 $\mathfrak F(E)$ 满足两条。反之，任何满足两条的 $\mathfrak G$ 都包含每个有限集 $\{x_1,\ldots,x_n\}$：从空集起逐次加入 $x_i$ 即可。因此 $\mathfrak F(E)\subseteq\mathfrak G$。
+
+**(b)** 固定有限集 $A$，令 $\mathfrak G=\{X\subseteq E:X\cup A\text{ 有限}\}$。它含空集，且对加一个元素封闭，所以由 (a) 包含所有有限子集。取 $X=B$。
+
+**(c)** 令 $\mathfrak G=\{X\subseteq E:\mathfrak P(X)\text{ 有限}\}$。空集的幂集只有一元。若 $X\in\mathfrak G$，则 $\mathfrak P(X\cup\{x\})$ 为 $\mathfrak P(X)$ 与其在 $Y\mapsto Y\cup\{x\}$ 下的像之并，两个部分均有限，故由 (b) 整个幂集有限。用 (a) 取 $X=E$ 即得。
+
 ---

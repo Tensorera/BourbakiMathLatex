@@ -6,4 +6,8 @@
 
 ## 解答
 
+当 $A_0=A$ 时，由环滤过导出的模滤过为 $E_n=A_n E$，且每个 $A_n$ 是右理想。取 $E$ 的有限 $A$ 生成元 $e_1,\ldots,e_r$，有 $E_n=\sum_iA_n e_i$。在 $E_n/E_{n+1}$ 取类，得 $\operatorname{gr}E$ 由各 $e_i$ 的零次类生成。
+
+若允许本节定义中的一般滤过环，则原结论需要以上额外假设。取 $A=K[X]$，给 $X$ 次数 $-1$ 并令 $A_n=\bigoplus_{j\ge n} A_{(j)}$，于是 $A_0=K$。取 $E=A$ 及由此导出的滤过 $E_n=A_n E$。它在 $n\le0$ 时等于 $E$，在 $n>0$ 时为零。故 $\operatorname{gr}E$ 全集中于次数零，其 $\operatorname{gr}A$ 作用经零次项 $K$。作为 $K$ 模它同构于无限维空间 $K[X]$，故不是有限生成 $\operatorname{gr}A$ 模，尽管 $E$ 单生成。
+
 ---

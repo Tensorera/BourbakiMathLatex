@@ -10,4 +10,6 @@
 
 ## 解答
 
+对这三类不可约 Dynkin 图，图自同构群平凡，故 $\operatorname{Aut}=\operatorname{Aut}_0$。其 Cartan 矩阵行列式都是一，亦即根格 $Q$ 等于权格 $P$。因此 $\operatorname{Im}(T_P)=T_Q$，而其像 $f(T_Q)$ 包含于 $\operatorname{Aut}_e$。由正文 $\operatorname{Aut}_0=\operatorname{Aut}_e\,f(T_Q)$，遂得全部相等。
+
 ---

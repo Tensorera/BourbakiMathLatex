@@ -6,4 +6,10 @@
 
 ## 解答
 
+令 $\mathfrak r=\operatorname{Jac}(A)$，并取 $s$ 使 $\mathfrak r^s\subseteq\mathfrak n$，故 $\mathfrak r^{sk}\subseteq A\cap\mathfrak n^k$，说明诱导拓扑不比原拓扑细。反过来，令 $I_k=A\cap\mathfrak n^k$。它们为 $A$ 的下降理想族，交为零，由 $B$ 分离；且关于 $\mathfrak r$-进拓扑闭，由 Zariski 性。$A$ 在此拓扑严格线性紧（§2 第 22 题），所以由 §2 第 16 题 (d)，
+$$
+\bigcap_k(I_k+\mathfrak r^j)=\mathfrak r^j .
+$$
+在 Artin 模 $A/\mathfrak r^j$ 中，该下降列稳定，故某个 $I_k\subseteq\mathfrak r^j$。这给出另一粗细关系，因而拓扑相同。
+
 ---

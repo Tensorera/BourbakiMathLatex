@@ -12,4 +12,12 @@ $$
 
 ## 解答
 
+在任一高度一素理想处，两个局部化理想在离散赋值环中可比较。所以在该处
+$$
+(\mathfrak a M)\cap(\mathfrak b M)=(\mathfrak a\cap\mathfrak b)M.
+$$
+局部化保有限交，故所给有限生成商模在所有高度一素理想处为零，因而是伪零模。
+
+取 $A=k[X,Y]$、$M=A/(X-Y)\simeq k[t]$、$\mathfrak a=(X)$、$\mathfrak b=(Y)$。分子在此同构下是 $(t)$，而 $\mathfrak a\cap\mathfrak b=(XY)$，分母是 $(t^2)$。商非零。
+
 ---

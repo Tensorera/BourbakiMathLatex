@@ -8,4 +8,10 @@
 
 ## 解答
 
+**(a)** 若 $x\in\operatorname{Frac}(A)$ 整于 $A$，将 $x$ 的一个分式表示的分子、分母及其整方程全部系数置于同一个 $A_\alpha$（由右定向性）。于是 $x\in\operatorname{Frac}(A_\alpha)$ 且整于 $A_\alpha$，遂 $x\in A_\alpha\subset A$。
+
+**(b)** 令 $Z=YX^{-n}$。$X,Z$ 代数独立，且 $Y=X^nZ$，故 $A_n=K[X,Z]$，为 Noether 整闭整环，因此完全整闭。题示判据也可逐单项式核验：$X^aY^b X^{-ns}=X^{a+n(b-s)}Z^b$ 属于 $A_n$ 当且仅当 $a+nb\ge ns$；而这恰说 $X^aY^b\in(X^n,Y)^s$，即当 $b<s$ 时 $a\ge n(s-b)$，当 $b\ge s$ 时自动成立。
+
+$A_n\subset A_{n+1}$，因为 $YX^{-n}=X(YX^{-(n+1)})$。又对所有 $m\ge0$，$Y(X^{-1})^m\in A$，可是 $X^{-1}\notin A$：在每个 $K[X,Z]$ 中 $X$ 都是不可逆元。因此 $X^{-1}$ 几乎整于 $A$ 而不在其中，故 $A$ 不完全整闭；由 (a) 它仍整闭。
+
 ---

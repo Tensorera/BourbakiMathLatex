@@ -28,4 +28,12 @@ $$
 
 ## 解答
 
+**(a)** 两个表均由 $Kx_1$ 与交换理想 $\langle x_2,\ldots,x_n\rangle$ 的半直积构成，其中 $x_1$ 的作用是向后移一步的幂零算子，故是幂零李代数。
+
+**(b)** 向严格上三角矩阵作 $x_1\mapsto E_{12},\ x_2\mapsto E_{23},\ x_3\mapsto E_{13}$，得到与 $\mathfrak n(3,K)$ 的同构。在特征二，$\mathfrak{sl}_2(K)$ 的基 $E_{12},E_{21},I$ 的唯一非零基本括号是 $[E_{12},E_{21}]=I$，故也与 $\mathfrak g_3$ 同构。
+
+**(c)** 非交换时，第 7 题（c）给出 $\dim[\mathfrak g,\mathfrak g]\le\dim\mathfrak g-2$。若导出理想一维，因伴随作用幂零，它中心化全体。括号于是给商空间上一个非零交错双线性型，值在一维导出理想。维数三时商二维，取一对配对非零的向量，提升后得到 $\mathfrak g_3$。维数四时商三维，交错型的秩为二，取配对非零的一对及根空间的非零向量，提升根向量得额外的中心直和分量，故为 $\mathfrak g_3\times\mathfrak g_1$。
+
+剩下维数四、导出理想 $\mathfrak d$ 二维的情形。$\mathfrak d$ 是交换的，因为任何二维幂零代数均交换。在 $\mathfrak d$ 上，$\operatorname{ad}\mathfrak g$ 可由 Engel 定理严格上三角化，故像维数至多一。其核包含 $\mathfrak d$，并有维数至少三。取核中包含 $\mathfrak d$ 的三维超平面 $\mathfrak h$；它是理想，且因中心化 $\mathfrak d$ 和 $\dim\mathfrak h/\mathfrak d=1$ 而交换。取 $x_1\notin\mathfrak h$，则 $\operatorname{ad}x_1|_{\mathfrak h}$ 幂零且像为二维 $\mathfrak d$，所以是一条长度三的 Jordan 链，给出 $\mathfrak g_4$。再加各维的交换代数便得到表中各项，零维时另有零代数。
+
 ---

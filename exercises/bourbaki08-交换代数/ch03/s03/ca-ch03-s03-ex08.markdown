@@ -6,4 +6,11 @@
 
 ## 解答
 
+因 $A$ Noether，$\mathfrak n$ 幂零，例如 $\mathfrak n^r=0$。每个 $\mathfrak n^i/\mathfrak n^{i+1}$ 是完备 Noether 环 $A/\mathfrak n$ 上的有限生成模，故其 $\mathfrak m$-进拓扑完备（有限模的完备化定理）。Artin–Rees 引理使这里的进拓扑与从 $A/\mathfrak n^{i+1}$ 诱导的拓扑一致。对 Hausdorff 拓扑群的短正合列，若闭子群和商都完备，则中项完备：一个 Cauchy 滤基在商中先有极限，平移后其像趋零，每个小邻域都可从子群内用代表逼近，给出子群中的 Cauchy 滤基并由其极限得到原极限。对
+$$
+0\to\mathfrak n^i/\mathfrak n^{i+1}\to A/\mathfrak n^{i+1}
+\to A/\mathfrak n^i\to0
+$$
+依次应用，从已完备的 $A/\mathfrak n$ 得到 $A/\mathfrak n^r=A$ 完备。
+
 ---

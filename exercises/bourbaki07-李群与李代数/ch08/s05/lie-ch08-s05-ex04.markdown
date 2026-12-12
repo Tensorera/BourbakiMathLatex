@@ -10,4 +10,14 @@
 
 ## 解答
 
+扩到代数闭域可认为 $\mathfrak h$ 分裂。$s$ 在有限根集上诱导有限阶置换，取 $n$ 使其作用为一，于是 $s^n=f(\varphi)$，$\varphi:Q\to k^\times$。若 $\sigma$ 为其根格上的诱导作用，则 $\sigma^n=1$ 且 $\sigma$ 无特征值 $1$，因为在 $\mathfrak h$ 上没有不动向量。所以
+$$
+(1-\sigma)(1+\sigma+\cdots+\sigma^{n-1})=0
+$$
+给第二因子为零。因 $s$ 与 $s^n$ 交换，$\varphi$ 对 $\sigma$ 不变。故对任意 $\beta\in Q$，
+$$
+\varphi(\beta)^n=\varphi\!\left(\sum_{i=0}^{n-1}\sigma^i\beta\right)=1.
+$$
+从而 $s^{n^2}=1$，原域上也成立。
+
 ---

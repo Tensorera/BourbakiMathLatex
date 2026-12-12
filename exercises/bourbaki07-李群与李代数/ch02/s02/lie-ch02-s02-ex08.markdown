@@ -18,4 +18,13 @@
 
 ## 解答
 
+$(ii)\Rightarrow(i)$、$(iii)\Rightarrow(iv)$ 直接成立，$(i)\Rightarrow(iii)$ 由上一题成立。只需证明最后一向。
+
+若 $\mathfrak r\ne[\mathfrak l,\mathfrak r]$，取 $\mathfrak h\subset\mathfrak r$ 为含 $[\mathfrak l,\mathfrak r]$ 的余维一子空间。因 $[\mathfrak l,\mathfrak h]\subset[\mathfrak l,\mathfrak r]\subset\mathfrak h$，它是理想，并有中心扩张
+$$
+0\longrightarrow \mathfrak r/\mathfrak h\simeq K\longrightarrow
+\mathfrak l/\mathfrak h\longrightarrow\mathfrak g\longrightarrow0 .
+$$
+取线性截面，括号与截面之差是 $K$ 值二次协循环。若 $H^2(\mathfrak g,K)=0$，调整截面即得李代数截面，所以此扩张分裂为中心直和。在中心直和中，导出代数与该中心核的交为零。可是 $\mathfrak r\subset[\mathfrak l,\mathfrak l]$，故非零的核 $\mathfrak r/\mathfrak h$ 本身包含在导出代数内，矛盾。因此 $\mathfrak r=[\mathfrak l,\mathfrak r]$，由第 5 题得 $\mathfrak r=0$。
+
 ---

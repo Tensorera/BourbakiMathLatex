@@ -8,4 +8,6 @@
 
 ## 解答
 
+§5 定理 1 指出 $[\mathfrak g,\mathfrak g]\cap\mathfrak r$ 属于任一有限维简单表示的核，故特别有 $\rho([\mathfrak g,\mathfrak r])=0$。于是对 $z\in\mathfrak r$，算子 $\rho(z)$ 与整个表示对易。由代数闭域上的 Schur 引理，它是标量。
+
 ---

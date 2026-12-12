@@ -8,4 +8,6 @@ $$
 
 ## 解答
 
+$z\in G\langle X\rangle$ 等价于存在 $x\in X$ 满足 $(x,z)\in G$。对这样的见证，自动有 $z\in\operatorname{pr}_2G$ 和 $x\in\operatorname{pr}_1G$。把前一条件写进图的限制便得第一个等式，把后一条件写进 $X$ 便得第二个等式。反向包含也由同一见证给出。
+
 ---

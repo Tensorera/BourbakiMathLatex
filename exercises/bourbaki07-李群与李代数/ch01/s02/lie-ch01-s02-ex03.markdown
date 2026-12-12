@@ -6,4 +6,8 @@
 
 ## 解答
 
+增广同态 $\epsilon:U\to K$ 由 $\epsilon(\mathfrak g)=0$ 定义。由 PBW 基，无常数项的子空间 $U_+$ 正是其核，故它在左乘表示下稳定。若存在稳定补空间，则它必为一维，且包含唯一使 $\epsilon(v)=1$ 的 $v$。对 $x\in\mathfrak g$，有 $xv$ 属于该补空间，同时 $\epsilon(xv)=0$，故 $xv=0$。当 $\mathfrak g\ne0$ 时，取 $x\ne0$，与第 2 题（a）所证的无零因子性矛盾。
+
+题面未排除 $\mathfrak g=0$。此时 $U=K,\ U_+=0$，补空间为 $K$，表示是半单的。因此无补空间的结论须假设 $\mathfrak g\ne0$。
+
 ---

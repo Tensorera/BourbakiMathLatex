@@ -6,4 +6,8 @@
 
 ## 解答
 
+**a)** 设 $K$ 是紧生成单位邻域。若 $\mu(\varphi(K))>0$，由 Steinhaus 定理，$\varphi(K)\varphi(K)^{-1}$ 是单位邻域，故 $\varphi(G)$ 是开子群。因 $\varphi(K)\subset\varphi(G)$，紧收敛使充分接近 $\varphi$ 的 $\psi$ 满足 $\psi(K)\subset\varphi(G)$，从而 $\psi(G)\subset\varphi(G)\ne G$，与 $\psi$ 为自同构矛盾。故 $\mu(\varphi(K))=0$。对任意 $\epsilon>0$，取 $\varphi(K)$ 的开邻域 $W$ 使 $\mu(W)<\epsilon$。当 $\psi$ 充分接近 $\varphi$ 时 $\psi(K)\subset W$，而 $\mu(\psi(K))=(\operatorname{mod}\psi)\mu(K)$，故模趋于零。
+
+**b)** 将前 $n+1$ 个坐标作循环置换，使第 $j$ 坐标移到第 $j+1$ 位（$1\le j\le n$），第 $n+1$ 坐标移到第一位，其他坐标不动。这是自同构，并在只支承于前 $n$ 坐标的向量上与 $\varphi$ 一致。离散空间紧集有限，故它们在任意固定紧集上最终与 $\varphi$ 一致。所有离散群自同构都保持计数测度，故模为一。
+
 ---

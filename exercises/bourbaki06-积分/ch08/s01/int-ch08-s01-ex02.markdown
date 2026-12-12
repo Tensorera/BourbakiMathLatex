@@ -10,4 +10,6 @@ $$
 
 ## 解答
 
+扩充乘法 $m$ 在 $G\times G$ 上连续，在其外恒等于 $\omega$，故为 Borel 映射。$\Gamma$ 上的测度皆有限。将测度写为 $\mu=\mu_1+\mu(\{\omega\})\delta_\omega$ 和 $\nu=\nu_1+\nu(\{\omega\})\delta_\omega$，其中有限测度 $\mu_1,\nu_1$ 以零延至补集。乘积测度在 $G\times G$ 上推前为 $\mu_1*\nu_1$，像包含于 $G$。另外三个乘积项各被推前为位于 $\omega$ 的点质量，系数分别为 $\mu(\{\omega\})\nu_1(G)$、$\mu_1(G)\nu(\{\omega\})$ 和 $\mu(\{\omega\})\nu(\{\omega\})$。这些有限测度在紧化上仍为 Radon 测度，直接相加即得两式。
+
 ---

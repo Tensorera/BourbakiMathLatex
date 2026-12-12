@@ -14,4 +14,10 @@
 
 ## 解答
 
+**(a)** 置 $D'=1\otimes D$。因 $[x\otimes a,y\otimes b]=[x,y]\otimes ab$ 且 $D(ab)=D(a)b+aD(b)$，它满足李导子法则。纯张量张成全空间，故唯一。
+
+**(b)** 有 $A=K[s]/(s^p-1)=K[t]/(t^p)$（$t=s-1$），形式求导保持定义理想，因为 $p=0$ 于 $K$。此导子在可逆元 $s$ 的所有整数次幂上给 $D(s^k)=ks^{k-1}$，负次由 $D(ss^{-1})=0$ 及归纳得到。它由 $D(s)=1$ 唯一确定。令 $\tau=\mathfrak g\otimes tA$，它是理想且长度 $p$ 的任何括号含因子 $t^p=0$，所以甚至幂零。对 $t=0$ 取值诱导 $\mathfrak g'/\tau\simeq\mathfrak g$。
+
+**(c)** 题设的单李代数非交换，故其可解根基为零。因此 $\mathfrak g'$ 的可解根基在商中像为零，而 $\tau$ 本身可解，所以根基就是 $\tau$。但 $D'(x\otimes t)=x\otimes1\notin\tau$ 对 $x\ne0$ 成立，故根基不被该导子保持。
+
 ---

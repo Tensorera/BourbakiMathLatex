@@ -40,4 +40,17 @@ $$
 
 ## 解答
 
+极化恒等式说明对角幂 $x^n$ 张成各 $S^n(\mathfrak g)$：将 $\bigl(\sum_{i\in J}x_i\bigr)^n$ 按子集 $J$ 作交错和，得 $n!x_1\cdots x_n$。题给平均式是对称的多线性式，故通过对称代数，满足规定且是唯一的。
+
+**(a)** 在 $U(\mathfrak g)$ 中交换相邻原始因子只改变一个较低长度的括号项。故任一长度 $n$ 的单词模去长度至多 $n-1$ 后等于所有排列的平均，即一个 $\eta$ 的像。按长度归纳，$\eta$ 在每个滤子项上均满射。若 $\mathfrak g$ 自由，PBW 定理表明 $\eta$ 在关联分次上为恒等的典范同构，故也单射。
+
+**(b)** 对称代数与包络代数的泛性质分别给出 $S(\mathfrak g/\mathfrak h)=S(\mathfrak g)/\mathfrak s_{\mathfrak h}$、$U(\mathfrak g/\mathfrak h)=U(\mathfrak g)/\mathfrak u_{\mathfrak h}$，证明横行正合。平均公式在映射下保持，故图交换，$\eta(\mathfrak s_{\mathfrak h})\subset\mathfrak u_{\mathfrak h}$。若 $\eta(\mathfrak g/\mathfrak h)$ 单射，则对任一 $u\in\mathfrak u_{\mathfrak h}$，取 (a) 给出的原像 $s$，其在 $S(\mathfrak g/\mathfrak h)$ 的像为零，故 $s\in\mathfrak s_{\mathfrak h}$。这特别给出题设两个竖映射均单射时的等号。
+
+**(c)** 自由李代数由 Hall 基可知为自由模，杀掉生成元 $H$ 后的商是由 $X_1,\ldots,X_n$ 自由生成的李代数，也为自由模。由 (a)、(b) 得所求等号及给定单词的原像（$n=0$ 也包含在内）。
+
+**(d)** $U(\mathfrak g)\sigma(\mathfrak h)$ 是左理想，又对每个生成元 $x\in\mathfrak g$ 右乘稳定，因为
+$\sigma(h)\sigma(x)=\sigma(x)\sigma(h)+\sigma([h,x])$ 且 $[h,x]\in\mathfrak h$。故它就是所给双边理想，并由题列单词线性张成。对其中每个单词，将 (c) 的自由李代数通过 $X_i\mapsto x_i,H\mapsto h$ 映到 $\mathfrak g$。该映射把生成理想送入 $\mathfrak h$，且 $\eta$ 的平均式自然相容，故 (c) 的原像送到 $\mathfrak s_{\mathfrak h}$，并给出该单词的原像。于是两理想像相等。
+
+**(e)** 由 (d)，若 $\eta(\mathfrak g)$ 双射，它在左右核之间也是双射，因而降到商后双射。任一李代数都是自由李代数的商，自由李代数是自由模，所以 (a) 给出其 $\eta$ 双射，进而推出一般结果。最后 $\eta$ 尊重滤子，且 (a) 表明它在各滤子项上满射，故其逆也尊重滤子。关联分次中的映射把 $x_1\cdots x_n$ 送到 $\sigma(x_1)\cdots\sigma(x_n)$ 的首项，因为所有排列只差低次项。这正是典范代数映射 $\omega$，故 $\omega$ 为同构。
+
 ---

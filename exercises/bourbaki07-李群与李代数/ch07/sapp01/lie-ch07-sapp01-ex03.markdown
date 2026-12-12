@@ -18,4 +18,10 @@
 
 ## 解答
 
+(i)⇒(ii)：由于 $A,B$ 闭，它们分别是其消去理想的零点集。若 $\mathfrak a+\mathfrak b$ 是真理想，则在代数闭域上由 Hilbert 零点定理有公共零点，必属于 $A\cap B$，矛盾。
+
+(ii)⇒(iii)：写 $1=u+v$，其中 $u\in\mathfrak a,\ v\in\mathfrak b$。于是 $v|_A=1,\ v|_B=0$。
+
+(iii)⇒(i)：公共点会使同一个函数值同时为 $1$ 和 $0$，故不存在。
+
 ---

@@ -30,4 +30,10 @@ $(\alpha)$ 对每个包含 A、B 的局部环 $\mathbf{Q} \subset \mathbf{K}$，
 
 ## 解答
 
+**(a)** 若 $M$ 支配 $A_\mathfrak p$，显然含 $A$，且 $\mathfrak p=\mathfrak m(M)\cap A$。反之若 $A\subseteq M$，令 $\mathfrak p$ 为该收缩。$A\setminus\mathfrak p$ 在 $M$ 中全为单位，所以 $A_\mathfrak p\subseteq M$；再按分式的分子判断极大理想收缩，得到支配性及唯一性。
+
+**(b)** $(\alpha)$ 蕴含 $(\beta)$，因为 $\mathfrak a\subseteq\mathfrak p$。若 $\mathfrak a$ 真，取包含它的极大理想 $\mathfrak p$；它收缩到 $M,N$ 的真理想分别包含各自的极大理想，故相等。于是 $P_\mathfrak p$ 同时支配两者，给出 $(\gamma)$。反过来，任意共同支配者 $Q$ 含 $P$，其极大理想收缩到 $P$ 即给 $(\alpha)$。
+
+**(c)** 若 $(\alpha)$，应用于 $Q=C_\mathfrak r$ 得 $(\beta)$。若 $(\beta)$，对任意 $Q$ 将其极大理想收缩到 $C$，便得 $(\alpha)$。由 (a)，共同支配者若存在，支配的两个局部环就是 $(\alpha)$ 中取相应收缩得到的环，故 $(\alpha)$ 与 $(\gamma)$ 等价。若 $(\beta)$，则对每个 $\mathfrak r$，$C_\mathfrak r$ 同时含 $A_\mathfrak p=B_\mathfrak q$；因后者含 $C$，且其极大理想收缩到 $C$ 恰为 $\mathfrak r$（由 $C_\mathfrak r$ 对它的支配），反向亦含 $C_\mathfrak r$，从而 $C_\mathfrak r=A_\mathfrak p=B_\mathfrak q$。另一方面，若 $M$ 同时在 $L(A)$ 与 $L(B)$ 中，它含 $C$；取 $\mathfrak r=\mathfrak m(M)\cap C$，则 $C_\mathfrak r\subseteq M$，且因 $M=A_\mathfrak p$，$\mathfrak p=\mathfrak r\cap A$，有 $M\subseteq C_\mathfrak r$。这给 $(\delta)$。若 $(\delta)$，则 $C_\mathfrak r$ 同时为某个 $A_\mathfrak p$ 和 $B_\mathfrak q$；由 (a)，$\mathfrak p,\mathfrak q$ 必是 $\mathfrak r$ 的收缩，得 $(\beta)$。
+
 ---

@@ -8,4 +8,8 @@
 
 ## 解答
 
+要得到题中提示的结论，应写 $t(s\mathfrak h)=\mathfrak h$，即 $ts$ 正规化 $\mathfrak h$。若按题面只要求 $t\mathfrak h=\mathfrak h$ 且逐点固定 $A$，取恒等即可；下面证明提示给出的更强结论。
+
+令 $\mathfrak a=Z_{\mathfrak g}(A)$。因为 $A\subseteq Z(\mathfrak h)$ 且 $sA=A$，$\mathfrak h,s\mathfrak h$ 都在 $\mathfrak a$ 内，也都是 $\mathfrak a$ 的 Cartan 子代数（自正规化性从 $\mathfrak g$ 限制）。由本节共轭定理，有 $\theta\in E_{\mathfrak a}$ 把 $s\mathfrak h$ 送至 $\mathfrak h$。以 $\mathfrak h$ 为基准，$E_{\mathfrak a}$ 的生成指数来自 $\mathfrak a^\lambda(\mathfrak h)$ 的非零权。而 $\mathfrak a^\lambda(\mathfrak h)\subseteq\mathfrak g^\lambda(\mathfrak h)$，故同一指数在 $\mathfrak g$ 上属于 $E_{\mathfrak g}$，且限制到 $\mathfrak a$ 给出原指数。取这些指数乘积 $t$，得到 $\theta$ 的开拓。每个指数来自 $\mathfrak a$，所以逐点固定 $A$。于是 $t(s\mathfrak h)=\mathfrak h$ 且 $ts|_A=s|_A$。
+
 ---

@@ -12,4 +12,6 @@ $$
 
 ## 解答
 
+$D$ 的第一坐标是覆叠核 $\mathbb Z$，故它在 $G\times\mathbf T^n$ 中闭、离散且中央，取商不改变 Lie 代数，得到 $\mathfrak{sl}_2(\mathbb R)\oplus\mathbb R^n$。$G\times\{1\}$ 与 $D$ 相交平凡，因为 $a$ 有无限阶；故其在 $H$ 中的像是同构于 $G$ 的积分子群，Lie 代数为 $\mathfrak{sl}_2(\mathbb R)$，即 $H'$。而 $(j,1)$ 的像也可由 $(1,a^{-j})$ 表示，所以其闭包含整个 $\mathbf T^n$ 因子的像。两因子的像生成 $H$，故 $H'$ 稠密。连通半单群 $G$ 为完美群，故 $H'$ 的每一导出迭代均等于 $H'$。
+
 ---

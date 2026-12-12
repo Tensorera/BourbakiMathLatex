@@ -6,4 +6,8 @@
 
 ## 解答
 
+令 $A$ 为 $f$ 的赋值环，$\mathfrak m=\ker(f|_A)$。线性不交保证 $F\otimes_K A$ 识别为 $F[A]$，故 $f|_A$ 和 $F$ 上恒等定义唯一同态 $g:F[A]\to F(L)$。对 $0\ne z\in F[A]$，写 $z=\sum_i u_i a_i$，其中 $u_i\in F$ 在 $K$ 上线性无关，$a_i\in A$。取非零的 $a_j$ 使它在赋值环内整除所有 $a_i$，则 $z=a_j z_0$，其中 $z_0=\sum_i u_i(a_i/a_j)$。因为 $F$ 与 $E$ 线性不交，$u_i$ 在 $L\subset E$ 上仍线性无关，而第 $j$ 个剩余系数为 $1$，故 $g(z_0)\ne0$。特别地 $g(z)=0$ 时 $a_j\in\mathfrak m$。
+
+写 $\mathfrak q=\ker g$。上述分解说明对 $F[A]$ 的分式域内任一非零元素 $z/w$，其在 $F[A]_\mathfrak q$ 中相差一个单位于某个 $a/b$（$a,b\in A$ 非零）。$a/b$ 或 $b/a$ 在 $A$ 中，所以 $F[A]_\mathfrak q$ 是分式域 $EF$ 的赋值环。$g$ 延至该环给出所需位，且在 $E\setminus A$ 上仍取无穷，因为这些元素的逆在 $\mathfrak m$ 中。任何其他延拓在 $F[A]$ 上只能是 $g$，故其赋值环支配 $F[A]_\mathfrak q$。一个赋值环没有严格支配它的同分式域局部环：环外元素的逆在极大理想中，阻止它属于支配环。故延拓的赋值环及其有限值完全确定。
+
 ---

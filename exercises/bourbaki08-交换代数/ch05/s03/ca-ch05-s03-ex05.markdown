@@ -18,4 +18,14 @@ $$
 
 ## 解答
 
+**(a)** 记 $R=A[t]$。由于 $B$ 是有限 $R$-模，$B/R$ 的零化子即导子在局部化时与之交换。$A$ 在 $B$ 中相对整闭的性质也在局部化时保持（清分母可使某个局部化分母乘待检验整元后整于 $A$）。所以倒置 $c$ 后可把 $F$ 取成首一；若此时证明导子为单位理想，原导子就包含某个 $c$ 的幂。
+
+现在 $F$ 首一。若 $F(t)=0$，则由相对整闭性 $t\in A$，而 $B$ 整于 $A$，故 $B=A$。否则对任意 $x\in B$，由导子性质 $xF(t)\in R$，首一除法写成 $F(t)Q(t)+R_0(t)$，其中 $\deg R_0<\deg F$。若 $R_0(t)=0$ 则 $x\in A[t]$。否则令 $y=x-Q(t)=R_0(t)/F(t)$。由于 $F(T)-y^{-1}R_0(T)$ 首一且零化 $t$，$t$ 整于 $A[y^{-1}]$。又 $y$ 整于 $A[t]$，由传递性 $y$ 整于 $A[y^{-1}]$。将其首一方程乘以足够高的 $y$ 幂，清去各系数中的负幂，其首项仍严格高于其他项。这是 $y$ 在 $A$ 上的首一方程。故 $y\in A$，从而 $x\in A[t]$，所证结论成立。
+
+**(b)** 取 $y\in B$ 使 $\mathfrak q=(\mathfrak f:_B y)$（伴随素理想的定义）。$B'=R+By$ 是 $B$ 的子环，是有限 $R$-模，且 $A$ 在其中整闭。某个 $a\in R$ 属于 $B'/R$ 的导子当且仅当 $ayB\subset R$，即 $ay\in\mathfrak f$。故导子就是 $\mathfrak q\cap R$。若 $t$ 的像在 $\operatorname{Frac}(A/(\mathfrak q\cap A))$ 上代数，清分母可取 $F\in A[T]$，使 $F(t)\in\mathfrak q\cap R$，且 $F$ 的首项系数不在 $\mathfrak q\cap A$。对 $B'/R$ 应用 (a)，该首项系数却属于 $\sqrt{\mathfrak q\cap R}=\mathfrak q\cap R$，矛盾。
+
+**(c)** 若 $\mathfrak f\subseteq\mathfrak n$，在其中取一个 $\mathfrak f$ 之上的极小素理想 $\mathfrak q$。因 $B$ Noether，$\mathfrak q\in\operatorname{Ass}_B(B/\mathfrak f)$。由 (b)，$B/\mathfrak q$ 整于其子环 $(A/(\mathfrak q\cap A))[\bar t]$，其中 $\bar t$ 超越。对 $\mathfrak n/\mathfrak q$ 用习题 4，可得它下方真小的素理想，且含 $A$ 在该商中的相应 $\mathfrak p$ 的像；收缩回 $B$ 即得。
+
+若 $\mathfrak f\nsubseteq\mathfrak n$，由 §1 习题 16 有 $B_{\mathfrak n}=A[t]_{\mathfrak n\cap A[t]}$。若 $t\in A_{\mathfrak p}$，则 $A_{\mathfrak p}[t]=A_{\mathfrak p}$，此同构给出 $B_{\mathfrak n}=A_{\mathfrak p}$。否则 $t\notin A_{\mathfrak p}$；同时 $t^{-1}\notin A_{\mathfrak p}$：若其为单位，$t$ 已在其中，若在其极大理想内，它在 $B_{\mathfrak n}$ 中又因逆元 $t$ 存在而可逆，矛盾。因 $A_{\mathfrak p}$ 在 $A_{\mathfrak p}[t]$ 中相对整闭，§2 习题 14 (c) 给出 $\mathfrak p A_{\mathfrak p}[t]$ 是非极大素理想。它包含于 $\mathfrak n\cap A_{\mathfrak p}[t]$，后者是极大理想（$\mathfrak n$ 在整扩张上方）。于是把这个严格包含局部化到 $B_{\mathfrak n}$，再收缩到 $B$ 即得所求素理想。
+
 ---

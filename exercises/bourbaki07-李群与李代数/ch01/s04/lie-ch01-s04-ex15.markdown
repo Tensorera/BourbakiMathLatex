@@ -12,4 +12,8 @@
 
 ## 解答
 
+**(a)** 实际上原文给出对每个 $i$ 都成立的上界。由 §1 第 12、15 题，$\mathfrak l$ 通过相邻的理想嵌入在 $\mathfrak D_i$ 中次不变，且其在 $\mathfrak D_i$ 中的中心化子为零。对 $\mathfrak l\subseteq\mathfrak D_i$ 应用第 14 题即得 $\dim\mathfrak D_i\le\dim\mathfrak D+\dim\mathfrak a$。
+
+**(b)** 这些嵌入给出非降的整数列 $\dim\mathfrak D_i$，而（a）给出统一上界，故最终相等。于是对充分大的 $i$，由内导子给出的嵌入 $\mathfrak D_i\to\mathfrak D_{i+1}$ 满射。
+
 ---

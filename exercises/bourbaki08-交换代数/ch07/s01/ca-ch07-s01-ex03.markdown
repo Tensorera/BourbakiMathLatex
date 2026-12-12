@@ -8,4 +8,8 @@
 
 ## 解答
 
+取 $0\ne c\in\mathfrak p$。由于 $\mathfrak p$ 高为一，它在 $(c)$ 上极小，于是在 Noether 情形属于 $\operatorname{Ass}_A(A/Ac)$。故有 $y\in A\setminus Ac$ 使 $\mathfrak p y\subset Ac$。于是 $y/c\in A:\mathfrak p$ 但 $y/c\notin A$。
+
+不带 Noether 假设时不成立。取非离散秩一赋值环 $V$，极大理想 $\mathfrak m$ 高为一。其赋值群的正元素可任意接近零。若 $x\notin V$，则 $v(x)<0$，可选 $y\in\mathfrak m$ 使 $0<v(y)<-v(x)$，故 $xy\notin V$。因此 $V:\mathfrak m=V$。例如 $t$ 阶赋值在 $\bigcup_j k(t^{1/j!})$ 上的值群为 $\mathbb Q$，给出这样的环。
+
 ---

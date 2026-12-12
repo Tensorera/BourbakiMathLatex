@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $r=ss'$ 有阶 $6$，取 $a=s'$、$b=s'r^2$、$c=r^3$。有 $a^2=b^2=c^2=1$、$ab=r^2$ 有阶 $3$，且 $c$ 中心。$a,b$ 生成阶 $6$ 的二面体子群，其中不含 $c$；$r^2$ 与 $c$ 一同生成 $\langle r\rangle$，故 $W=\langle a,b\rangle\times\langle c\rangle$。因此 $S'$ 给出可约 Coxeter 系统 $I_2(3)\times A_1$，而原 $S$ 给出不可约 $I_2(6)$，两系统不可能同构。
+
 ---

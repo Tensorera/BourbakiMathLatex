@@ -6,4 +6,6 @@
 
 ## 解答
 
+对 $A$ 的任一素理想 $\mathfrak p$，令 $\mathfrak p_i$ 为其在 $A_i$ 中的逆像。$A_{\mathfrak p}$ 是 $(A_i)_{\mathfrak p_i}$ 的有向极限，过渡映射局部且平坦，故从每个局部阶段到极限的映射亦局部且平坦（平坦模的有向极限平坦）。设 $D=A_{\mathfrak p}$，$\mathfrak m$ 是其极大理想。$D$ Noether，取 $\mathfrak m$ 的有限生成元；选一个阶段含这组元素的提升，并且提升都在该阶段极大理想中，这由其向 $D$ 中极大理想的逆像定义保证。因此对这个阶段的正则局部环 $(R,\mathfrak n)$，有 $\mathfrak nD=\mathfrak m$。平坦局部同态 $R\to D$ 的闭纤维是剩余域，正则。应用习题 14(b) 的局部判据，得 $D$ 正则。对所有 $\mathfrak p$ 如此，结论成立。
+
 ---

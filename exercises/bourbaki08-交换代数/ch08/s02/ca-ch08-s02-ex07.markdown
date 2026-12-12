@@ -6,4 +6,14 @@
 
 ## 解答
 
+设 $\pi$ 为 $V$ 的一致化元，则 $\mathfrak p=\pi V\subset A$。对 $v\in V$ 有 $\pi v\in A$，故 $A$ 的分式域为 $K$。若 $u\in K$ 整于 $A$，它亦整于 $V$，故在 $V$ 中；其剩余类整于 $B$，因 $L$ 在 $L'$ 中相对代数闭，先得其属于 $L$，再由 $B$ 整闭得它属于 $B$。所以 $A$ 整闭。对任一非零素理想 $\mathfrak q$，取 $0\ne a\in\mathfrak q$。若 $z\in\pi V$，取足够大的 $N$ 使 $z^N/a\in\pi V$，则 $z^N\in\mathfrak q$，故 $z\in\mathfrak q$。所以所有非零素理想都含 $\mathfrak p$；由 $A/\mathfrak p=B$ 得 $\dim A=\dim B+1$。
+
+$A_{\mathfrak p}$ 是 $V$ 中剩余类属于 $L=\operatorname{Frac}B$ 的元素所成的环：必要性直接，充分性可乘以一个剩余类非零的 $B$ 分母的提升。若 $\bar x\notin L$，则 $x$ 与 $x^{-1}$ 均不属于 $A_{\mathfrak p}$，所以它不是赋值环。
+
+原文在此之后混用了固定元素 $x$ 与不定元 $X$；两者的结论不同。先取不定元 $X$。$A_{\mathfrak p}$ 是整闭一维局部环；第 6 题 a) 及其证明表明 $\mathfrak p A_{\mathfrak p}[X]$ 下确有非零素理想 $Q$，可具体取评价 $X\mapsto x$ 的核（第 5 题）。将 $Q$ 收缩至 $A[X]$ 仍非零，因为清分母可在 $A[X]$ 中得到非零线性关系。它严格位于 $\mathfrak p A[X]$ 之下。再接上通过 $A[X]/\mathfrak p A[X]=B[X]$ 逆像得到的素链，连同零理想便有 $\dim A[X]\ge t+2$。反过来，任意素链中收缩为零的项至多两个，因为对应 $K[X]$ 中的链。其余各项收缩为非零、因而包含 $\mathfrak p$，对应 $B[X]$ 中的一条素链，长度至多 $t$。故 $\dim A[X]\le t+2$。
+
+若字面采用 $A[x]$，由于 $\bar x$ 超越于 $L$，$A[x]$ 恰是 $V$ 中剩余类属于 $B[\bar x]\simeq B[X]$ 的逆像：对一个这样的剩余多项式选取 $A$ 中提升，差属于 $\pi V\subset A$。与第一段同样的整除论证此时给出 $\dim A[x]=t+1$。同理 $A_{\mathfrak p}[x]$ 为 $L[\bar x]$ 的逆像，$\mathfrak pA_{\mathfrak p}[x]=\pi V$ 是极小的非零素理想。因此印本关于固定 $x$ 的两个说法须改为上述不定元版本。
+
+最后给定 $d+1\le t\le2d+1$，置 $e=t-d-1$。先取域上的 $d-e$ 元多项式环，维数为 $d-e$，再添一个变量时维数为 $d-e+1$。迭代 $e$ 次上述构造，每次选 $L'=L(Z)$ 和 $V=L'[[\pi]]$。每步保留整闭性，并分别把本身维数和多项式环维数提高 $1,2$，最后得到所需 $(d,t)$。
+
 ---

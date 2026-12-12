@@ -20,4 +20,10 @@ $2(\gamma|\alpha_{i})>(\alpha_{i}|\alpha_{i});$ 由于 $2(\gamma|\alpha_{i}) / (
 
 ## 解答
 
+题面须加约化性。反例是秩一非约化根系 \(\{\pm a,\pm2a\}\)：取签名使 \(\alpha^*=-a+2a=a\)，它在正室，而符号选择并非全正，也未给任何室的全部正根。以下设 \(R\) 约化。
+
+a) 简单反射 \(s_i\) 置换除 \(\alpha_i\) 外的正根并把该根变号，故 \(s_i\alpha=\alpha-2\alpha_i\) 及 \((\alpha|\alpha_i)=\|\alpha_i\|^2\)。按提示写 \(\alpha=\gamma+\delta,\ \alpha^*=\gamma-\delta\)。由严格正性得 \(2(\gamma|\alpha_i)>\|\alpha_i\|^2\)。因 \(2(\gamma|\alpha_i)/\|\alpha_i\|^2\) 为整数，故 \((\gamma|\alpha_i)\ge\|\alpha_i\|^2\) 及 \((\delta|\alpha_i)\le0\)。另一方面 \(\delta=\sum d_i\alpha_i\) 的系数非负，所以 \(\|\delta\|^2=\sum d_i(\delta|\alpha_i)\le0\)。于是 \(\delta=0\)，且非空正根和不可能为零，因此所有符号均正。
+
+b) 若这些有符号根是一个正系统，则其和在对应室内，由 a) 开头的简单配对恒等式可见。反之，若 \(\alpha^*\) 在某室，选 \(w\) 把该室移至 \(C\)，则 \(w\) 把每对 \(\{\pm\alpha_i\}\) 置换到另一对。于是 \(w\alpha^*\) 是原正根以每对任选符号的和，且在 \(C\) 中。由 a) 这些符号全正，故原集合就是所求室的正根。
+
 ---

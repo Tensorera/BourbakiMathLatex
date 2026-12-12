@@ -16,4 +16,12 @@
 
 ## 解答
 
+**a)** 有限 $k$-代数是有限个 Artin 局部因子的直积，取 $k$-对偶与该分解相容。局部时 $D=\operatorname{Hom}_k(R,k)$ 在 $R$ 上内射，因为 $\operatorname{Hom}_R(-,D)\simeq\operatorname{Hom}_k(-,k)$。其 socle 是剩余域的 $k$-对偶，作为该剩余域上的向量空间是一维。若 $D\simeq R$，则 $R$ 的类型为一，故 Gorenstein。反过来，取一个在 $R$ 的一维剩余域 socle 上不全为零的 $k$-线性形式 $\ell$。映射 $r\mapsto(s\mapsto\ell(rs))$ 的核是理想；若非零，会交 socle 并包含整条剩余域线，与 $\ell$ 的选择矛盾。因此该映射单射，同 $k$ 维数便为同构。
+
+**b)** 正次数理想为极大理想，最高非零分次被它杀掉，所以包含于一维 socle，因而相等。扩张 $\ell$ 为其余分次为零的线性形式。a) 的乘积型非退化，而且不同分次只在次数相加为 $s$ 时能配对。故各对分次上的配对分别完美。
+
+**c)** $B$ 作为有限平坦 $A$-模局部自由，故 $D=\operatorname{Hom}_A(B,A)$ 的对偶与纤维换基相容。(i) 代入纤维后依 a) 得 (ii)。反向，在每个 $A_\mathfrak p$ 上，有限代数 $B_\mathfrak p$ 是半局部，纤维对偶依 a) 在整个纤维环上自由秩一。提升其生成元得到 $B_\mathfrak p\to D_\mathfrak p$，模 $\mathfrak p$ 为同构。两边都是同秩有限自由 $A_\mathfrak p$-模，故此映射为同构。因而 $D$ 在 $B$ 上局部自由秩一。
+
+若 $B$ Gorenstein，在任一纤维素点局部化，得到平坦局部映射 $A_\mathfrak p\to B_\mathfrak q$，后者 Macaulay 类型一。维数、深度加和公式使基环及纤维均 Macaulay，而 §1 习题 16 的类型乘积给纤维类型一（在该纤维环及作为 $B_\mathfrak q$ 的模的类型相同，可同取一段正则参数后比较 socle）。故 (ii) 成立。
+
 ---

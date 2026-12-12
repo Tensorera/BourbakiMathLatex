@@ -4,4 +4,6 @@
 
 ## 解答
 
+$F=(f\times f)((X\times X)\setminus V)$ 是 $Y\times Y$ 的紧集，因而闭。若 $(y,y)\in F$，存在 $(x,x')\notin V$ 使 $f(x)=f(x')=y$，矛盾。故 $F$ 与对角线不交。取 $W=(Y\times Y)\setminus F$。它是对角线开邻域，因 $Y$ 紧而为邻近集。按定义，$(f(x),f(x'))\in W$ 时 $(x,x')\in V$。
+
 ---

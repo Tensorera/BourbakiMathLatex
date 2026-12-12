@@ -14,4 +14,8 @@ $$
 
 ## 解答
 
+**(a)** 在 $W_s$ 上，$\alpha_i$ 作用为在各槽位施 $\alpha_i$ 的和。展开长度小于 $s$ 的乘积时，至少有一个槽位未被用到，故落在 $M_s'$。在长度等于 $s$ 的乘积中，只有把 $s$ 个因子双射分配到 $s$ 槽位的项存留。对称系数使这些 $s!$ 个分配都给出同一个张量和，故得所求同余。
+
+**(b)** 设 $z\ne0$，取其最低滤过指标 $s$。PBW 及特征零下的对称化表明，题设的 $z_0$ 是非零的。若 $V\ne0$，则 $\operatorname{End}(V)=KI\oplus\mathfrak{sl}(V)$，因为 $\operatorname{Tr}I=\dim V\ne0$ 于 $K$。张量分解由此给出 $M_s=\mathfrak g^{\otimes s}\oplus M_s'$。所以（a）中存留在 $\mathfrak g^{\otimes s}$ 的非零分量给出 $\pi_s(z)\ne0$。$s=0$ 或 $V=0$ 时，标量用一维平凡表示即可。题面结论当然以 $z\ne0$ 为前提。
+
 ---

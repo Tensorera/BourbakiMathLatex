@@ -16,4 +16,26 @@
 
 ## 解答
 
+**a)** 非负性和对称性直接成立；充分大的 $a$ 总是可用，因两测度有界。若 $D(\lambda,\mu)=0$，令 $a$ 趋零并用 $F^a\downarrow F$ 的从上连续性，得到两测度在所有闭集上一致，故相等。为证三角不等式，先注意闭集不等式可推广至任一开集 $O$：在 $O$ 内取紧集 $K$，以 $K^a\subset O^a$ 控制不等式右边，再用内正则性对 $K$ 取上确界。若 $a$ 可用于 $\lambda,\mu$，$b$ 可用于 $\mu,\rho$，则
+\[
+\lambda(F)\le\mu(F^a)+a\le\rho((F^a)^b)+a+b\le\rho(F^{a+b})+a+b,
+\]
+反向同理，取下确界得三角不等式。对两个 Dirac 测度，若 $a>d(x,y)$ 则每个闭集中一个点的存在意味着另一个点落入其 $a$ 邻域；而 $a<d(x,y)<1$ 时取 $F=\{x\}$ 即违反不等式。故给定距离小于 1 时 $D=d(x,y)$。
+
+**b)** $f$ 为 Borel 映射，故像公式定义有限 Borel 正测度。它由紧集内正则：对任一 Borel $A$，先在 $f^{-1}(A)$ 中以紧集逼近其 $\lambda$ 测度，再用 Lusin 定理进一步取 $f$ 连续的紧子集 $K$；此时 $f(K)\subset A$ 是紧集，其像测度不小于 $\lambda(K)$。因此得到本章意义下的 $\mu$。函数 $x\mapsto d(x,f(x))$ 为 Borel，因为 $T$ 有可数基，$x\mapsto(x,f(x))$ 是 Borel 映射。对同一 $H=\{d(x,f(x))\ge a\}$，在 $T\setminus H$ 上有 $d(x,f(x))<a$，故
+\[
+F\setminus H\subset f^{-1}(F^a),\qquad f^{-1}(F)\setminus H\subset F^a.
+\]
+这是题面第一处包含式的正确原像写法。于是 $\lambda(F)\le\mu(F^a)+\lambda(H)$ 与 $\mu(F)\le\lambda(F^a)+\lambda(H)$。取任意 $b>\max(a,\lambda(H))$ 为距离中的可用参数，再让 $b$ 下降，得所求。
+
+**c)** 取可用参数 $a_n\to0$。对 $F=T$，质量之差至多 $a_n$。对任意闭集 $F$ 及 $\delta>0$，充分大 $n$ 有 $\mu_n(F)\le\mu(F^\delta)+a_n$，再令 $\delta\downarrow0$ 得 $\limsup_n\mu_n(F)\le\mu(F)$。用质量收敛转为开集的 $\liminf$ 下界。若 $u\ge0$ 下半连续，$\{u>r\}$ 开，故由分层公式及 Fatou，
+\[
+\int u\,d\mu=\int_0^\infty\mu(u>r)\,dr\le\liminf_n\int u\,d\mu_n .
+\]
+对连续有界实 $u$，将其与某常数的差分别用同一不等式，并用质量收敛，可知 $\mu_n(u)\to\mu(u)$，即紧收敛。
+
+**d)** 用 Prokhorov 定理取题中的统一紧集 $K$。以有限个边界 $\mu$ 零且直径不超过 $\varepsilon/2$ 的开集覆盖 $K$，逐个减去前项，得到所需不交 Borel 集 $B_i$（略去空集）。这些集和其并的补集仍边界 $\mu$ 零，故其 $\mu_n$ 质量都收敛到对应 $\mu$ 质量。按题意定义有限值 Borel 映射 $f$，并取 $\pi_n=f_*\mu_n,\ \pi=f_*\mu$。所有 $x\in K$ 有 $d(x,f(x))<\varepsilon$，故 **b)** 给 $D(\pi_n,\mu_n),D(\pi,\mu)\le\varepsilon$。在固定有限像集上，各点质量收敛，所以 $\|\pi_n-\pi\|_{\rm TV}\to0$，并且 $D(\pi_n,\pi)\le\|\pi_n-\pi\|_{\rm TV}$。三角不等式给 $\limsup_n D(\mu_n,\mu)\le2\varepsilon$，令 $\varepsilon\to0$。
+
+**e)** 本节证明紧拓扑可度量化，因此两边均是由序列判定闭集的拓扑。**c)**、**d)** 表明收敛序列及其极限完全相同，故拓扑相同。
+
 ---

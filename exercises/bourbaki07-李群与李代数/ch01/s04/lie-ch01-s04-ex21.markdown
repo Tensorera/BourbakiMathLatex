@@ -18,4 +18,10 @@ $$
 
 ## 解答
 
+**(a)** 广义特征空间给出所述直和。括号是 $\sigma\otimes\sigma$ 到 $\sigma$ 的交织映射。在 $L_\lambda\otimes L_\mu$ 上写 $\sigma|_{L_\lambda}=\lambda I+N,\ \sigma|_{L_\mu}=\mu I+P$。于是 $\sigma\otimes\sigma-\lambda\mu I$ 是 $\lambda I\otimes P,\ \mu N\otimes I,\ N\otimes P$ 之和，这些算子可交换且幂零，所以和幂零。取括号后即得包含式。
+
+**(b)** 扩域与下中心列交换且忠实，故可在代数闭包中证。若 $x\in L_\lambda$，则 $(\operatorname{ad}x)^kL_\mu\subseteq L_{\lambda^k\mu}$。当 $\lambda$ 非单位根时，$\lambda^k\mu$ 互不相同，故此序列在某一步离开有限特征值集合。对各 $\mu$ 取共同上界，得 $\operatorname{ad}x$ 幂零。所有这种齐次元素的伴随像关于交换子封闭，由第 11 题（取 $\gamma=-1$），它们生成的结合子环幂零。因此它们的线性张成中的算子也幂零，Engel 定理给出结论。
+
+**(c)** 若 $\operatorname{char}K=q$，则 $T^q-1=(T-1)^q$，从无本征值 $1$ 知 $\mathfrak g=0$。否则每个出现的特征值均为非 $1$ 的 $q$ 次根，且 $q$ 为素数，故 $\lambda$ 生成所有 $q$ 次根。对任意 $\mu$，某个 $k\ge1$ 满足 $\lambda^k\mu=1$，对应广义特征空间为零。其余推理同（b）。
+
 ---

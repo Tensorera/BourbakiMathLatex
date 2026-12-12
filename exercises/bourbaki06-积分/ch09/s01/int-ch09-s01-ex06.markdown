@@ -12,4 +12,16 @@
 
 ## 解答
 
+默认 $\mathcal I_+$ 非空，否则 $p$ 恒为 $+\infty$，尤其 $p(0)\ne0$。由 a) 取倍数零得 $0\in\mathcal I_+$ 且 $M(0)=0$（按负荷约定 $0\cdot\infty=0$）。由上界族的包含关系和缩放性质可得 $p$ 单调、正齐次。若 $u\ge f,\ v\ge g$ 且 $u,v\in\mathcal I_+$，则 $u+v$ 是 $f+g$ 的上界。利用可加性并取下确界给出次可加性。又 $\max(u,v)$、$\min(u,v)$ 分别支配 $\max(f,g)$、$\min(f,g)$，且
+$$
+M(\max(u,v))+M(\min(u,v))=M(u+v)=M(u)+M(v),
+$$
+因为两对函数逐点有相同的和。取 $u,v$ 逼近各自下确界即得所称的次模不等式，若右边无穷则无需逼近。对特征函数应用它即得集合版本。
+
+为证递增连续性，设 $f_n\uparrow f$ 且 $p(f_n)\uparrow c<\infty$，因为 $c=\infty$ 时由单调性已得结论。给定 $\varepsilon>0$，取递增指标 $n_j$ 使 $p(f_{n_j})\ge c-\varepsilon2^{-j}$，再取 $u_j\in\mathcal I_+$ 支配 $f_{n_j}$ 且 $M(u_j)\le c+\varepsilon2^{-j}$。令 $v_j=\max_{i\le j}u_i$。对 $j\ge2$，$\min(v_{j-1},u_j)\ge f_{n_{j-1}}$，故由上面的恒等式
+$$
+M(v_j)\le M(v_{j-1})+\varepsilon(2^{-j}+2^{-(j-1)}).
+$$
+各项有限，因为 $M(v_j)\le M(v_{j-1})+M(u_j)$。因此 $M(v_j)\le c+2\varepsilon$。由 c)，$v=\sup v_j$ 属于 $\mathcal I_+$，且 $M(v)\le c+2\varepsilon$。因为 $v\ge f$，令 $\varepsilon\downarrow0$ 即得 $p(f)\le c$，反向由单调性。此论证不需要另外假设 $M$ 单调。
+
 ---

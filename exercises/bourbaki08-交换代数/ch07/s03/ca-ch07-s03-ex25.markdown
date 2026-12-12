@@ -10,4 +10,22 @@
 
 ## 解答
 
+**(a)** 写 $x=X,y=Y$，$R=k[[x^2,y^2]]$，$z=x^{2i+1}+y^{2j+1}$。$B=R\oplus Rx\oplus Ry\oplus Rxy$；$\Delta$ 在 $R$ 上为零，而 $\Delta(xy)=z$。分别比较奇偶分量，再用 $x^{2i}$、$y^{2j}$ 在 $R$ 中互素，可知
+$$
+A=R\oplus Rz\simeq k[[U,V,Z]]/(Z^2-U^{2i+1}-V^{2j+1}).
+$$
+所以 $[E:\operatorname{Frac}A]=2$。$\operatorname{Frac}A$ 确为 $\Delta$ 的核，因为任一常量分式乘分母的平方可变为 $A$ 中的元素。$B$ 是唯一分解整环，且 $\Delta(B)$ 所生理想 $J=(x^{2i},y^{2j})$ 不含于任一高度一素理想。由习题 23(b) 和 24，$\mathrm{Cl}(A)\simeq L/L'$，其中
+$$
+L=\{F\in B:\Delta F=F^2\},\qquad L'=L\cap J,
+$$
+这里用了 $\Delta^2=0$。若 $i=0$ 或 $j=0$，$J=B$，题称维数为零。以下可设 $i,j>0$。
+
+给 $x,y$ 分别赋权 $2j+1,2i+1$，记 $d=4ij-1$，则 $\Delta$ 提高权 $d$。设 $L_q$ 由权至少为 $q$ 的解组成，$C_q$ 是它在 $L/L'$ 中的像。取权 $q$ 项映射，当 $q\ge d+1$ 时其像落在 $A_q$，因为 $\Delta F_q$ 的权 $q+d<2q$，故 $\Delta F_q=0$。下面验证这个像恰为 $A_q$，而 $L_q\cap J$ 的像恰为 $A_q\cap J$。
+
+给定 $G\in A_q$，以它为 $F_q$，按权递归要求 $\Delta F_n=F_m^2$，其中 $2m=n+d$，若无这样的 $m\ge q$ 就取零右端。右端非零时 $m<n$。对 $F_m$ 的一个单项式 $cx^a y^b$，其权至少 $4ij$，故 $a\ge i$ 或 $b\ge j$（若两者均不成立，权至多 $4ij-i-j-2$）。当 $a\ge i$，$c^2x^{2a-2i}y^{2b+1}$ 的导数是 $c^2x^{2a}y^{2b}$；当 $b\ge j$，可改取 $c^2x^{2a+1}y^{2b-2j}$。这就逐项给出所需的 $F_n$。若 $G$ 还在 $J$ 中，则对后续处在 $J$ 中的单项式有 $a\ge2i$ 或 $b\ge2j$，选择相应公式可使 $F_n$ 也在 $J$ 中。按权把这些多项式相加，是良定义的形式级数。这证明了两处所需满射。
+
+由取首项映射，$C_q/C_{q+1}\simeq A_q/(A_q\cap J)$。在 $A$ 的表示 $R\oplus Rz$ 中，$Rz\subset J$，所以这个商的基由 $x^{2a}y^{2b}$ 给出，其中 $a<i,b<j$ 且权恰为 $q$。当 $q$ 足够大时 $L_q\subset J$，故滤过最终为零，且各群在特征 $2$ 下为 $\mathbf F_2$ 空间，有限滤过可分裂。所有 $q\ge4ij$ 的分次商的直和可作为加法子群嵌入 $\mathrm{Cl}(A)$，对其赋以上各分次商的 $k$ 线性结构。计数条件正是 $(2j+1)a+(2i+1)b\ge2ij$，得所求维数。此权滤过计算可参照 [Samuel, Classes de diviseurs et dérivées logarithmiques, §6](https://www.numdam.org/item/SD_1962-1963__16_1_A3_0/)。
+
+**(b)** $A/(x^2)\simeq k[[V,Z]]/(Z^2-V^{2j+1})$ 为整环，因为 $V^{2j+1}$ 在 $k((V))$ 中的赋值为奇数，故不是平方，再用 Weierstrass 除法。因此 $x^2$ 是 $A$ 的素元，倒置它不改变除子类群。$B'=B[1/x^2]$ 是一维 Noether 唯一分解整环，因原来唯一的高度二素理想 $(x,y)$ 已消去，而 $(y)$ 仍在，所以是主理想整环。$B'$ 整扩张于 $A'$，故 $A'$ 维数一；它还由 $A$ 的表示和 Krull 环性质为 Noether 正规整环。故 $A'$ 为 Dedekind 环。取无限域 $k$（特征 $2$）及 $i=j=2$，指标 $(a,b)=(1,1)$ 满足计数条件，所以类群至少包含一个 $k$ 的加法群，因而无限。
+
 ---

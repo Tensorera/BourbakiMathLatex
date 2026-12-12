@@ -4,4 +4,16 @@
 
 ## 解答
 
+令 $f\wedge n$ 表示逐点截在 $n$。有
+$$
+p(f)=\sup_{n\ge1}p_0(f\wedge n).
+$$
+对有界函数域，这是因为每个有界下界被某个截断支配；对全体有限函数域，每个有限下界 $h$ 可由 $h\wedge n\uparrow h$ 及 $p_0$ 的递增连续性处理，故同式成立。
+
+单调性直接由定义给出。正数倍缩放一切允许的下界给出正齐次性，零倍情形由 $p_0(0)=0$。由 $(f+g)\wedge n\le(f\wedge n)+(g\wedge n)$ 求负荷及上确界，得到次可加性。若 $f_k\uparrow f$，对固定 $n$，有 $f_k\wedge n\uparrow f\wedge n$，故
+$$
+p(f)=\sup_n\sup_k p_0(f_k\wedge n)=\sup_k\sup_n p_0(f_k\wedge n)=\sup_k p(f_k).
+$$
+所以两种定义域下所得 $p$ 都是负荷。
+
 ---

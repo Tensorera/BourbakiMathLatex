@@ -10,4 +10,12 @@
 
 ## 解答
 
+**a)** 对一个正则元 $x\in\mathfrak m_A$，设 $p=\operatorname{prof}M>0$。由 $0\to M\xrightarrow{x}M\to M/xM\to0$，以及 $x$ 在 $\operatorname{Ext}_A^i(k_A,M)$ 上作用为零，得
+$\operatorname{Ext}_A^{p-1}(k_A,M/xM)\simeq\operatorname{Ext}_A^p(k_A,M)$。
+逐次应用即得。
+
+**b)** 先取 $M$ 的极大正则序列；$N$ 平坦，故张量后也正则，a) 使双方的类型都可在模掉此序列后计算。于是可设 $M$ 深度零。再在纤维 $N\otimes_A k_A$ 中取极大正则序列并提升到 $B$。对每个提升元，局部平坦性判据给它在 $N$ 上正则且所取商仍在 $A$ 上平坦；同一判据也给它在 $M\otimes_A N$ 上正则，可由 $N/xN$ 平坦后对正合列张量得到。再用 a) 化到纤维也深度零。
+
+现在 $0:_{M\otimes N}\mathfrak m_A=(0:_M\mathfrak m_A)\otimes_A N$，因为可用有限多个极大理想生成元求共同核，平坦换基保持核。右端为 $t_A(M)$ 份纤维 $N\otimes k_A$。再求 $\mathfrak m_B$ 的零化空间，其维数即 $t_A(M)t_B(N\otimes k_A)$，且非零，因此总张量深度零，等式成立。类型只需定义于所涉及的非零模。
+
 ---

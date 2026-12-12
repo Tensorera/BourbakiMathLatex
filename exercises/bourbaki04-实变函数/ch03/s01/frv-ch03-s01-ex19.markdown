@@ -6,4 +6,12 @@
 
 ## 解答
 
+角对应的旋转是行列式为 $1$ 的正交变换，因此相应的群是 $\mathrm{SO}_2(\mathbb C)$。若 $\mathrm{O}_2(\mathbb C)$ 表示所有复正交矩阵，题面该记号需加上行列式限制。旋转矩阵写为
+$$
+\begin{pmatrix} c&-s\\s&c\end{pmatrix},\qquad c^2+s^2=1.
+$$
+矩阵乘法对应 $c+is$ 的乘法。因为 $(c+is)(c-is)=1$，题给关于 $z$ 的公式求得唯一的 $c,s$，且正、逆映射都连续。这也给出局部紧性。
+
+令 $F(z)=\cos\varphi(z)+i\sin\varphi(z)$。它是取值于 $\mathbb C^*$ 的全纯函数，且 $F(z+h)=F(z)F(h)$、$F(0)=1$。对 $h$ 在零处求导，得 $F'(z)=F'(0)F(z)$。于是 $e^{-F'(0)z}F(z)$ 的导数为零，且在零点等于 $1$，故 $F(z)=e^{F'(0)z}$。取 $a=F'(0)/i$，代回逆同构公式便得 $\cos\varphi(z)=\cos(az)$、$\sin\varphi(z)=\sin(az)$。
+
 ---

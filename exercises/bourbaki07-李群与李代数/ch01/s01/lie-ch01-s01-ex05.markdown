@@ -6,4 +6,10 @@
 
 ## 解答
 
+按原文，$V,W$ 是 $K$ 上维数分别为 $n+1,n$ 的向量空间。取分解 $V=W\oplus Ke$，定义
+$$
+y(x)=\operatorname{diag}(x,-\operatorname{Tr}x).
+$$
+它的迹为零，限制到 $W$ 即为 $x$，所以 $y$ 是单射。由于 $\operatorname{Tr}[x,x']=0$，两个这样的分块矩阵的交换子为 $\operatorname{diag}([x,x'],0)=y([x,x'])$。
+
 ---

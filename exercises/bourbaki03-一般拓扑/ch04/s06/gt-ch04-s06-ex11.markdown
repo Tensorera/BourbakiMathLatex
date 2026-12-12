@@ -4,4 +4,8 @@
 
 ## 解答
 
+右拓扑的基为各闭上射线 $[t,+\infty]$。若 $f$ 对此拓扑连续，$f^{-1}([f(x),+\infty])$ 是 $x$ 的邻域，故 $x$ 是局部极小点。反过来，若每一点都是局部极小点，则每个此类上射线的原像是其各点的邻域，因而开。
+
+取 $\mathbf R$ 的可数基 $\mathcal B$。每个 $x$ 都有 $B\in\mathcal B$ 包含 $x$ 且 $f|_B\ge f(x)$，故 $f(x)=\inf f(B)$。于是 $f(\mathbf R)$ 包含于可数集合 $\{\inf f(B): B\in\mathcal B,\ B\ne\varnothing\}$。这一论证亦适用于任意第二可数定义域。
+
 ---

@@ -6,4 +6,8 @@
 
 ## 解答
 
+把 $P$ 作为某个自由模 $F$ 的直和因子，于是只需证明自由模的任意子模的结论。良序 $F$ 的一组基，令 $F_\alpha$ 由编号严格小于 $\alpha$ 的基向量生成，令 $N_\alpha=N\cap F_\alpha$。后继步骤中，$N_{\alpha+1}/N_\alpha$ 通过新坐标的投影识别为某个理想 $I_\alpha\subset A$。它或者为零，或者是有限生成可逆理想，因而投射。故可选 $N_\alpha$ 在 $N_{\alpha+1}$ 中的补模同构于 $I_\alpha$。
+
+在极限步骤，$F_\lambda$ 是此前各 $F_\alpha$ 的并，因为每个元素只有有限支集，故 $N_\lambda$ 也是对应的并。超限归纳便得到 $N\simeq\bigoplus_\alpha I_\alpha$。投射模的直和仍投射，于是两个结论都成立。
+
 ---

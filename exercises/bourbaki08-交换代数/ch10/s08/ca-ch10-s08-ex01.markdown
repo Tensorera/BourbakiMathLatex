@@ -6,4 +6,6 @@
 
 ## 解答
 
+若 $M$ Artin，每个非零子模有极小非零子模；在局部环上该简单模为 $k=\kappa_A$，故 socle 本性。向量空间满足降链条件恰当其有限维，所以 socle 有限维。反向，设 $S\simeq k^r$ 本性。用内射包性质将 $S\hookrightarrow E_A(k)^r$ 延至 $M$。延拓的核与 $S$ 的交为零，故因本性而是零。Matlis 理论中 Noether 局部环的 $E_A(k)$ 是 Artin 模（也可视为完备化上的剩余域内射包）。其有限直和及子模仍 Artin，因此 $M$ Artin。
+
 ---

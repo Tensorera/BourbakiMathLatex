@@ -18,4 +18,19 @@ $$
 
 ## 解答
 
+**a)** 因 $\int|f_k|^2=1$，有 $\int\sum_k\alpha_k|f_k|^2=\sum_k\alpha_k<\infty$，故此级数几乎处处收敛。固定这样一个 $x$，给定 $m\le n$，由 $\alpha_n\le\alpha_k$（$k\le n$）有
+$$
+\alpha_n\sum_{k=0}^n|f_k(x)|^2
+\le\alpha_n\sum_{k<m}|f_k(x)|^2+\sum_{k\ge m}\alpha_k|f_k(x)|^2.
+$$
+先让 $n\to\infty$、再让 $m\to\infty$，右方趋于零。正交性给出 $\int|K_n(x,y)|^2\,d\mu(y)=\sum_{k=0}^n|f_k(x)|^2$，故 $H_n(x)$ 不超过其平方根乘 $\mu(X)^{1/2}$，得所求估计。
+
+**b)** 在 Banach 空间 $C(X;\mathbf C)$ 上令 $L_{n,x}(g)=s_n(g)(x)$。其对偶范数等于 $\int|K_n(x,y)|\,d\mu(y)=H_n(x)$，这是以 $K_n(x,\cdot)$ 为密度之测度的全变差，也可用有界连续函数在该全变差测度下逼近密度的反相位。因此在 $x=x_0$ 时，逐点有界与范数一致有界的等价性正是 Banach–Steinhaus 定理及其直接反向。
+
+**c)** 若级数对每个 $g$ 一致收敛至 $g$，其部分和已给出 $1^\circ$。同时 $\sup_{n,x}|L_{n,x}(g)|<\infty$ 对每个 $g$ 成立，对所有 $(n,x)$ 一次应用 Banach–Steinhaus 得 $2^\circ$。反之，给 $g$ 取有限线性组合 $h$ 一致逼近它。充分大的 $n$ 有 $s_n(h)=h$，因而
+$$
+\|s_n(g)-g\|_\infty\le(\sup_{n,x}H_n(x)+1)\|g-h\|_\infty .
+$$
+所选 $h$ 可以任意精确，故得到所求一致收敛。
+
 ---

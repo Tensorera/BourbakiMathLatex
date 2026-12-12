@@ -6,4 +6,8 @@
 
 ## 解答
 
+取线性子空间 $W\subset\mathfrak g=L(G)$，由所有 $(\operatorname{Ad}(a)-1)\mathfrak g$（$a\in A$）张成。因 $A$ 正规，$W$ 在 $\operatorname{Ad}(G)$ 下稳定；有限维使它闭，沿指数微分知它是李理想。若 $W\ne0$，单性给出 $W=\mathfrak g$。可选有限多个 $a_i\in A$，使映射 $y_i\mapsto(y_i,a_i)$ 在单位处的切像共同张成 $\mathfrak g$（按交换子约定，切映射为 $\operatorname{Ad}(a_i^{-1})-1$，这些像张成同一空间）。这些映射都取值于 $A$，其乘积在单位是次浸入，故 $A$ 包含一个单位邻域而开，矛盾。
+
+因此所有 $a\in A$ 满足 $\operatorname{Ad}(a)=1$。由指数自然性，它们统一与一个固定的指数邻域逐点交换，所以 $A$ 的中心化子是开子群。再在足够小的指数坐标中，若 $a=\exp X\in A$，则 $e^{\operatorname{ad}X}=1$。取线性算子局部对数即有 $\operatorname{ad}X=0$。非交换单李代数的中心为零，故 $X=0$。所以 $A$ 的单位点孤立，平移说明 $A$ 离散。
+
 ---

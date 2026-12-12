@@ -6,4 +6,6 @@
 
 ## 解答
 
+在 $C$ 中非零元的赋值有良定义，属于 $[0,\alpha)\cap\mathbb Q$，因为改代表只加赋值 $>\alpha$ 的项。赋值零的元可逆，正赋值元某次幂赋值超过 $\alpha$，从而幂零。因此由正赋值元组成的极大理想 $\mathfrak p$ 是唯一素理想。若 $0\ne x$ 的值为 $r$，取有理数 $0<s<\alpha-r$，则 $T^s x$ 非零且在 $\mathfrak p x$ 内；故 $\mathfrak p$ 不零化任何非零元。反之若 $0\ne\lambda\in\mathfrak p$ 值为 $t>0$，选有理数 $\max(0,\alpha-t)<u<\alpha$，则非零元 $T^u$ 被 $\lambda$ 零化，$\lambda=0$ 时任意非零元即可。因此唯一素理想并非伴随素理想，而正则模的支撑为全谱。
+
 ---

@@ -82,4 +82,26 @@ $$
 
 ## 解答
 
+**(a)** 在 $\mathbb Q_p$ 上取 $\pi$ 为 $X^{p-1}+p$ 的一根，令 $K=\mathbb Q_p(\pi)$。该有限扩域在扩张的绝对值下完备，剩余特征为 $p$，且因 $\pi^{p-1}=-p$，有 $v(\pi)=1/(p-1)=\theta$、$\pi^{p-1}/p=-1$。故 $\pi$ 为可容许元（$p=2$ 取 $\pi=-2$ 便已在原域）。
+
+**(b)** $e(U)=\exp U-1$ 与 $l(U)=\log(1+U)$ 互为复合逆；共轭变量替换 $U\mapsto\pi U$ 后，其变换恰为 $e_\pi,l_\pi$，故仍互逆。由阶乘赋值公式，
+$$
+v_p(n!)=\frac{n-S(n)}{p-1}\le(n-1)\theta,
+\qquad v_p(n)\le v_p(n!).
+$$
+从而 $\pi^{n-1}/n!$ 和 $(-\pi)^{n-1}/n$ 都在 $\mathfrak o_K$ 中。
+
+**(c)** 在形式结合代数中，
+$$
+e^{\pi U}e^{\pi V}-1
+=\pi\bigl(e_\pi(U)+e_\pi(V)+\pi e_\pi(U)e_\pi(V)\bigr).
+$$
+取 $\pi^{-1}\log(1+\ \cdot\ )$ 得到所求式。右边的各结合字系数都在 $\mathfrak o_K$。由于分次 Hall 基可由 PBW 补成自由结合代数的基，$L_K\cap A_{\mathfrak o_K}=L_{\mathfrak o_K}$ 逐次成立。形式 Hausdorff 级数为李级数，因此 $H_\pi$ 的 Hall 系数也都在 $\mathfrak o_K$。$(r,s)$ 分量被缩放 $\pi^{r+s-1}$；其系数原是有理数，$v|_{\mathbb Q}=v_p$，故得到命题 1 的下界 $v_p(\text{系数})\ge-(r+s-1)\theta$。
+
+**(d)** 设 $j=v_p(n)$。$n\ge p^j$，且 $(p^j-1)/(p-1)\ge j$，两式仅在 $n=1,p$ 时可同时取等。因此若 $n\ne1,p$，$(n-1)\theta-v_p(n)>0$，它是 $\theta$ 的整数倍，故相应系数落入 $\pi\mathfrak o_K$。$n=p$ 的系数是 $(-\pi)^{p-1}/p$，模 $\pi$ 为 $-1$（$p=2$ 时符号在特征二中相同）。所以 $\tilde l_\pi(U)=U-U^p$。一变量形式级数 $\sum_{j\ge0}U^{p^j}$ 的值减去其 $p$ 次幂恰为 $U$，故由逆的唯一性，它就是 $\tilde e_\pi$。
+
+将 (c) 化简得 $\tilde H_\pi=\tilde l_\pi(\tilde e_\pi(U)+\tilde e_\pi(V))$；展开就是题中的第一式。将两个 $\tilde e_\pi$ 各自与其 $p$ 次幂相减得到 $U+V$，故改写为第二式，且 $p$ 次项为 $-\Lambda_p(U,V)$。这个结合展开的所有系数都在素域 $\mathbb F_p$，再用 (c) 的 Hall 坐标提取（是整数线性）知它是 $\widehat L_{\mathbb F_p}$ 中的级数。第一式只依赖两个值的和，故对称；结合性也可由 $\tilde e_\pi(\tilde H_\pi(U,V))=\tilde e_\pi(U)+\tilde e_\pi(V)$ 直接推出，再用复合逆。各合成都由零常数项保证有意义。
+
+**(e)** $C_\pi$ 正是 $\tilde H_\pi$ 化简前的群交换子表达式，因缩放前后 $-U$ 都是逆。约化后，(d) 的律交换，因此交换子恒为零。故 $C_\pi$ 的每个 Hall 系数都属于 $\pi\mathfrak o_K$。
+
 ---

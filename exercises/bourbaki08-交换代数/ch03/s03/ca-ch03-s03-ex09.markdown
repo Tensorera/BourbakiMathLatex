@@ -8,4 +8,8 @@
 
 ## 解答
 
+**(a)** $A$ 在 $\hat A$ 中稠密，且 $\mathfrak mB$ 在 $B$ 中开，所以每个余类 $b+\mathfrak mB$ 都遇到 $A$，即 $B=A+\mathfrak mB$。于是有限生成 $A$ 模 $B/A$ 由 $\mathfrak m$ 乘后仍等自身。$\mathfrak m\subseteq\operatorname{Jac}(A)$，由 Nakayama 引理 $B/A=0$。
+
+**(b)** 先除以 $J=\bigcap_n\mathfrak m^n$，这不改变 Hausdorff 完备化及所给有限性；分离化完备等价于原来的可能非分离拓扑完备。现在 $A\to\hat A$ 单射且有限，故整。$\mathfrak m\hat A$ 在完备环的 Jacobson 根内，因为对该理想内的任意 $x$，几何级数给出 $1-x$ 的逆。由整扩张的躺上定理，每个 $A$ 的极大理想是 $\hat A$ 的某个极大理想的收缩，故 $\mathfrak m\subseteq\operatorname{Jac}(A)$。因此 $A$ 是所需 Zariski 环，而且 $\mathfrak m\hat A$ 是 $\hat A$ 的开理想，由 Noether 环的完备化定理。对 $B=\hat A$ 应用 (a)，得到 $A=\hat A$。
+
 ---

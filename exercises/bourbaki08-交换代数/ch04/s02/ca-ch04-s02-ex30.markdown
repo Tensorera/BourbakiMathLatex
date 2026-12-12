@@ -10,4 +10,8 @@
 
 ## 解答
 
+**(a)** $N:\mathfrak b=\bigcap_i(Q_i:\mathfrak b)$，而每个分量的根都不含 $\mathfrak b$，所以各冒号等于该分量，由第 17 题。
+
+**(b)** 若 $\mathfrak b\subseteq p_i$，取 $P=\bigcap_{j\ne i}Q_j$，既约性给 $P\supsetneq N$。强准素性给 $\mathfrak b^r M\subseteq Q_i$ 对足够大的 $r$ 成立，故 $\mathfrak b^r P\subseteq N$。若 $N:\mathfrak b=N$，反复取冒号得 $N:\mathfrak b^r=N$，于是 $P\subseteq N$，矛盾。由此每个 $p_i$ 都不包含 $\mathfrak b$；有限素理想避让给 $\beta\in\mathfrak b\setminus\bigcup_i p_i$，再用 (a) 对 $(\beta)$ 即得。
+
 ---

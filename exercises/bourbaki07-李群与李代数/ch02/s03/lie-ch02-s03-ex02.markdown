@@ -18,4 +18,12 @@
 
 ## 解答
 
+**(a)** $i(X)$ 作为李代数生成 $\mathfrak g$，故作为结合代数生成 $U\mathfrak g$（连同单位）。增广映射在每个 $i(x)$ 上为零，因此增广理想由非空单词张成。按末尾因子分组，说明它作为左模由 $i(X)$ 生成。
+
+**(b)** 若 (i) 成立，由自由泛性质，$U\mathfrak g\simeq A(X)$，增广理想的左基由上一题给出。反之，令 $\pi:A(X)\to U\mathfrak g$ 为满射。其核都在 $A^+(X)$ 中，因为增广映射相容。若 $u=\sum_x u_xx$ 在核中，由 (ii) 的基独立性，
+$$
+0=\sum_x\pi(u_x)i(x)\quad\Longrightarrow\quad \pi(u_x)=0\quad\text{对每个 }x.
+$$
+于是核满足上一题 (b) 的稳定性，故为零。$A(X)$ 中由 $X$ 生成的李子代数是 $L(X)$，$U\mathfrak g$ 中由 $i(X)$ 生成的李子代数是 $\mathfrak g$（由 PBW 嵌入）。限制 $\pi$ 得到所需自由李代数同构。
+
 ---

@@ -8,4 +8,6 @@
 
 ## 解答
 
+交换代数 $\mathfrak a$ 的每个伴随作用都为零，故秩为其维数 $2$。在 $\mathfrak g$ 中，写 $u=ax+by+cz$。它在理想 $\mathfrak a$ 上作用为 $aI$，在一维商上为零，故其伴随特征多项式为 $T(T-a)^2$。零根重数的最小值为 $1$，因此 $\operatorname{rk}(\mathfrak g)=1$。
+
 ---

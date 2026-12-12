@@ -10,4 +10,12 @@
 
 ## 解答
 
+**(a)** 结论应为 $U$ 在 $E$ 中是零邻域，题面末尾的 $A$ 在该处没有固定意义。取递增的绝对凸有界基 $A_n$。按提示归纳：已选前 $n$ 项时，由 $U\cap A_{n+1}$ 的相对邻域性和已有 $V_j$ 的吸收性质，可取 $0<\lambda_{n+1}\le1$，使 $\lambda_{n+1}A_{n+1}\subset\frac13U$ 及各旧的 $V_j$。令 $A$ 为当前有限个 $\lambda_jA_j$ 的凸包，则它绝对凸有界且在 $\frac13U$ 内。写 $B=A_{n+1}\setminus U$。
+
+若有 $b_i+2a_i\to0$，其中 $b_i\in B,a_i\in A$，这是一有界集内的收敛；取包含其值的绝对凸有界集 $D$，由题设在 $3D$ 上的相对邻域性，最终 $b_i+2a_i\in\frac13U$。又 $-a_i\in A\subset\frac13U$，所以由凸性 $b_i\in U$，矛盾。因此 $0\notin\overline{B+2A}$。取绝对凸零邻域 $V$，使 $2V$ 与 $B+2A$ 不交，并令 $V_{n+1}=\overline{A+V}$。它包含所有已选 $\lambda_jA_j$。若 $b\in B\cap\overline{A+V}$，则由 $V$ 是邻域，$b\in A+2V$，所以 $b-a\in2V\cap(B+2A)$ 对某个 $a\in A$ 成立，矛盾。故 $V_{n+1}\cap A_{n+1}\subset U$。
+
+完成归纳，$W=\bigcap_n V_n$ 是可数个闭绝对凸零邻域的交，并包含每个 $\lambda_nA_n$，故吸收所有有界集。由半桶型性，$W$ 是零邻域。$A_n$ 覆盖 $E$，而 $W\cap A_n\subset U$，故 $W\subset U$。
+
+**(b)** 对 $F$ 的任一凸零邻域 $V$，$u^{-1}(V)$ 凸，且在每个绝对凸有界集上的交为相对零邻域。由 (a) 它是零邻域，故 $u$ 连续。
+
 ---

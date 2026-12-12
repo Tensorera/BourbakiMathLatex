@@ -20,4 +20,27 @@ $$
 
 ## 解答
 
+**(a)** $\mathbf O(n)$ 紧且传递作用于 $\mathbf S_{n-1}$，将归一 Haar 测度沿任一轨道映射推前，得不变概率 $\bar\omega_{n-1}$。若 $\eta$ 是任一不变测度，则对连续 $f$，
+\[
+\int f\,d\eta=\int\!\!\int_{\mathbf O(n)} f(Rz)\,dR\,d\eta(z)
+=\eta(\mathbf S_{n-1})\int f\,d\bar\omega_{n-1}.
+\]
+内平均与 $z$ 无关，因为 Haar 右不变且作用传递。故不变测度比例唯一。$n=1$ 时为两点上的等权测度。
+
+**(b)** 映射 $(t,z)\mapsto tz$ 的连续逆是 $x\mapsto(\|x\|,x/\|x\|)$。设 $v_n$ 为单位球体积。Lebesgue 测度沿 $\|x\|$ 的推前，其半径 $\le r$ 的质量是 $v_n r^n$，故径向密度为 $nv_nt^{n-1}\,dt$。在每个径向测试函数的加权下，角向测度仍由正交不变性与 (a) 成 $\bar\omega_{n-1}$ 的倍数，而倍数正是该径向积分。对分离变量的测试函数再扩展，得到
+\[
+dx=nv_n t^{n-1}\,dt\,d\bar\omega_{n-1}(z).
+\]
+改用任意归一化的 $\omega_{n-1}$ 就得到题中成比例关系。
+
+**(c)** 此处 $n\ge2$。保持最后坐标的 $\mathbf O(n-1)$ 的轨道正是各 $L_h$，因为它在前 $n-1$ 坐标的固定半径球上作用传递。对 $\omega_{n-1}$，令 $\nu$ 为其沿 $z\mapsto z_n$ 的推前。先对 $\mathbf O(n-1)$ 平均任一测试函数，该平均在 $L_h$ 上等于相应轨道概率 $\lambda_h$ 的积分，遂得 $\omega_{n-1}=\int\lambda_h\,d\nu(h)$。当 $|h|<1$，所给识别把 $\lambda_h$ 化为归一的 $\omega_{n-2}$；端点轨道是单点，对 $\nu$ 零测。
+
+对球内扇形 $tz$（$0<t\le1$、$z\in K_\theta$），写垂直坐标 $x_n=t\sin\varphi$、横向半径 $r=t\cos\varphi$，横向单位方向属于 $\mathbf S_{n-2}$。二维变量 $(t,\varphi)\mapsto(r,x_n)$ 的 Jacobian 绝对值是 $t$。横向极坐标另有因子 $r^{n-2}$，所以体积密度为正常数乘
+\[
+t^{n-1}\cos^{n-2}\varphi\,dt\,d\varphi\,d\bar\omega_{n-2}.
+\]
+扇形条件即 $\theta\le\varphi\le\pi/2$，故其体积正比于 $\int_\theta^{\pi/2}\cos^{n-2}\varphi\,d\varphi$。而由 (b)，这体积也正比于 $\omega_{n-1}(K_\theta)$。各尾概率决定高度推前，故将 $h=\sin\theta$ 作变量时，其测度正比于 $\cos^{n-2}\theta\,d\theta$，选比例即得题式。
+
+**(d)** 交换坐标可使 (c) 的高度用第一坐标。令 $x_1=\sin\theta_1$；剩余方向在 $\mathbf S_{n-2}$，整体乘 $\cos\theta_1$，故由 (c) 增加因子 $\cos^{n-2}\theta_1\,d\theta_1$。递归在剩余方向上同做，最后的圆周由 $\theta_{n-1}\in[0,2\pi)$ 参数化且测度为角 Lebesgue 测度。相乘得到题中的各因子及坐标公式，按此归一化可取等号。发生坐标重合的极点层零测，不影响公式。
+
 ---

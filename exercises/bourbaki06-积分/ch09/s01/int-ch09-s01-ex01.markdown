@@ -10,4 +10,10 @@
 
 ## 解答
 
+**a)** 若 $A\subset B$，则 $\mathbf1_A\le\mathbf1_B$，由负荷的单调性得结论。
+
+**b)** $\mathbf1_{\bigcup_n A_n}\le\sum_n\mathbf1_{A_n}$。由单调性与次可加性，有限和的负荷不超过各项负荷之和。无限和时，对递增的有限部分和用定义 1(d)，即得可数次可加性，进而得到所求。
+
+**c)** 若 $A_n\uparrow A$，特征函数也逐点递增至 $\mathbf1_A$，故定义 1(d) 给出 $p(A)=\lim_n p(A_n)$。
+
 ---

@@ -4,4 +4,10 @@
 
 ## 解答
 
+设 $x\notin A$，平移使 $x=0$。有限维截面闭的条件在平移后依然成立，因为任一有限维仿射流形都含在一个有限维向量子空间内。取基 $(e_n)$，令 $F_n=\operatorname{span}(e_1,\dots,e_n)$。从 $K_0=\{0\}$ 开始，若已取紧盒 $K_{n-1}\subset F_{n-1}$ 与 $A$ 不交，则它在 $F_n$ 中和闭集 $A\cap F_n$ 也不交。由紧性可取 $\varepsilon_n>0$ 使
+$$
+K_n=K_{n-1}+[-\varepsilon_n,\varepsilon_n]e_n
+$$
+仍与 $A$ 不交。$\bigcup_n K_n$ 是吸收的对称凸集，其 Minkowski 半范数在最细局部凸拓扑下连续，故它是零邻域。它不遇 $A$，所以 $A$ 闭。
+
 ---

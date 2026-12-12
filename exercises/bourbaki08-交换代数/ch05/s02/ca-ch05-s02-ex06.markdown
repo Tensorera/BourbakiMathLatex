@@ -6,4 +6,8 @@
 
 ## 解答
 
+取 $K_0=\mathbb Q$、$\mathfrak p_0=(p)$。假定已选 $K_n$ 及其整数环 $A_n$ 中的 $\mathfrak p_n$。取另一奇素数 $\ell\ne p$，并在 $A_n$ 中取位于 $(\ell)$ 上的极大理想 $\mathfrak q_n$；其剩余域是奇特征有限域。由中国剩余定理选 $d\in A_n$ 使 $d\equiv1\bmod\mathfrak p_n$，且 $d\bmod\mathfrak q_n$ 为非平方。若 $d$ 在 $K_n$ 中是平方，则平方根整于 $A_n$，属于 $A_n$，与第二条件矛盾。故 $K_{n+1}=K_n(\sqrt d)$ 是二次扩张。
+
+在 $A_n[\sqrt d]$ 模 $\mathfrak p_n$ 的商中，多项式 $T^2-d$ 化为具有两个不同根的 $T^2-1$。两个不同极大理想由整扩张上升到 $A_{n+1}$，给出 $\mathfrak p_{n+1},\mathfrak p'_{n+1}$。把第一个用于递归。令 $A'=\bigcup_n A_n$（任一整元已属于某一有限层）。对每个 $n+1$，可把 $\mathfrak p'_{n+1}$ 提升为 $A'$ 的某个极大理想，因为 $A'$ 整于 $A_{n+1}$。来自不同时刻的这些理想互异：在较早的分叉层，一个收缩到 $\mathfrak p'_{n+1}$，另一个收缩到 $\mathfrak p_{n+1}$。它们全都收缩为 $(p)$，故所需理想无限。
+
 ---

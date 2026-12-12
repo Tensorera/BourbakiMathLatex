@@ -6,4 +6,10 @@
 
 ## 解答
 
+若 $L\subseteq M$ 是有限生成子模，则若非零，它的伴随素理想只能为 $\mathfrak m$。因此有 $\mathfrak m^nL=0$ 对某个 $n$ 成立。由 Noether 环进完备化的离散商公式，$A/\mathfrak m^n\simeq\hat A/\mathfrak m^n\hat A$，所以
+$$
+L\otimes_A\hat A\simeq L\otimes_{A/\mathfrak m^n}(\hat A/\mathfrak m^n\hat A)\simeq L
+$$
+且逆于题定映射。零子模也如此。$M$ 是这些有限生成子模的过滤直极限，张量与之交换，将各典范同构取直极限即得。
+
 ---

@@ -12,4 +12,13 @@ $$
 
 ## 解答
 
+**a)** 记 $m=\inf_{z\in A}p(z)$，这里 $A$ 非空。由次加性 $p(tz)\le p(x+tz)+p(-x)$，故 $p(x+tz)-tm\ge-p(-x)$；取 $t=0$ 得 $q\le p$。换元 $t=\lambda s$ 给出正齐次性，零点由夹界为零。任取 $s,t\ge0,u,v\in A$；若 $s+t>0$，有 $su+tv=(s+t)w$，$w\in A$。于是
+$$
+q(x+y)\le p(x+y+su+tv)-(s+t)m
+\le p(x+su)-sm+p(y+tv)-tm .
+$$
+若 $s=t=0$ 也成立。两边分别取下确界，得次加性。
+
+**b)** Hahn–Banach 从零子空间给出线性型 $h\le q\le p$。对 $z\in A$，$q(-z)\le p(0)-m=-m$（取 $t=1$），故 $h(z)\ge m$。又 $h(z)\le p(z)$，两下确界相等。
+
 ---

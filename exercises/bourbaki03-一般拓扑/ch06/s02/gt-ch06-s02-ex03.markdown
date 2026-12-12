@@ -6,4 +6,8 @@ b) 由此推出：若 $f$ 是 $\mathbf{S}_1$ 到 $\mathbf{S}_n$ 中的连续映�
 
 ## 解答
 
+**(a)** 定义 $F(0)=0$，$F(tx)=tf(x)$，其中 $x\in\mathbf S_1$、$0<t\le1$。离原点连续。因为 $\mathbf S_1$ 紧，$\|f\|$ 有上界 $M$，故 $\|F(tx)\|\le tM$，在原点也连续。
+
+**(b)** 取遗漏点 $p\in\mathbf S_n$，球极射影给 $\mathbf S_n\setminus\{p\}\simeq\mathbf R^n$。先在坐标中用 (a) 延拓，再用逆射影回到球面。所得连续映射甚至仍遗漏 $p$。
+
 ---

@@ -4,4 +4,6 @@
 
 ## 解答
 
+$(x,u_\alpha(x))$ 的像为 $(f_{\beta\alpha}(x),u_\beta(f_{\beta\alpha}(x)))$，故各 $G_\alpha$ 成子系统。令 $E=\varinjlim E_\alpha$、$F=\varinjlim F_\alpha$。将 $G_\alpha$ 的代表 $(x,u_\alpha(x))$ 送到 $(f_\alpha(x),g_\alpha(u_\alpha(x)))=(f_\alpha(x),u(f_\alpha(x)))$，诱导到 $u$ 的图的映射。图上的每个点都有这样的代表，所以满射。若两代表在该图中有相同像，其第一坐标在 $E$ 中相等，于是到某个共同上界后它们的第一坐标已相等；相容性说明其第二坐标在那一层也都是 $u_\gamma$ 对同一个值的像。故两代表在图的直接极限中已相等，证明单射。
+
 ---

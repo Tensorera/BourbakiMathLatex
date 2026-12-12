@@ -10,4 +10,8 @@
 
 ## 解答
 
+**a)** 局部化不改变所涉及的原局部环，所以 $G$ 环性质保留。商环的局部化完备化为原相应局部环的完备化再模掉扩张理想（Noether 完备化对有限模正合）。这条新完备化映射是原绝对正则映射沿商环的换基，商是有限型代数，故由习题 3(e) 保持绝对正则。
+
+**b)** 取 $\mathfrak q$ 位于 $\mathfrak p$ 上方，记 $R=A_\mathfrak p,\ S=B_\mathfrak q$。$R\to S$ 是平坦局部同态，故完备化映射 $\widehat R\to\widehat S$ 平坦（第 III 章的完备换基平坦判据），并因局部且剩余域非零而忠实。另一方面 $R\to S$ 绝对正则（习题 3(a)），而 $S\to\widehat S$ 绝对正则（$B$ 为 $G$ 环）。由习题 3(c)，$R\to\widehat S$ 绝对正则，经忠实平坦 $\widehat R\to\widehat S$，用习题 3(d) 下降到 $R\to\widehat R$。对各 $\mathfrak p$ 得结论。
+
 ---

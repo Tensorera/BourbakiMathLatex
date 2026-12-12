@@ -4,4 +4,6 @@
 
 ## 解答
 
+将 $E$ 对角嵌入 $\prod_\alpha E_\alpha$，其拓扑正是题给拓扑。为了刻画像，取对任意 $E_\gamma\subset E_\alpha$ 的包含映射 $i_{\gamma\alpha}:E_\gamma\to E_\alpha$，由假设连续。要求族 $(x_\alpha)$ 满足 $x_\alpha=i_{\gamma\alpha}x_\gamma$ 为闭条件。若它满足全部条件，则对任意 $\alpha,\beta$，存在 $\gamma$ 使 $E_\gamma\subset E_\alpha\cap E_\beta$，所以 $x_\alpha,x_\beta$ 在共同的代数环境中是同一向量。故所有相容族恰对应 $E$，从而 $E$ 是乘积的闭子空间。第 7 题给乘积半自反，闭子空间继承半自反性，得到结论。
+
 ---

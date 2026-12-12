@@ -4,4 +4,6 @@
 
 ## 解答
 
+在 \(I\) 上 \(\theta\) 为恒等，所以对 \(1_I\mu\) 适当且像测度仍是 \(1_I\mu\)。取 Lebesgue 不可测集 \(H\subset(0,1)\)，并令 \(A=-H\subset(-1,0)\)。因 \(A\cap I=\varnothing\)，它对 \(1_I\mu\) 可忽略；但 \(\theta(A)=H\) 对 \(1_I\mu\) 不可测。
+
 ---

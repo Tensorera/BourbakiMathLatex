@@ -6,4 +6,8 @@
 
 ## 解答
 
+若 $A$ Noether，则极大理想有限生成，且 $\mathfrak r\subseteq\operatorname{Jac}(A)$ 使每个 $A/I$ 的 $\mathfrak r$-进拓扑由 Krull 交定理分离，故各 $I$ 闭。
+
+反之，半局部性给出 $\mathfrak r$ 为有限个极大理想的乘积，所以由假设有限生成。$A/\mathfrak r$ 为有限个域的积，故 $\operatorname{gr}_{\mathfrak r}A$ 是 Noether 基环上的有限生成代数。完备化有相同的伴随分次，由 §2 命题 12 的推论 $\hat A$ Noether。零理想闭，故 $A$ 分离并嵌入 $\hat A$。若 $x\in I\hat A\cap A$，逐级模 $\mathfrak r^n$，完备化的离散商等同于 $A/\mathfrak r^n$，得 $x\in I+\mathfrak r^n$ 对所有 $n$ 成立。闭性令 $x\in I$。所以扩张理想为保序单射，$\hat A$ 的升链条件传回 $A$。
+
 ---

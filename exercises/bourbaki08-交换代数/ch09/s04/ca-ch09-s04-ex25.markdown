@@ -20,4 +20,12 @@ $$
 
 ## 解答
 
+**a)** 对 $f\notin\mathfrak p$，$A_{\mathfrak p}$ 是整闭环 $A[1/f]$ 的局部化，故整闭。
+
+**b)** 若 $\mathfrak q\supset\mathfrak p\in E$ 且 $A_{\mathfrak q}$ 整闭，则在高度 $1$ 处继续局部化必须正则；同时整闭的 $A_{\mathfrak q}$ 没有 $A_{\mathfrak q}/fA_{\mathfrak q}$ 的嵌入相关素理想（习题 3）。由相关素理想局部化公式，这两点分别排斥 $\mathfrak p$ 属于 $E$ 的两种情形。因此 $\mathfrak q$ 不正规。
+
+反过来，若 $\mathfrak q$ 不包含 $E$ 中任何素理想，记 $R=A_{\mathfrak q}$。每个 $R/fR$ 的相关素理想 $\mathfrak r$ 都是高度 $1$，且 $R_{\mathfrak r}$ 是 DVR。对 $R$ 的分式域中任一整元 $z$，因 $R[1/f]$ 正规，可写 $z=a/f^n$。$a\in f^nR_{\mathfrak r}$ 对所有以上的 $\mathfrak r$ 成立。$R/f^nR$ 的相关素理想集合与 $R/fR$ 相同，因为按 $f$ 的幂滤过的各层均同构于 $R/fR$，最后一层还作为子模嵌入。由习题 5 b) 得 $a\in f^nR$，所以 $z\in R$，即 $R$ 整闭。
+
+**c)** $A/fA$ 的相关素理想有限，故右式为有限个闭集的并的补集。
+
 ---

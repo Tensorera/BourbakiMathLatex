@@ -6,4 +6,8 @@
 
 ## 解答
 
+有限覆盖在 \(\pi_i\ (i\ge2)\) 上诱导同构，故只需验单连通模型。用习题 2 的稳定子得到纤维化 \(\mathrm{SU}(k-1)\to\mathrm{SU}(k)\to S^{2k-1}\)、\(\mathrm{Sp}(k-1)\to\mathrm{Sp}(k)\to S^{4k-1}\)。各从 \(\mathrm{SU}(2)=S^3\)、\(\mathrm{Sp}(1)=S^3\) 起步，此后球底维数至少 \(5\)。它的 \(\pi_i\) 在 \(i\le4\) 皆为零，正合列便把总空间的 \(\pi_2,\pi_3\) 同构到纤维的，得到 \(0,\mathbb Z\)。
+
+正交型用 \(\mathrm{Spin}(k-1)\to\mathrm{Spin}(k)\to S^{k-1}\)，从 \(\mathrm{Spin}(5)\cong\mathrm{Sp}(2)\) 开始（\(B_2=C_2\) 的单连通模型），当 \(k\ge6\) 时同理。它涵盖全部所列简单 \(B,D\) 型的标准维数。最后习题 7 给 \(\mathrm{SU}(3)\to G_2\to S^6\)，再次由正合列得到相同两个群。
+
 ---

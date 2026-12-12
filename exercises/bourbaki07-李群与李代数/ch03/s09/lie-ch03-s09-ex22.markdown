@@ -6,4 +6,10 @@
 
 ## 解答
 
+写 $L(G)=\mathfrak z\oplus\mathfrak s$，其中 $\mathfrak z$ 中央，$\mathfrak s$ 半单。积分到单连通覆盖得到 $V\times S$，其中 $V$ 为 $\mathfrak z$ 的加法群，$S$ 单连通半单。覆盖核 $N$ 离散且中央，所以 $G=(V\times S)/N$。由于 $S=(S,S)$，$D^1G$ 的原像是 $\operatorname{pr}_1(N)\times S$。覆盖商映射开，故 $\overline{D^1G}$ 的原像是 $\overline{\operatorname{pr}_1(N)}\times S$。因此
+$$
+G/\overline{D^1G}\simeq V/\overline{\operatorname{pr}_1(N)} .
+$$
+这里闭包须取在投影之后，题面末句的商也应写作 $G/\overline{D^1G}$。有限维实向量空间的闭加法子群由一个向量子空间与其补方向的一个离散格直和组成，所以商紧当且仅当该子群张成 $V$。有限维线性子空间闭，故这等价于 $\operatorname{pr}_1(N)$ 张成 $V$。
+
 ---

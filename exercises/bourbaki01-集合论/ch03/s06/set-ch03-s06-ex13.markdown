@@ -12,4 +12,30 @@
 
 ## 解答
 
+**(a)** 对 $\eta$ 超限归纳。后继步由 $w$ 严格递增，极限步则由
+\[
+w(\xi+\eta)\ge\sup_{\theta<\eta} w(\xi+\theta)\ge\sup_{\theta<\eta}(w(\xi)+\theta)=w(\xi)+\eta
+\]
+得到。取加法不可分解的 $\alpha>\alpha_0$，则 $\alpha_0+\alpha=\alpha$，所以 $w(\alpha)\ge w(\alpha_0)+\alpha\ge\alpha$。任意 $\xi\ge\alpha$ 可写 $\alpha+\eta$，再用上式。提示若把 $\alpha$ 取得等于本身不可分解的 $\alpha_0$，未必有 $w(\alpha)\ge\alpha$；可总取严格大于 $\alpha_0$ 的不可分解序数。
+
+**(b)** 照 §2 的构造，$f$ 对第一变量非降，对第二变量正规，特别严格递增。若 $\eta_1<\eta_2$ 都有解 $\xi_1,\xi_2$，而 $\xi_1\le\xi_2$，则
+$f(\xi_1,\eta_1)< f(\xi_1,\eta_2)\le f(\xi_2,\eta_2)$，矛盾，所以 $\xi_1>\xi_2$。若有无穷多个这样的 $\eta$，按序取出递增的 $\omega$ 序列，选择对应解便得到无穷严格下降的序数序列，不可能。
+
+**(c)** 由 (a) 同样的归纳（从第二参数 $1$ 开始）有
+\[
+f(\xi,\eta+1)\ge w(\xi)+\eta\ge\xi+\eta
+\qquad(\xi\ge\alpha_0).
+\]
+若临界 $\gamma=\nu+1$，因 $\gamma$ 无限且 $>\alpha_0$，有 $\nu\ge\alpha_0$ 且 $\nu$ 无限。取 $\xi=\eta=\nu$，便有 $f(\nu,\gamma)\ge \nu+\nu>\gamma$，矛盾。
+
+反来，设 $\gamma$ 无限且 $>\alpha_0$，是题中 $A$ 的上确界。对任一 $\alpha_0\le\xi<\gamma$，取 $A$ 中不小于 $\xi$ 的 $\zeta$，单调性给 $f(\xi,\gamma)\le f(\zeta,\gamma)=\gamma$。又对每个无限 $\gamma$ 有 $f(\xi,\gamma)\ge\gamma$：上述下界先在极限参数由连续性给出，对其后继由严格递增保持，所以处处相等。若没有“无限且 $>\alpha_0$”，此反向陈述一般不真，例如 $f(\xi,\eta)=\xi\eta$、$\alpha_0=1$、$A=\{1\}$。
+
+**(d)** 对 $\xi\ge\alpha_0+2$，$f(\xi,\xi)\ge f(\xi,2)> f(\xi,1)=w(\xi)\ge\xi$，故 $(\alpha_n)$ 严格递增，设其上确界为 $\gamma$。对 $\alpha_0\le\xi<\gamma$，充分大的 $n$ 有 $\xi\le\alpha_n$，故 $f(\xi,\alpha_n)\le f(\alpha_n,\alpha_n)=\alpha_{n+1}$。对第二变量取上确界并结合 $f(\xi,\gamma)\ge\gamma$，得到相等，故 $\gamma$ 临界。
+
+**(e)** 非空临界序数集的上确界 $\gamma$ 对每个 $\alpha_0\le\xi<\gamma$，都有共尾多的成员 $\delta>\xi$ 满足 $f(\xi,\delta)=\delta$，由第二变量的连续性得 $f(\xi,\gamma)=\gamma$。因此上确界临界；空集上确界 $0$ 不在此结论内。对临界 $\gamma$ 的任意 $\xi,\eta<\gamma$，可先把 $\xi$ 提高到至少 $\alpha_0$。因 $\gamma$ 为极限，有 $\eta+1<\gamma$，故
+\[
+\xi+\eta\le f(\xi,\eta+1)< f(\xi,\gamma)=\gamma.
+\]
+所以 $\gamma$ 加法不可分解。
+
 ---

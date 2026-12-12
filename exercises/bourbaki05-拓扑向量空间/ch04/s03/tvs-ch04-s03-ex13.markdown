@@ -6,4 +6,16 @@
 
 ## 解答
 
+**(a)** 固定 $G$ 中的有界集 $C$，设 $v_z:E'\to F$、$w_z:F'\to E$ 是两种转置，满足 $y'(v_zx')=x'(w_zy')=\langle z,u(x',y')\rangle$。它们存在是因为分别弱连续。
+
+对每个 $x'$，$\{v_zx':z\in C\}$ 在 $F$ 中弱有界，因 $u(x',y')$ 对每个 $y'$ 都是 $G$ 的连续线性型，故在 $C$ 上有界。于是该族原拓扑有界。若 $V$ 是 $F$ 的闭绝对凸零邻域，则
+$$
+B_V=\{w_z y':z\in C,\ y'\in V^\circ\}
+$$
+在 $E$ 上弱有界：给定 $x'$，其上界就是 $\sup_{z\in C}p_V(v_zx')<\infty$。所以 $B_V$ 在 $E$ 有界，并且 $\sup_{z\in C}p_V(v_zx')=p_{B_V}(x')$。这给所需等度连续性。
+
+取 $F$ 的可数零邻域基 $V_n$。$E$ 可度量，故可取 $t_n>0$ 使 $\bigcup_n t_n B_{V_n}$ 有界，例如调整 $t_n$ 使得在 $E$ 的前 $n$ 个定义半范数下 $t_n B_{V_n}$ 都受 $1$ 控制。其极集 $W$ 是 $E'_b$ 的零邻域，满足 $\sup_{x'\in W,z\in C}p_{V_n}(v_zx')\le1/t_n$。故 $D=\bigcup_{z\in C}v_z(W)$ 在 $F$ 有界，$D^\circ$ 是 $F'_b$ 的零邻域。对 $W\times D^\circ$，有 $\sup_{z\in C}|\langle z,u(x',y')\rangle|\le1$，从而对每个强半范数都有联合连续性。线性缩放及双线性给各点连续。
+
+**(b)** 取 $E=\mathbb R^{\mathbb N}$ 为积 Fréchet 空间，$F=\mathbb R^{(\mathbb N)}$ 为拓扑直和（有限维空间的严格归纳极限），$G=\mathbb R$。在 $E'=\mathbb R^{(\mathbb N)}$、$F'=\mathbb R^{\mathbb N}$ 上取 $u(x',y')=\sum_n x'_ny'_n$。它对相应弱拓扑分别连续，因为各单边求值由 $E$、$F$ 中一个向量给出。$F'_b$ 仍为乘积拓扑，因为 $F$ 的有界集只涉及有限坐标。故其任一零邻域都放过一个坐标的整条直线，而 $E'_b$ 的零邻域吸收该坐标的非零向量，$u$ 在这两个邻域的乘积上无界。因此不联合连续。
+
 ---

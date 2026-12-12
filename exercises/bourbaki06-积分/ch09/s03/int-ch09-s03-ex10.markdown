@@ -6,4 +6,14 @@ $\delta)$ 基数 $\leqslant \mathfrak{c}$ 的集合上的每个负担都是原�
 
 ## 解答
 
+由习题 9(a)，只需排除非零的弥散 $m$。反设存在此 $m$。对任一基数 $\le\mathfrak c$ 的子集 $B$，$m$ 的限制是弥散的，并由 $\delta$ 为原子，故 $m(B)=0$。特别对 $x<a$，$I(x)\cup\{x,a\}$ 测度为零。
+
+用题设的 $b,f_z,A_{x,y}$。固定 $x<a$，当 $y$ 遍历 $I(b)$ 时，$A_{x,y}$ 两两不交且并为 $\{z:x<z<a\}$，其测度为 $m(X)$。因为 $|I(b)|=\mathfrak c$，可对这族应用习题 9(c)，得
+$$
+m(X)=\sum_{y\in I(b)}m(A_{x,y}) .
+$$
+于是每个 $M_x$ 非空，并由有限总量只能可数。
+
+固定 $y$ 时，$A_{x,y}$ 随 $x$ 变化也两两不交：若某个 $z$ 同时落在两项内，则 $f_z$ 把两个不同的 $x\in I(z)$ 送到同一个 $y$，违背单射性。故 $N_y$ 至多可数，因为不交的正测度子集族至多可数。又每行 $M_x$ 非空，所以 $I(a)=\bigcup_{y\in I(b)}N_y$，其基数不超过 $\mathfrak c\cdot\aleph_0=\mathfrak c$（$\mathfrak c$ 至少可数无穷）。加回 $a$ 不改变此上界，与 $\beta$ 中 $\mathfrak c<\operatorname{Card}(X)$ 矛盾。
+
 ---

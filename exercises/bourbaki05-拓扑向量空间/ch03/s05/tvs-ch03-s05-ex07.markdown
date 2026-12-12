@@ -12,4 +12,8 @@ $\gamma)$ 当 $u$ 取遍 H 时，映射 $y \mapsto u(., y)$ （从 F 到 $\mathc
 
 ## 解答
 
+固定 $M$，其图像族等度连续的定义正是对每个 $W\ni0$ 有同一个 $V\ni0$ 使 $u(x,V)\subset W$ 对所有 $u\in H,x\in M$ 成立。这给出 $\alpha)\Leftrightarrow\beta)$。
+
+在 $\mathcal L_{\mathfrak S}(E;G)$ 中，给定 $M,W$ 时的一个零邻域约束是 $v(M)\subset W$。线性切片 $y\mapsto u(\cdot,y)$ 将共同的 $V$ 送入这一邻域，当且仅当 $u(M,V)\subset W$。对有限多个约束取 $V$ 的有限交，就得到映射族的等度连续性。从而 $\alpha)\Leftrightarrow\gamma)$，三者等价。交换 $E,F$ 得另一方向的定义，两方向同时成立就是 $(\mathfrak S,\mathfrak T)$ 等度亚连续。
+
 ---

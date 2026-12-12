@@ -18,4 +18,14 @@ $$
 
 ## 解答
 
+**a)** 鬼多项式递推给 $\Omega_0(X)=X$，且
+$$
+\Omega_n(X)=\frac{X-\sum_{i<n}p^i\Omega_i(X)^{p^{n-i}}}{p^n},
+$$
+所以这些是有理多项式并在 $\mathbf Q_p$ 上连续。对整数 $a$，$a\,1$ 在 $W(\mathbf Z)$ 的鬼分量全为 $a$。嵌入 $W(\mathbf Q)$ 后，由鬼映射的单射性，坐标正是 $\Omega_n(a)$，从而它们为整数。现用 $\mathbf Z$ 在 $\mathbf Z_p$ 中的稠密性及 $\mathbf Z_p$ 在 $\mathbf Q_p$ 中闭，得任意 $a\in\mathbf Z_p$ 时坐标都在 $\mathbf Z_p$ 中。
+
+**b)** 上述整数论证已给所求；$a\ge0$ 时 $a1$ 依定义是 $a$ 个单位元之和。
+
+**c)** 鬼像是对角映射 $a\mapsto(a,a,\ldots)$，故由单射性得环同态。对 $W(\mathbf F_p)=\mathbf Z_p$，内层 $F$ 逐坐标为 $p$ 次幂，等于恒等。习题 15 的外层鬼刻画即要求所有鬼分量都等于 $a$，因此两映射相同。
+
 ---

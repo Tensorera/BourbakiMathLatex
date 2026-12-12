@@ -8,4 +8,6 @@
 
 ## 解答
 
+设 $C=Z_{\mathfrak g}(\mathfrak a)$。它包含 $\mathfrak a$，且是理想。一旦 $C=\mathfrak a$，任何包含 $\mathfrak a$ 的交换子代数都必须包含在 $\mathfrak a$，故 $(c)\Rightarrow(b)\Rightarrow(a)$。若 $C\supsetneq\mathfrak a$，在幂零代数 $\mathfrak g/\mathfrak a$ 中应用第 3 题（a）至非零理想 $C/\mathfrak a$，取得它在中心内的一条直线。提升得 $\mathfrak a\subsetneq \mathfrak a+Kx\subseteq C$，且 $\mathfrak a+Kx$ 是理想。因 $[x,\mathfrak a]=0$，它交换，所以 $(a)$ 不成立。
+
 ---

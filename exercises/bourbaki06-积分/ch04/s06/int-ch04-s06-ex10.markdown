@@ -26,4 +26,21 @@ $$
 
 ## 解答
 
+**a)** 记 $D_s=|\mathbf a-s\mathbf b|$，则 $D_s\ge1-s$，且 $|\mathbf a-\mathbf b|\le D_s+(1-s)\le2D_s$。因为 $t^p\le t\le1$，向量 $\mathbf a-t\mathbf b$ 是 $\mathbf a-t^p\mathbf b$ 与 $\mathbf a-\mathbf b$ 的凸组合，所以 $D_t\le2D_{t^p}$。又 $D_t\le2$，从而 $D_t^p\le 2^{p-1}D_t\le2^pD_{t^p}$。另一方面，$1-t^p\le p(1-t)$，故 $D_{t^p}\le D_t+(t-t^p)\le(1+p)D_t\le3pD_t$。
+
+若 $|\mathbf y|\ge|\mathbf z|>0$，令 $\mathbf a=\mathbf y/|\mathbf y|,\ \mathbf b=\mathbf z/|\mathbf z|,\ t=|\mathbf z|/|\mathbf y|$，乘以上述各式中的 $|\mathbf y|^p$ 就得 (3)、(4)（在 (4) 中把 $|\mathbf y|^{p-1}$ 放宽为 $(|\mathbf y|+|\mathbf z|)^{p-1}$）。交换两向量处理另一种次序，零向量的情形直接成立。
+
+**b)** 定义 $T_s(v)=|v|^{s-1}v$ 且 $T_s(0)=0$。它是连续的，$T_{1/p}$ 与 $T_p$ 互逆，且 $|T_s(v)|=|v|^s$。因此可测性、映射到所称空间以及双射性均成立。对 $\mathbf f,\mathbf g\in\mathcal L_F^1$，将 (3) 用于 $T_{1/p}(\mathbf f),T_{1/p}(\mathbf g)$ 并积分，得
+$$
+N_p(T_{1/p}(\mathbf f)-T_{1/p}(\mathbf g))^p\le2^pN_1(\mathbf f-\mathbf g).
+$$
+这证明一致连续性。
+
+**c)** $p=1$ 时是恒等映射。若 $p>1$，由 (4) 和 Hölder，
+$$
+N_1(T_p(\mathbf f)-T_p(\mathbf g))
+\le3p\, N_p(\mathbf f-\mathbf g)(N_p(\mathbf f)+N_p(\mathbf g))^{p-1}.
+$$
+在每个界集上一致连续，故 $T_p$ 连续并与 b) 的双射互为连续逆映射。
+
 ---

@@ -10,4 +10,8 @@
 
 ## 解答
 
+**(a)** $(\mathfrak a:\mathfrak b)/\mathfrak a$ 是 $A/\mathfrak a$ 中被 $\mathfrak b$ 消去的子模。若它非零，由 Noether 性有某个伴随素理想，自动伴随于 $A/\mathfrak a$，且含 $\mathfrak b$。反向若 $\mathfrak b\subseteq\mathfrak p=\operatorname{Ann}(x+\mathfrak a)$，则该非零元素在上述子模内，故冒号理想严格较大。
+
+**(b)** $X\notin\mathfrak a$，但 $\mathfrak m X\subseteq (X)\cap\mathfrak m^2=\mathfrak a$。故 $\mathfrak m$ 正是 $X+\mathfrak a$ 的零化子（它极大且零化子为真），且 $\mathfrak a:\mathfrak m\ne\mathfrak a$。$A$ 整，故其正则模唯一的伴随素理想为 $0$，不含此极大理想。
+
 ---

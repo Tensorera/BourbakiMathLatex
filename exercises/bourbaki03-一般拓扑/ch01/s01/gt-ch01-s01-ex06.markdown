@@ -4,4 +4,6 @@
 
 ## 解答
 
+稠密集遇每个非空开集，故 $\operatorname{int}A\ne\varnothing$ 时会遇 $A$。若内部为空，$X\setminus A$ 遇所有非空开集，因而稠密且与 $A$ 不交。
+
 ---

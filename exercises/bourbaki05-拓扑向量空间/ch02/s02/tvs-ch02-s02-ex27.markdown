@@ -8,4 +8,14 @@
 
 ## 解答
 
+**a)** 固定 $a\in A$、$x_1\in X$，从 $a+x_n\in B+X$ 递归选择 $b_n\in B,x_{n+1}\in X$ 使 $a+x_n=b_n+x_{n+1}$。于是
+$$
+a+(x_1-x_{m+1})/m=\frac1m\sum_{n=1}^m b_n\in B.
+$$
+紧集 $X-X$ 在拓扑向量空间里有界，故左端趋于 $a$，用 $B$ 闭即得 $a\in B$。因此当 $A,B$ 均为非空闭凸集时，相等 $A+X=B+X$ 可双向消去 $X$。题面若只假设 $A,B$ 是任意非空子集，则后一句是假的，例如在实直线取 $A=\{0,2\},B=\{0,1,2\},X=\{0,1\}$，两和集都是 $\{0,1,2,3\}$。
+
+**b)** $\sigma$ 为 Hausdorff 距离，写 $S_\lambda=\{x:\|x\|\le\lambda\}$。对包含关系 $A\subset B+S_\lambda$、$B\subset A+S_\lambda$ 加上 $C$，保持成立；对所有 $\lambda>\sigma(A,B)$ 取下确界，得 $\sigma(A+C,B+C)\le\sigma(A,B)$。反之，若 $\lambda>\sigma(A+C,B+C)$，则 $A+C\subset(B+S_\lambda)+C$ 和相反包含成立。$B+S_\lambda,A+S_\lambda$ 闭且凸（紧集加闭集闭），由 a) 消去 $C$，得到反向不等式。
+
+**c)** 取差的形式对 $(A,B)$，约定 $(A,B)\sim(A',B')$ 当 $A+B'=A'+B$。由 a) 的可消去性可核对这是等价关系，并使逐坐标 Minkowski 加法成为交换群，以交换两坐标为取负。用正数同时伸缩两坐标作为正标量乘法，负标量再取负，零标量为零元。对凸集有 $sA+tA=(s+t)A$（$s,t\ge0$），这连同交换群法则给出实向量空间的公理。令 $\|[(A,B)]\|=\sigma(A,B)$；b) 使它与代表元无关，且由 $\sigma(A+C,B+D)\le\sigma(A,B)+\sigma(C,D)$、齐次性和距离分离性得范数。$A\mapsto[(A,\{0\})]$ 等距，且其像在加法与非负数倍下封闭，恰诱导所要求的运算。
+
 ---

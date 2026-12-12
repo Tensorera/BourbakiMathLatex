@@ -24,4 +24,15 @@ $$
 
 ## 解答
 
+**a)** 原文“或者”在所列全部条件下不成立。例如 $F=G=\mathbf R$、$M=\mathbf R$、$C=\mathbf R$，则 $M^\circ=C^\circ=\{0\}$，两候选者都不存在。精确的判据可由限制映射 $q:F\to M^*$ 看出。若 $C\cap\ker q\ne\{0\}$，第一种成立；否则第二种成立当且仅当 $q(C)\ne M^*$。的确，一个有限维适当凸锥的闭包仍适当，可取非零支承线性型，从而得到 $z_0\in M$ 在 $q(C)$ 上非负。反向直接。若 $C\cap\ker q=\{0\}$ 且 $q(C)=M^*$，对于 $u\in C$ 可找 $v\in C$ 使 $q(v)=-q(u)$，故 $u+v=0$，这迫使 $C$ 是向量子空间。因此若 $C$ 不含整直线且 $M\ne\{0\}$，原来的二择一结论成立。
+
+若两种性质同时成立，则 $\langle y_0,z_0\rangle=0$。取 $w\in G$ 使 $\langle y_0,w\rangle<0$（分离性）。每个 $t>0$ 都有 $z_0+tw\notin C^\circ$，因此 $z_0$ 不是代数内点；此步不需要额外的无直线条件。
+
+**b)** 令 $\Delta_m,\Delta_n$ 为两个概率单形，$C(\lambda)=\lambda A-B$。对双线性函数使用 II §5 第 27 题，有
+$$
+v(\lambda)=\max_{x\in\Delta_m}\min_{y\in\Delta_n}y^{\mathsf t}C(\lambda)x
+=\min_{y\in\Delta_n}\max_{x\in\Delta_m}y^{\mathsf t}C(\lambda)x.
+$$
+所有极值都取得，因为内层极值是有限个坐标仿射函数的最大或最小，外层定义域紧。记 $a_-=\min_{ij}a_{ij}>0$、$a_+=\max_{ij}a_{ij}$。对 $\mu>\lambda$，每一个双线性函数值的变化在 $(\mu-\lambda)a_-$ 与 $(\mu-\lambda)a_+$ 之间，故 $v$ 同样满足这两个变化界。因此它连续严格递增，自 $-\infty$ 到 $+\infty$，有唯一零点。$v(\lambda)\ge0$ 等价于存在 $x\in\Delta_m$ 使 $C(\lambda)x\ge0$，而 $v(\lambda)\le0$ 等价于存在 $y\in\Delta_n$ 使 $y^{\mathsf t}C(\lambda)\le0$。归一化不影响题中不等式，所以要求恰等于 $v(\lambda)=0$。
+
 ---

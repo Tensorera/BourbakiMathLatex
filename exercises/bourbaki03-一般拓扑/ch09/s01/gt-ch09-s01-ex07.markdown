@@ -8,4 +8,8 @@ b) 设 $f$ 是 $\mathbf{X}$ 到一个稠密子集 $\mathbf{X}'$ （紧空间 $\m
 
 ## 解答
 
+**a)** 由习题 5，$f:X\to K$ 关于 $\mathcal U_0$ 一致连续，再由习题 6，它关于 $\mathcal U_0^*$ 一致连续。$K$ 完备，故 $f$ 唯一延拓到 $\mathcal U_0^*$ 的完备化 $\beta X$。
+
+**b)** $\bar f$ 的像紧并包含稠密集 $X'$，所以是满射。若 $a\in\beta X$ 且 $\bar f(a)=f(b)$（$b\in X$），取 $X$ 中收敛于 $a$ 的网 $x_i$。则 $f(x_i)\to f(b)$，因其极限在子空间 $X'$ 中且 $f:X\to X'$ 是同胚，有 $x_i\to b$ 在 $X$ 中成立，故也在 $\beta X$ 中成立。Hausdorff 性给出 $a=b$。所以 $\bar f^{-1}(X')=X$，结合满性便得到所求余集等式。
+
 ---

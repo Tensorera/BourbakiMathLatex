@@ -14,4 +14,10 @@
 
 ## 解答
 
+**a)** 对 $0\le i<n-1$，$\sigma((X-x)x^i)=X^{i+1}-X^{i+1}=0$。对 $i=n-1$，利用 $P(x)=0$ 把 $x^n$ 写入标准基，得到 $\sigma((X-x)x^{n-1})=P(X)$。由 $A[X]$-线性得所求。
+
+**b)** 对 $Q=x^iP^*$ 用 a)，右边为 $\sigma(x^iP)=X^iP$。首一多项式 $P$ 非零因子，因此 $\widetilde\ell(x^iP^*)=X^i$。逐系数得 $\ell(b_j x^i)=\delta_{ij}$，所以题列为对偶基。$B\to B^*,b\mapsto b\ell$ 遂满射，且两者是同秩自由 $A$-模，故同构。
+
+**c)** 习题 7 给 $\operatorname{Tr}=\sum_i x^i b_i\ell=P^*(x)\ell$。对 $(X-x)P^*(X)=P(X)$ 求导并在 $X=x$ 代值，得 $P^*(x)=P'(x)$。
+
 ---

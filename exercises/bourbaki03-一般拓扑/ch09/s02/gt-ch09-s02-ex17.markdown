@@ -8,4 +8,8 @@ b) 证明乘积空间 $A \times B$ 不是可数紧的（注意 $A \times B$ 与 
 
 ## 解答
 
+**a)** 令 $\kappa=2^{2^{\aleph_0}}=|\beta\mathbb N|$。其可数无限子集的数目是 $\kappa$：上界由 $\kappa^{\aleph_0}=\kappa$，下界可固定可数无限子集并逐个加入外点。用初始序数 $\kappa$ 枚举它们为 $S_\xi$。每个 $\overline{S_\xi}$ 是无限闭集，由 §1 习题 12 c) 有基数 $\kappa$。递归从其中选两个互异的点 $p_\xi,q_\xi$，避开 $\mathbb N$、$S_\xi$ 以及此前已选的点；被禁止的集合始终少于 $\kappa$，故可行。令 $Q=\{q_\xi:\xi<\kappa\}$，令 $P=(\beta\mathbb N\setminus\mathbb N)\setminus Q$，于是 $P$ 包含所有 $p_\xi$，并且 $P,Q$ 分割余部。任何可数无限集 $S_\xi$ 都在两侧各有一个聚点，因所选两点在 $\overline{S_\xi}\setminus S_\xi$ 且空间是 $T_1$。因此任何点列在 $A=\mathbb N\cup P$ 或 $B=\mathbb N\cup Q$ 各自有聚点：要么某值重复无限次，要么其无限值集可取上述聚点。故 $A,B$ 可数紧且有要求的并交。
+
+**b)** $A\times B$ 与 $\beta\mathbb N$ 的乘积对角线之交为 $\{(n,n):n\in\mathbb N\}$，因而是无限闭离散子空间（各 $n$ 在 $\beta\mathbb N$ 中孤立）。按习题 14 a)，乘积不可数紧。
+
 ---

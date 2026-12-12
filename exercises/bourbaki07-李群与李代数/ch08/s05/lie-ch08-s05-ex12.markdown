@@ -10,4 +10,10 @@
 
 ## 解答
 
+交换子为
+$$
+\mathfrak a=\mathfrak h\oplus\bigoplus_{\alpha(A)=0}\mathfrak g^\alpha.
+$$
+消掉 $A$ 的根构成闭根子系，其根子代数半单，中心为 $\mathfrak h$ 中被这些根消掉的子空间。因此 $\mathfrak a$ 分裂约化。$\mathfrak h$、$s\mathfrak h$ 在其中都是分裂嘉当子代数，取 $u\in\operatorname{Aut}_e(\mathfrak a)$ 使 $us\mathfrak h=\mathfrak h$。可在其导出半单因子内选择生成 $u$ 的各幂零指数。对每个这样的幂零元 $x$，$\operatorname{ad}_{\mathfrak g}x$ 仍幂零，因为 $\mathfrak g$ 是该半单因子的有限维模。把各指数在 $\mathfrak g$ 上计算便得到延拓 $v$。每一因子都固定 $A$，所以 $t=vs$ 满足要求。如果 $s$ 为内型，则 $t$ 为内型且稳定 $\mathfrak h$，故其在 $\mathfrak h$ 上的作用属于 Weyl 群。
+
 ---

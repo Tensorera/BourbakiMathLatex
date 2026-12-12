@@ -4,4 +4,6 @@
 
 ## 解答
 
+只证 $\mathcal C_+$，反转顺序即得 $\mathcal C_-$。若 $A,B$ 互相避开对方的闭包，对每个 $x\in A$ 取半开基本邻域 $V_x=[x,r_x[$ 避开 $B$（可用无穷端点表示终段），对每个 $y\in B$ 取 $W_y=[y,s_y[$ 避开 $A$。若 $x<y$，因 $y\notin V_x$，$V_x$ 的每点小于 $y$，故与 $W_y$ 不交；若 $y<x$，交换两者。这使 $\bigcup_xV_x$ 与 $\bigcup_yW_y$ 成为不交开邻域。序拓扑 Hausdorff，其更细的 $\mathcal C_+$ 亦然，由习题 3 c) 得完全正规。
+
 ---

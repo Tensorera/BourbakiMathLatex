@@ -10,4 +10,6 @@ $$
 
 ## 解答
 
+设 $\operatorname{pr}_1A=E$。由 $A\subset G$ 和传递性，$G\circ A\subset G$。反过来，对 $(x,z)\in G$，可取 $y$ 使 $(x,y)\in A$。由 $xGy$、$xGz$ 得 $yGz$，故 $(x,z)\in G\circ A$。再若 $(x,z)\in G\cap(B\circ A)$，取 $y$ 使 $(x,y)\in A$、$(y,z)\in B$。同理，$xGy$ 及 $xGz$ 给出 $yGz$，所以 $(y,z)\in G\cap B$，得到 $(x,z)\in(G\cap B)\circ A$。反包含使用复合的单调性及 $G\circ A=G$。若 $\operatorname{pr}_2A=E$，把上面两式应用于 $A^{-1},B^{-1}$ 并取逆图，即得到另两式。
+
 ---

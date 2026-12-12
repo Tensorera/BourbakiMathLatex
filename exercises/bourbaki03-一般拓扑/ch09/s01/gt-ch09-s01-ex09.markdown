@@ -6,4 +6,8 @@ b) 假设族 $(f_{t})$ 是 X 到 K 中的所有连续映射（关于 C）构成�
 
 ## 解答
 
+**a)** 由所有 $f_\iota$ 关于 $\mathcal G$ 连续，$\mathcal G_0\subset\mathcal G$。题给子基的每个原像也属于 $\mathcal G_0$，故相等。对角映射 $F=(f_\iota)$ 将方体拓扑拉回为 $\mathcal G$，将方体一致结构拉回即可一致化。若 $X$ Hausdorff，不同点必在某个坐标上区分，否则具有同样的开邻域。故 $F$ 为拓扑嵌入。
+
+**b)** 任意紧 Hausdorff 空间 $Y$ 由其连续 $[0,1]$ 值函数嵌入方体。若 $g:X\to Y$ 关于 $\mathcal G$ 连续，则嵌入后每一坐标都是定义 $\mathcal G_0$ 族的一员，于是 $g$ 关于 $\mathcal G_0$ 连续。若 $\mathcal G$ 可一致化，则对每个点 $x$ 的邻域 $O$，选支配某个基本围域的生成伪度量 $d$（可为有限个的最大值），及 $\epsilon>0$，使 $d(x,y)<\epsilon$ 蕴含 $y\in O$。连续函数 $\min(1,d(x,\cdot)/\epsilon)$ 给出其 $[0,1/2[$ 原像这一 $\mathcal G_0$ 邻域，故 $\mathcal G_0=\mathcal G$。逆命题由方体一致结构的拉回得到。
+
 ---

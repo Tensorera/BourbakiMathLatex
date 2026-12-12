@@ -4,4 +4,11 @@
 
 ## 解答
 
+$H,K$ 皆为有限生成离散群，故 $H+K$ 可数。闭子群结构定理将 $H+K$ 分成某实向量子空间与离散格的直和。可数性迫使向量子空间为零，因此 $H+K$ 离散。所有这些离散群的秩等于其 $\mathbf Q$-跨度的维数。并且
+\[
+\operatorname{span}_{\mathbf Q}H\cap\operatorname{span}_{\mathbf Q}K
+=\operatorname{span}_{\mathbf Q}(H\cap K),
+\]
+因为对同时写成两种有理线性组合的向量，可乘一个公共正整数使它同时属于两个群。应用向量空间维数公式，即得所求等式。
+
 ---

@@ -22,4 +22,14 @@ $$
 
 ## 解答
 
+**a)** 取 $\mathfrak a=A[a_1,\ldots,a_r]$。因每个 $a_i$ 整，它是有限生成 $A$-模，分母可统一清除，故为分式理想，且被各 $a_i$ 稳定。若 $\mathfrak a\subset cA$，则 $\mathfrak a\subset ca_i^{-1}A$，故 $\widetilde{\mathfrak a}\subset ca_i^{-1}A$。取交得到 $\widetilde{\mathfrak a}a_i\subset\widetilde{\mathfrak a}$。
+
+**b)** $t\in\bigcap_i Aa_i^{-1}$ 等价于 $t\mathfrak b\subset A$，故 $y\in\widetilde{\mathfrak b}$ 意味着 $ty\in A$（用双冒号描述 $\widetilde{\mathfrak b}=A:(A:\mathfrak b)$）。再取 $u\in\widetilde{\mathfrak a}$。若主分式理想 $cA$ 包含 $\widetilde{\mathfrak a}$，a) 表明 $c^{-1}u a_i\in A$，所以 $c^{-1}uy\in A$。对所有 $cA$ 取交得 $y\widetilde{\mathfrak a}\subset\widetilde{\mathfrak a}$，即第二式。
+
+**c)–e)** 若 $A$ 为 Noether 环，则 $\widetilde{\mathfrak a}$ 是一个主分式理想中的子模，故有限生成。b) 及行列式技巧推出 $y$ 在 $A$ 上整，从而得到 c)。对 $z\ne0$ 及 $za_i$ 再用 c)，由于 $(z\mathfrak b)^{\sim}=z\widetilde{\mathfrak b}$，得到 d)；$z=0$ 时显然。对所有 $z\in\overline A:\overline A\mathfrak b$ 取交，得到较强的 $\widetilde{\mathfrak b}\subset\overline A:(\overline A:\overline A\mathfrak b)$。题印 e) 左侧仅为 $\mathfrak b$，这一包含本身没有 Noether 限制，直接由冒号理想的定义可知。
+
+一般整环中 c)、d) 不成立。取 $V=\mathbb F_{p^2}(u)[[t]]$、$M=tV$、$A=\mathbb F_p+M$，其中 $u$ 超越。$A$ 的分式域是 $\operatorname{Frac}(V)$，因为 $M\subset A$，任何 $v\in V$ 可表示为 $tv/t$。其整闭包为 $D=\mathbb F_{p^2}+M$：任何整元首先在整闭环 $V$ 中，其剩余类在 $\mathbb F_p$ 上代数，故属于 $\mathbb F_{p^2}$；反过来，$D$ 由在 $\mathbb F_p$ 上代数的常数和属于 $A$ 的元素组成。取 $\alpha\in\mathbb F_{p^2}\setminus\mathbb F_p$、$\mathfrak b=A+A\alpha$，则 $A:\mathfrak b=M$，因为可乘以 $\alpha$ 仍在 $A$ 的元素必须有零剩余。因此 $\widetilde{\mathfrak b}=A:M=V$：$V$ 稳定 $M$，而负 $t$-赋值的元不能将 $M$ 映入 $A$，因为可乘上适当 $t$ 幂及任意剩余系数。故 $u\in\widetilde{\mathfrak b}\setminus D$，取 $z=1$ 也反驳 d)。
+
+**f)** 若 $A$ 为 Noether 环，设 $\mathfrak p=\mathfrak P\cap A$。零理想情形显然，否则可取 $\mathfrak p$ 的有限生成族。对每个 $z\in\overline A:\mathfrak P$ 用 d)，得 $z\widetilde{\mathfrak p}\subset\overline A$，所以 $\widetilde{\mathfrak p}\subset\mathfrak P^{\sim_{\overline A}}=\mathfrak P$。又 $\widetilde{\mathfrak p}\subset A$，故等于 $\mathfrak p$。一般情形同一例子即反驳 f)：取 $D$ 的主理想 $\mathfrak P=tD$，则 $\mathfrak P\subset A$，而 $A:\mathfrak P=t^{-1}(A:D)=t^{-1}M$，所以 $(\mathfrak P\cap A)^{\sim}=tV\supsetneq tD$。
+
 ---

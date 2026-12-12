@@ -8,4 +8,6 @@
 
 ## 解答
 
+条件可限制到可解根基 $\mathfrak r$，由 §5 第 3 题，$\mathfrak r$ 交换。于是对 $x\in\mathfrak g,\ y\in\mathfrak r$，有 $[x,y]\in\mathfrak r$，继而 $[[x,y],y]=0$。由假设 $[x,y]=0$，故根基在中心，$\mathfrak g$ 约化。
+
 ---

@@ -10,4 +10,6 @@
 
 ## 解答
 
+取实李群 $G=\mathbb R\rtimes\{1,-1\}$，其中非平凡元对加法群作用为取负。其李代数是一维交换代数，而 $\operatorname{Ad}(x,\varepsilon)$ 在该直线上乘 $\varepsilon$。故广义单位本征空间在 $\varepsilon=1$ 的分支为一维，在 $\varepsilon=-1$ 的分支为零。两分支都是开集，函数 $r_{\operatorname{Ad}}$ 在各自上常值，故 $r_{\operatorname{Ad}}^0$ 也分别取 $1,0$。
+
 ---

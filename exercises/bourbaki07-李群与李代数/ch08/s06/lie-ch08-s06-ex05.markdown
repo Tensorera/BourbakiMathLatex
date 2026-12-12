@@ -10,4 +10,11 @@
 
 ## 解答
 
+固定标准最高权向量 $v$，PBW 给基 $v_n=X_-^nv$。由 $[H,X_-]=-2X_-$ 和 $[X_+,X_-]=-H$ 归纳得
+$$
+X_-v_n=v_{n+1},\quad Hv_n=(\lambda-2n)v_n,\quad
+X_+v_n=n(n-1-\lambda)v_{n-1}.
+$$
+以 $v_n\mapsto(-1)^n n!e_n$ 比较 §1 习题 2 即得同构。
+
 ---

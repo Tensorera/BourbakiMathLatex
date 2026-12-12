@@ -4,4 +4,6 @@
 
 ## 解答
 
+记 $H=\overline F$，它是闭向量子空间。对 $H$ 的任意零邻域，用 $E$ 中的闭零邻域 $D$ 缩小，再取 $V\in\mathfrak B$ 且 $V\subset D\cap F$，则 $\overline V\subset D\cap H$。反过来，$V$ 含某个开零邻域 $O$ 与 $F$ 的交；由 $F$ 在 $H$ 中稠密知 $O\cap H\subset\overline{O\cap F}\subset\overline V$。所以这些闭包恰是 $H$ 的零邻域基。每个零邻域都吸收单点，故任取一个 $\overline V$ 的线性张成已是 $H$，于是 $F_0=H$，$T_0$ 为原拓扑的限制。$H$ 完备且在 $F$ 上诱导 $T$。
+
 ---

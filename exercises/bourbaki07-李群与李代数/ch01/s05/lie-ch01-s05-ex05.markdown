@@ -8,4 +8,6 @@
 
 ## 解答
 
+商掉 $\mathcal D^n\mathfrak g$ 后，所考察的相邻商不变。此时 $\mathfrak g$ 可解，且其导出长度恰为 $n$：第 $n-1$ 项非零，若早先相邻两项相等则一直相等。特征零下 $\mathfrak h=\mathcal D\mathfrak g$ 幂零（§5 定理 1 的推论）。对 $1\le i\le n-2$，有 $\mathcal D^{i-1}\mathfrak h=\mathcal D^i\mathfrak g$ 不交换，因为 $\mathcal D^{i+1}\mathfrak g\ne0$。应用 §4 第 7 题（c），得到相邻商维数至少 $2^{i-1}+1$。
+
 ---

@@ -22,4 +22,17 @@ $$
 
 ## 解答
 
+令 $m=\mu(A)$。若 $m=0$ 或 $\varepsilon\ge1$，下界非正，结论直接成立。否则右平移满足
+\[
+\mu(A\triangle At^{-1})\longrightarrow0\quad(t\to e).
+\]
+对紧 $A$，先取稍大测度的开邻域 $O$；$t$ 小时 $At^{-1}\subset O$，而 $\mu(At^{-1})=\Delta_G(t)^{-1}\mu(A)\to\mu(A)$，故对称差趋零。一般可积 $A$ 从内由紧集逼近，且右平移对其误差乘 $\Delta_G(t)^{-1}$，此因子在单位元附近有界，便得到同样的结论。
+
+于是取 $U$，使 $t\in U$ 时 $\mu(A\setminus At^{-1})\le\varepsilon m/k$。若 $S=\{t_1,\ldots,t_k\}\subset U$，条件 $sS\subset A$ 等价于 $s\in\bigcap_iAt_i^{-1}$，其测度至少为
+\[
+\mu(A)-\sum_i\mu(A\setminus At_i^{-1})\ge(1-\varepsilon)m .
+\]
+
+题面提示的 $\mu(AU)\le(1-\varepsilon/(k-1))\mu(A)$ 不可能对 $m>0$、$k>1$ 成立，因为 $e\in U$；符号应为加号。并且计数的准确恒等式是 $\sum_{h=1}^k h\,\mu(M_h)=m\sum_{t\in S}\Delta_G(t)^{-1}$，因为每项贡献 $\mu(At^{-1})$，在幺模时才等于 $km$。若 $U$ 对称，仍有 $\sum_{h=1}^k\mu(M_h)\le\mu(AU)$。例如幺模且 $A$ 紧时，结合修正的加号界，利用 $h\le(k-1)(k-h)$（$h<k$）即可得到提示的最后估计。主结论的上述证明不需幺模，也包括 $k=1$。
+
 ---

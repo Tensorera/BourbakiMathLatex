@@ -4,4 +4,6 @@
 
 ## 解答
 
+令 $U_n=\bigcup_{j\ge n}A_j$，则 $B=\bigcap_nU_n$。各 $U_n$ 为可测集，并且可积：用有限并递增逼近，因整个空间的正测度有界而积分有共同上界。显然 $\mu(U_n)\ge\mu(A_n)\ge m$。$U_n$ 递减且 $\mu(U_1)<\infty$，故由从上连续性，$B$ 可积且 $\mu(B)=\lim_n\mu(U_n)\ge m$。
+
 ---

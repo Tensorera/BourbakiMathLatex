@@ -68,4 +68,28 @@ $$
 
 ## 解答
 
+以下 $r\ge1$；“第 $r$ 主部”按题文是模对角理想的 $r$ 次幂。记 $\dim_x X$ 为含 $x$ 的开邻域维数的下确界。在有限型域上谱中，它是经过 $x$ 的各不可约分支维数的最大值；特别对非闭点，它可以不同于局部环的 Krull 维数。题目 e) 第一式右端应带指定点 $\mathfrak p$。
+
+**a)** $B'\otimes_{A'}B'\cong(B\otimes_A B)\otimes_A A'$。对角理想由 $1\otimes b-b\otimes1$ 生成，换基后仍生成新对角理想。因此把商按左 $B$-模换基至 $B'$，正得到新张量环模其对角理想幂；同构在生成元上为题述公式。
+
+**b)** 在左侧局部化中，$s\otimes1$ 已为单位，而 $1\otimes s$ 与它相差模 $\delta^r$ 幂零的元素，所以也成为单位。这说明再局部化右因子不改变该商，所得恰是右侧主部。
+
+**c)** 写 $B=A[x_1,\ldots,x_t]/(f_1,\ldots,f_s)$，用 $z_i=1\otimes\bar x_i-\bar x_i\otimes1$ 表示对角生成元。于是主部为
+$$
+B[\mathbf z]/\big((\mathbf z)^r,\,f_j(\bar{\mathbf x}+\mathbf z)\ (1\le j\le s)\big).
+$$
+先模 $(\mathbf z)^r$ 得有限自由 $B$-模，再模掉由有限组 $f_j$ 与有限个基单项式的乘积生成的子模，故有限表示。在 $\kappa(\mathfrak p)$ 上取各截断的极限，就是 $\kappa(\mathfrak p)[[\mathbf z]]$ 模这些有限方程，局部完备且剩余域为该域。每个截断的维数是此完备环 $R$ 的 $\ell(R/\mathfrak m^r)$。
+
+由 Hilbert–Samuel 次数及标准分次 Noether 正规化，有
+$$
+\dim R\ge k \iff \ell(R/\mathfrak m^r)\ge \binom{r+k-1}{r-1}\quad\text{对一切 }r\ge1.
+$$
+具体地，若 $\dim R=d\ge k$，其标准分次相伴环在系数域无穷时可用 $d$ 个一次参数做正规化，故各次数的维数至少等于 $d$ 变量多项式环；有限域可先作纯超越换基，分次维数与 Krull 维数不变。反之 $d<k$ 时 Hilbert–Samuel 多项式次数不足，充分大的 $r$ 必不达界。由习题 9，各固定 $r$ 的集合闭，取交即得所称闭性。
+
+**d)** 把第二张量因子保留、左因子模 $\mathfrak m$ 后，仍由对角差元生成 $\mu$，故张量后的商为题示商。若 $A=k$ 为域、$\mathfrak m$ 极大，$B/\mathfrak m=K$ 是有限域扩张。$K\otimes_k B$ 的 $\mu$ 是剩余域为 $K$ 的极大理想，各模 $\mu^r$ 的商已是局部（根为 $\mu$，剩余的每个非零元可用有限几何级数求逆），故对它们取极限正是所写完备局部化。其维数等同原局部环；下面的 e) 的域上证明也给它恰为 $\dim_{\mathfrak m}B$。
+
+**e)** 基变换由 a) 化到 $A=k$ 为域的情形。记任意给定点的剩余域为 $K=\kappa(\mathfrak p)$，以 $Q$ 表示 $K\otimes_k B\to K$ 的核；d) 的截断与完备识别仍成立。我们证明该 $K$-有理点的局部环维数等于经过原点的最大分支维数。$B$ 的极小素 $\mathfrak l$ 的闭分支在换基后仍覆盖整个谱（其有限积是幂零），且换基的该分支过 $Q$ 当且仅当 $\mathfrak l\subseteq\mathfrak p$。对每个这样的 $D=B/\mathfrak l$，取 Noether 正规化 $k[\mathbf y]\hookrightarrow D$，变量数为 $d=\dim D$。$D$ 是有限无挠模，可清分母嵌入有限自由 $k[\mathbf y]$-模。换基到 $K$ 后仍无挠。因此 $K\otimes_k D$ 的极小素在 $K[\mathbf y]$ 上收缩为零（Noether 环的极小素由零因子组成），各整分支均有限整于 $K[\mathbf y]$，故等维 $d$。经过 $Q$ 的这些分支在该闭点有高度 $d$（域上有限型整代数的高度公式）。取所有经 $Q$ 分支的最大，得到 $\dim (K\otimes B)_Q=\dim_{\mathfrak p}B$；完备化不改变这个数。基换回来即为题旨。
+
+**f)** $B$ 有限表示时，c) 与 e) 给 $\{d\ge k\}$ 闭，故上半连续。一般将方程理想写成其有限生成子理想的滤过并。对任一点及其基底剩余域，原纤维方程在 Noether 的多项式环中有限生成，且来自某一个有限阶段（各生成元只需有限多个原方程）。因此该点处 $d=\inf_\alpha d_\alpha$，各 $d_\alpha\ge d$ 由取闭子纤维。于是 $\{d\ge k\}=\bigcap_\alpha\{d_\alpha\ge k\}$ 在原谱上闭，得结论。
+
 ---

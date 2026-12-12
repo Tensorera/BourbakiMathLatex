@@ -6,4 +6,6 @@
 
 ## 解答
 
+$B/\mathfrak pB=(A/\mathfrak p)[X]$ 是整环，故 $\mathfrak q=\mathfrak pB$ 为素理想。$B_{\mathfrak q}$ 的极大理想为 $\mathfrak q B_{\mathfrak q}=\mathfrak pB_{\mathfrak q}$。将商局部化时倒置 $(A/\mathfrak p)[X]$ 的所有非零元素，因此剩余域为 $\operatorname{Frac}((A/\mathfrak p)[X])=k(X)$。若 $A$ 是整闭整环，多项式环与其局部化均整闭，所以 $B_{\mathfrak q}$ 整闭。
+
 ---

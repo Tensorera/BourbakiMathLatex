@@ -10,4 +10,12 @@
 
 ## 解答
 
+令 $a_n$ 暂取 $0$，其余非相关坐标也可填零，记得到的第 $n$ 个鬼分量为 $v_n$。对每个素因子 $p\mid n$，由习题 29 再对 $\sigma_p(a_e)\equiv a_e^p\bmod pA$ 用习题 30(a) 的 $p$ 进版，得
+$$
+v_n\equiv \Phi_{n/p}(a^p)\equiv
+\Phi_{n/p}(\sigma_p(a))=\sigma_p(u_{n/p})
+\pmod {p^{w_p(n)}A}.
+$$
+换 $a_n$ 会把 $v_n$ 加上 $na_n$，所以 a) 等价于 $u_n-v_n\in nA$。而上式把 b) 识别为同一差属于所有 $p^{w_p(n)}A$；这些理想两两互素，交为其积 $nA$。若 $n=1$，没有条件，而 $a_1=u_1$ 总可取。
+
 ---

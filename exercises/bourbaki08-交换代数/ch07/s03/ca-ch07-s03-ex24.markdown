@@ -8,4 +8,16 @@
 
 ## 解答
 
+**(a)** 由于特征 $2$，$\Delta^2$ 是 $K$-导数。取 $x\notin K$，则 $E=K(x)$，而 $E$ 上的 $K$-导数由在 $x$ 上的值决定。故 $\Delta^2=a\Delta$，其中 $a=\Delta^2x/\Delta x$；比较 $\Delta\Delta^2$ 与 $\Delta^2\Delta$ 得 $\Delta(a)=0$，即 $a\in K$。若 $\Delta u=tu$，再次求导即得 $\Delta t=at+t^2$。反之，$t=0$ 时取 $u=1$。若 $t\ne0$ 且满足方程，导数 $D=t^{-1}\Delta$ 满足 $D^2=D$。选 $v$ 使 $u=Dv\ne0$，则 $Du=u$，亦即 $\Delta u/u=t$。
+
+**(b)** 除以 $\Delta x,\Delta y$ 的最大公因子，与此同时将 $t$ 除以同一元素，可假定 $f=\Delta x$、$g=\Delta y$ 互素。缩放后的导数仍把 $B$ 映入自身，因为 $\Delta(B)\subseteq(f,g)$ 在缩放前成立，并且其常量域仍为 $K$。写 $t=rf+sg$。由 (a) 和 $\Delta f=af,\Delta g=ag$，有
+$$
+f(\Delta r+r^2 f)=g(\Delta s+s^2 g).
+$$
+互素性给出 $b\in B$ 使 $\Delta r+r^2 f=bg$ 和 $\Delta s+s^2g=bf$。对这两个等式求导，并用 $\Delta^2=a\Delta$，得到 $(\Delta b)f=(\Delta b)g=0$，故 $\Delta b=0$。置 $h=rs+b$，则 $\Delta r+tr=hg$、$\Delta s+ts=hf$、$\Delta h=th$。于是展开
+$$
+u=1+rx+sy+hxy
+$$
+便得 $\Delta u=tu$：交叉项 $h(gx+fy)$ 成对抵消。且 $u\in1+\mathfrak m$，所以是单位。恢复原导数即得题意。这个单位公式也见 [Samuel, Lectures on Unique Factorization Domains, Lemma 5.1](https://mathweb.tifr.res.in/Documents/Publications/Lectures/tifr30.pdf#page=74)。
+
 ---

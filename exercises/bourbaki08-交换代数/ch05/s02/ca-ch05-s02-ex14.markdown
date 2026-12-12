@@ -10,4 +10,14 @@
 
 ## 解答
 
+**(a)** 令 $B=A[x^{-1}]$。若 $x\in B$，将 $x=a_0+a_1x^{-1}+\cdots+a_nx^{-n}$ 乘以 $x^n$ 就得到首一整方程，与假设矛盾。所以 $x^{-1}$ 在 $B$ 中不可逆，落在某个极大理想内。第二处“包含 $x$”应为“包含 $x^{-1}$”，因为 $x\notin B$。对任意这样的极大理想 $\mathfrak q$，$B/\mathfrak q$ 是域，且由 $A$ 的像与零元 $x^{-1}\bmod\mathfrak q$ 生成，故 $A/(\mathfrak q\cap A)$ 就是这个域。
+
+**(b)** $x$ 不能整于 $A$。$x^{-1}$ 也不能整于 $A$：若它满足首一方程，乘以适当的 $x$ 幂会把 $x^{-1}$ 表成 $x$ 的 $A$ 系数多项式，故由 $A$ 在 $A[x]$ 中整闭而属于 $A$，矛盾。现设有关系 $\sum_i a_i x^i=0$，且某个 $a_p\notin\mathfrak m$。除以 $x^p$，令
+$$
+b=a_p+\sum_{i>p} a_i x^{i-p}=-\sum_{i<p}a_i x^{i-p}.
+$$
+$ b\in A[x]\cap A[x^{-1}]$，由 §1 习题 5 整于 $A$，故 $b\in A$。按 (a) 取 $A[x^{-1}]$ 中含 $x^{-1}$ 的极大理想，收缩为 $\mathfrak m$；右式给出 $b\in\mathfrak m$。对 $x^{-1}$ 用同一个 (a)，取 $A[x]$ 中含 $x$ 的极大理想，收缩也为 $\mathfrak m$；左式给出 $b\equiv a_p\bmod\mathfrak m$，矛盾。因此每个关系的系数均在 $\mathfrak m$ 中。于是 $A[T]\to k[T]$ 的归约通过 $T\mapsto x$ 的商 $A[x]$，即得到所需同态。
+
+**(c)** 上述证明表明 $A[x]/\mathfrak mA[x]=k[T]$，因为 $A[T]\to A[x]$ 的核全在 $\mathfrak m A[T]$ 中。该商是整环而非域，故 $\mathfrak mA[x]$ 素且非极大。
+
 ---

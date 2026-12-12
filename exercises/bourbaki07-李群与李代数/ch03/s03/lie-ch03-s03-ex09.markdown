@@ -6,4 +6,12 @@
 
 ## 解答
 
+令 $H$ 为所有可逆上三角矩阵，$H'$ 为下单位三角矩阵。乘积
+$$
+\begin{pmatrix}a&b\\0&d\end{pmatrix}
+\begin{pmatrix}1&0\\u&1\end{pmatrix}
+=\begin{pmatrix}a+bu&b\\du&d\end{pmatrix}
+$$
+的右下角是非零的 $d$。反过来，给定右下角非零的可逆矩阵，取 $u$ 为左下角除以右下角，再取 $a$ 为行列式除以右下角，即得此分解。所以 $HH'$ 恰是右下角非零的可逆矩阵集合。它开且稠密（右下角为零的矩阵可小扰动得到非零右下角且保持可逆），但不含例如 $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$，故是严格子集。
+
 ---

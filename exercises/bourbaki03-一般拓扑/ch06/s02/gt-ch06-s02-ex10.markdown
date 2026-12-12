@@ -10,4 +10,10 @@ $$
 
 ## 解答
 
+写坐标为 $(u,v,w)\in\mathbf R^p\times\mathbf R^q\times\mathbf R^{n-p-q}$。条件是 $\|u\|^2=1+\|v\|^2$。于是
+\[
+(s,v,w)\longmapsto(\sqrt{1+\|v\|^2}\,s,v,w)
+\]
+是从 $\mathbf S_{p-1}\times\mathbf R^{n-p}$ 到所求曲面的连续双射，逆由将第一块除以其范数给出，故为同胚。通常题意有 $p\ge1$；若允许 $p=0$，方程无解。
+
 ---

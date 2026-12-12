@@ -12,4 +12,10 @@ $$
 
 ## 解答
 
+对 $y\in\mathfrak g$，逐个把 $x_j$ 换成 $[y,x_j]$ 后所得迹的和，正是
+$$
+\operatorname{Tr}\bigl[\operatorname{ad}y,\operatorname{ad}x_1\cdots\operatorname{ad}x_n\bigr]
+$$
+，因为伴随是李表示，且取交换子满足 Leibniz 法则。交换子的迹为零，即所需不变性；这里如同 Killing 形式，迹按有限维假设理解。
+
 ---

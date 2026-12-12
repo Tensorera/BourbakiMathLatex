@@ -14,4 +14,8 @@ $$
 
 ## 解答
 
+**(a)** 取 $M=\bigoplus_{\ell\ \mathrm{素数}}\mathbb Z/\ell\mathbb Z$。$M$ 为挠模，故 $M_{(0)}=0$；但其恒等同态在 $\operatorname{Hom}_{\mathbb Z}(M,M)$ 中的零化子为 $0$，因为没有非零整数被所有素数整除。因此 $0$ 是 Hom 的伴随素理想，却不在 $M$ 的支撑中。
+
+**(b)** 取 $E=\mathbb Q,F=\mathbb Z$。任一 $\mathbb Q\to\mathbb Z$ 的同态像中的元素都能被任意正整数整除，故像为零，Hom 的伴随素理想集合为空。但 $0$ 是 $\mathbb Z$ 的伴随素理想，且 $\mathbb Q_{(0)}\ne0$。
+
 ---

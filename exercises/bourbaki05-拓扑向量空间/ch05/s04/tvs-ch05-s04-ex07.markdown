@@ -18,4 +18,18 @@ $\gamma)$ 若 $\tilde{\mathbf{M}}$ 是 $\mathbf{M} \cap \mathbf{N}^{\circ}$ 在 
 
 ## 解答
 
+**a)** $(M+N^\perp)^\perp=M^\perp\cap N$，再取正交补就是前者闭包，立即得断言。
+
+**b)** 置 $A=M\cap N^\perp$、$X=\widetilde M$、$Y=(N^\perp)^\sim$、$D=M^\perp\cap N$，以及 $\varepsilon=\varepsilon(M,N)$。$A,D$ 彼此及与 $X+Y$ 正交，$X\cap Y=0$，且
+$$
+\sup_{\|x\|=\|y\|=1,\ x\in X,y\in Y}|\langle x,y\rangle|=\varepsilon
+$$
+（空项取零），因为投影到 $N^\perp$ 的 $X$ 向量自动垂直于 $A$。若 $\varepsilon<1$，由
+$\|x+y\|^2\ge\|x\|^2+\|y\|^2-2\varepsilon\|x\|\|y\|$
+得 $\|x\|,\|y\|\le(1-\varepsilon^2)^{-1/2}\|x+y\|$。所以和空间闭，且结合 a) 得所列直和。反之，若和空间闭，连续双射 $X\oplus Y\to X+Y$ 有界逆；若 $\varepsilon=1$，存在单位 $x_j\in X$，使它到 $Y$ 的距离趋零，取相反的投影作 $y_j$ 即违反有界逆。因此闭性和拓扑直和都等价于 $\varepsilon<1$。
+
+计算范数时，$x\mapsto d(x,Y)$ 在 $X$ 的单位向量上的下确界为 $\sqrt{1-\varepsilon^2}$（正交投影公式）。故当 $X,Y$ 均非零，两个斜投影的范数恰为 $(1-\varepsilon^2)^{-1/2}$，添上 $A,D$ 的正交分量仍然如此。题面指数的正号应改为负号；当某个投影的整个值域为零，它的范数为零，其余退化情况下每个非零投影的范数为 $1$。
+
+**c)** 互补空间交换不改变 $\varepsilon$，由习题 6 d)。所以把 b) 用于 $M^\perp,N^\perp$ 即得。
+
 ---

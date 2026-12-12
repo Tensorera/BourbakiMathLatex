@@ -28,4 +28,12 @@ $$
 
 ## 解答
 
+**a)** 用 $\Psi$ 把 $V^*$ 识别到 $V$，$\mathfrak o(\Psi)$ 对应到反对称张量，因此题述 $\theta$ 给同构。直接展开
+$\Psi(x,\theta(a\wedge b)y)=\Psi(x,a)\Psi(y,b)-\Psi(x,b)\Psi(y,a)$，
+即 $\Psi_2(x\wedge y,a\wedge b)$。取括号时 $\mathfrak o(\Psi)$ 保持 $\Psi$，所以括号等于在两个楔因子上的作用，给伴随等价。
+
+**b)** 定义中的张量到 Clifford 乘法，把 $\theta(a\wedge b)$ 送到 $f=\tfrac12(ab-ba)$。用 $ab+ba=\Psi(a,b)$ 展开可得 $[\tfrac12(ab-ba),v]=a\Psi(b,v)-b\Psi(a,v)$，给 (iii)。括号对乘积为导子，直接对 $ab-ba$ 的两个因子作括号并用 a) 的等变性，得 (iv)。每个偶次 Clifford 单项式都是二次乘积的积，而 $ab=f(\theta(a\wedge b))+\Psi(a,b)/2$，所以这些像生成有单位的偶代数，给 (v)。
+
+**c)** 令 $\tau(x)=(-1)^{p(p+1)/2}x$ 对 $p$ 次齐次项，$\Phi(x,y)$ 即 $\tau(x)\wedge y$ 的顶次系数。$\tau$ 是楔代数的反自同构，且在一次为负，所以外乘算子对 $\Phi$ 斜伴随。对收缩 $\iota$，$\tau(\iota x)=(-1)^p\iota\tau(x)$。若 $\deg x+\deg y=l+1$，对零元 $\tau(x)\wedge y$ 取收缩，用导子法则恰得 $\Phi(\iota x,y)+\Phi(x,\iota y)=0$；其他次数自动为零。因此两个各向同性空间给出的算子都斜伴随。在奇维构造中，由 $v\mapsto e_0v$ 的 Clifford 同构，这些一次算子对应含 $e_0$ 的二次生成元；其余二次生成元由括号及标量关系得到。因此整个 $\rho(\mathfrak g)$ 保持 $\Phi$。
+
 ---

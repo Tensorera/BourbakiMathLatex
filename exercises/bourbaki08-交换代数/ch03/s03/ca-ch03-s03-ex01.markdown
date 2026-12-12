@@ -14,4 +14,19 @@ $$
 
 ## 解答
 
+**(a)** 对正整数 $i$，模 $\mathfrak b$ 有
+$$
+Y_i c=Y_i\sum_{n>i}X_n^{p^n}
+=Y_i\left(\sum_{n>i}X_n^{p^{n-i}}\right)^{p^i}.
+$$
+前 $i$ 项被题定单项式关系消掉，后一等式是特征 $p$ 的 Frobenius 等式，可逐次比较有限次数的系数。因此 $Y_i c\in\mathfrak n^{p^i+1}\cap Ac$。它不在 $\mathfrak n^2c$ 中：若等于 $ac$ 且 $a\in\mathfrak n^2$，可取 $a$ 的代表常数及一次部分皆零。比较 $Y_iX_{i+1}^{p^{i+1}}$ 的系数，在 $Y_i c$ 中为 $1$，在 $ac$ 中则为 $0$，因为 $\sum_n X_n^{p^n}$ 中唯一可能贡献此单项式的是 $n=i+1$，所缺一次系数为 $Y_i$。该单项式不被任何生成 $\mathfrak b$ 的单项式整除，故系数比较在商中有效：取闭包不改变那些系数，它们关于 $\mathfrak m$-进拓扑连续。对任意 $k$ 取 $p^i+1\ge k$ 即得所求。题列等式的左边包含于 $\mathfrak n^2c$，右边却有上述不在其中的元素，故不成立。
+
+**(b)** 方零扩张中 $(a,x)$ 可逆等价于 $a$ 可逆，故 $\mathfrak r'=\mathfrak n\times A$、$\mathfrak r=\mathfrak n\times Ac=\mathfrak r'\cap C$。$C'$ 由 $(1,0),(0,1)$ 生成作为 $C$ 模。对 $k\ge1$，
+$$
+(\mathfrak r')^k\cap C=\mathfrak n^k\times(\mathfrak n^{k-1}\cap Ac),
+\qquad
+\mathfrak r^k=\mathfrak n^k\times\mathfrak n^{k-1}c .
+$$
+两式来自乘积只能使用至多一个方零分量。内在拓扑较细，且 (a) 给出任意深的诱导邻域仍不包含于 $\mathfrak r^3$，故严格较细。
+
 ---

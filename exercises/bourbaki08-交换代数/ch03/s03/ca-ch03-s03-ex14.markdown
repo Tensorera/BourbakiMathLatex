@@ -14,4 +14,28 @@
 
 ## 解答
 
+记 $D=K[[X,Y]]$、$R=K[Y]_{(Y)}$，则 $B=R+XD$，而 $\hat{\mathfrak m}=(X,Y)D$。
+
+**(a)** 模 $X$ 将 $A$ 送入 $R$，故 $A\subseteq B$。若 $b\in B$ 常数项非零，它在 $D$ 中的逆模 $X$ 为 $b(0,Y)^{-1}\in R$，故逆在 $B$ 内；常数项为零者构成唯一极大理想 $\mathfrak n=YR+XD$。直接比较模 $X$ 给
+$$
+B\cap\hat{\mathfrak m}^k=Y^kR+X\hat{\mathfrak m}^{k-1}.
+$$
+对次数为 $k$ 而含 $X$ 的单项式 $X^{i+1}Y^j$，乘任意 $d\in D$ 时，可将 $d$ 写为 $d_0+Xh+Yg(Y)$，其中 $d_0\in K$。前两项的和在 $B$，而第三项可写作 $X^iY^{j+1}\cdot Xg(Y)$，系数仍在 $B$。故右端包含于 $(X,Y)^kB$，反向显然。取 $k=1$ 得 $\mathfrak n=B\mathfrak m$，所有 $k$ 的等式给出诱导拓扑。$B$ 含稠密的 $A$，所以 $\hat B=D$。
+
+**(b)** $Xf(X,Y)=Xf(0,Y)+X^2h$，两项均在题定理想，故 $\mathfrak b=XD=B\cap XD$。$\mathfrak b/X\mathfrak b\simeq K[[Y]]$，其 $B$ 作用经 $R$；$K[[Y]]$ 不是有限生成 $R$ 模，否则模 $Y$ 的类由 $1$ 生成，Nakayama 便给 $K[[Y]]=R$，而例如有任意长零系数间隔后接非零项的间隙级数 $\sum_{j\ge2}Y^{j!}$ 不是有理函数（有理级数的系数从某一步起服从固定长度的线性递推）。所以 $\mathfrak b$ 非有限生成，尽管由 (a) 得 $\operatorname{gr}B=\operatorname{gr}D=K[x,y]$ 及 $B/\mathfrak n=K$。由于 $B$ 在 $D$ 稠密，$XB$ 在 $XD$ 稠密，且 $XD$ 闭；而 $XB$ 不含 $Xf(Y)$ 若 $f(Y)\notin R$。于是 $XB$ 的闭包为 $\mathfrak b$，大于自身。
+
+$D$ 作为 $B$ 模不平坦，否则它由 $\mathfrak nD\ne D$ 和 $B$ 局部而忠实平坦，理想 $XB$ 扩张后应收缩回 $XB$，但收缩是 $\mathfrak b$。原书第 249 页还断言 $B$ 非平坦 $A$ 模；实际上 $B$ 在 $A$ 上平坦。确有正合列 $0\to B\to D\to K[[Y]]/R\to0$。末项是 $K(Y)$ 向量空间：对任意 $0\ne r\in R$，乘 $r$ 在该商单射（形式级数若与 $r$ 的积有理，自己也有理），且满射（$r$ 是单位乘 $Y^j$，从任一级数减去前 $j$ 次的多项式即可除以 $Y^j$）。又 $K(Y)=A_{(X)}/X A_{(X)}$ 在 $A$ 上有长度一的平坦解消 $0\to A_{(X)}\xrightarrow{X}A_{(X)}\to K(Y)\to0$。所以末项的二阶 Tor 为零，$D$ 是 Noether 环 $A$ 的完备化而平坦，Tor 长正合列遂令 $B$ 平坦。
+
+**(c)** 令 $P_j$ 为 $f$ 的次数截断，$X(f-P_j)$ 在诱导拓扑趋零。模 $X^2D$，$\mathfrak c$ 对应于 $X(R+Rf)$，而 $\mathfrak n\mathfrak c$ 的像在 $XY(R+Rf)$。$1,f$ 在 $K(Y)$ 上独立，故 $-P_j+f$ 的 $f$ 系数 $1$ 不能属于 $YR$。所以这列不在内在 $\mathfrak n$-进拓扑趋零，严格性成立。
+
+原书明确指定用内在 $\mathfrak n$-进完备化 $\hat{\mathfrak c}$；所述非单射性对这个目标却不成立。由正合列 $L\to B^2\to\mathfrak c\to0$，后一箭头 $(a,b)\mapsto X(a+bf)$，关系模为
+$$
+L=\{(-bf,b):b\in XD\}.
+$$
+因为从 $a+bf=0$ 模 $X$ 得 $a_0+b_0 f=0$ 且 $a_0,b_0\in R$，从而 $b_0=0$；反向每个 $b\in XD$ 都给出关系。这个 $L$ 已是 $D^2$ 的闭 $D$-子模，所以 $D\otimes_B\mathfrak c\simeq D^2/L$。此外，$B^2/L$ 的内在进拓扑正是从 $D^2/L$ 诱导，因为 $(\hat{\mathfrak m}^kD^2+L)\cap B^2=\mathfrak n^kB^2+L$。它在 $D^2/L$ 中稠密，而后者为完备 Noether 环 $D$ 的有限模，故 $\hat{\mathfrak c}\simeq D^2/L$，典范映射同构。
+
+若将目标换成按**诱导拓扑**完备化所得的 $XD$，典范映射由同式 $(a,b)\mapsto X(a+bf)$ 给出，核为 $\{(-bf,b):b\in D\}/L\simeq D/XD$。此时两给定张量的差确实是一个非零核元。
+
+**(d)** 此小题按原文取 $\mathfrak c_i= X f_i B$，其中 $1,f_1,f_2$ 在 $K(Y)$ 上线性无关。乘 $Xf_i$ 在 $D$ 中恰使 $(X,Y)$ 阶数增加 $1$，因为 $f_i$ 为单位且 $\operatorname{gr}D$ 为整环；结合 (a)，每个 $\mathfrak c_i$ 的内在与诱导拓扑相同。其在 $D$ 中的闭包均为 $XD$。若 $Xf_1b_1=Xf_2b_2$，除以 $X$ 再模 $X$，独立性令 $b_1,b_2\in XD$。反之 $X^2D\subseteq\mathfrak c_i$，因为 $f_i$ 为单位且 $XD\subseteq B$。故 $\mathfrak c_1\cap\mathfrak c_2=X^2D$，是闭的且小于两个闭包的交 $XD$。又 $b\in\mathfrak c_1:\mathfrak c_2$ 等价于 $bf_2/f_1\in B$，模 $X$ 同样令 $b\in XD$，而这样的 $b$ 均符合条件。故冒号理想的闭包为 $XD$，严格小于 $XD:XD=D$。
+
 ---

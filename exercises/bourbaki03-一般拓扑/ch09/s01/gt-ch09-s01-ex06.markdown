@@ -6,4 +6,8 @@ b) 设 K 是一个紧空间。证明每个关于 U 一致连续的映射 $f: X \
 
 ## 解答
 
+**a)** 记 $\mathcal F$ 为所有 $\mathcal U$-一致连续的 $X\to[0,1]$ 映射。给定点 $x$ 及其邻域 $O$，可取定义 $\mathcal U$ 的连续伪度量 $d$ 和 $\epsilon>0$，使 $d(x,y)<\epsilon$ 蕴含 $y\in O$。这里可以用有限个生成伪度量适当缩放后的最大值代替它们。函数 $\min(1,d(x,\cdot)/\epsilon)$ 属于 $\mathcal F$，在 $x$ 为零而在 $X\setminus O$ 上为一，故由 $\mathcal F$ 诱导的拓扑恰为原拓扑，且 $\mathcal U^*$ 分离。对角映射 $X\to[0,1]^{\mathcal F}$ 将它一致嵌入一个紧一致空间，故预紧。
+
+**b)** 紧 Hausdorff 空间 $K$ 上的连续 $[0,1]$ 值函数分离点。对角映射将 $K$ 同胚嵌入方体，因紧空间具有唯一相容一致结构，它也是一致嵌入。因此若 $f:(X,\mathcal U)\to K$ 一致连续，每个坐标函数与 $f$ 的复合均在 $\mathcal F$ 中，故 $f:(X,\mathcal U^*)\to K$ 一致连续。若 $\mathcal V$ 是比 $\mathcal U$ 粗的预紧一致结构，把 $X$ 先取分离商再映到其紧完备化 $K$。这个映射关于 $\mathcal U$ 一致连续，且拉回 $K$ 的一致结构就是 $\mathcal V$。刚证的结论遂给出 $\mathcal V\subset\mathcal U^*$，包括不分离的 $\mathcal V$。
+
 ---

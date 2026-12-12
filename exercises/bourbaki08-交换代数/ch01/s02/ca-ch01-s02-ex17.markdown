@@ -18,4 +18,8 @@
 
 ## 解答
 
+$(\alpha)\Rightarrow(\beta)$：对生成元个数归纳，第 16 题给出主右理想的结论。若已有 $e^2=e$ 且前若干生成元的理想为 $eA$，添加 $a$ 后的理想等于 $eA\oplus (1-e)aA$。第二项据 $(\alpha)$ 由幂等元 $f$ 生成，且包含在 $(1-e)A$ 内。投影 $x\mapsto fx$ 限制到 $(1-e)A$ 仍是到 $fA$ 的回缩，所以新理想是 $A_d$ 的直因子。
+
+$(\beta)\Rightarrow(\gamma)$：任意左模与各有限生成右理想的包含张量后仍单射，因为这些包含分裂；理想平坦判别法即给左平坦性。由 $(\gamma)$ 对左商 $A/Aa$ 张量 $aA\hookrightarrow A$，第 16 题中的核公式给 $aA\cap Aa=aAa$，故 $a\in aAa$，得到 $(\alpha)$。$a\in aAa$ 对反环是同一条件，因此以上等价也给出 $(\alpha)\Leftrightarrow(\delta)$。
+
 ---

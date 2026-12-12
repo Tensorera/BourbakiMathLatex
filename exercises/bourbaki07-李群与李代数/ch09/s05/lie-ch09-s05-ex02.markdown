@@ -10,4 +10,16 @@ $^{*}b)$ 证明群 $\pi_{2}(G)$ 为零。
 
 ## 解答
 
+**a)** 由覆盖提升定理，将 $u$ 提升为 $(a,x):E\to (G/T)\times\mathfrak t_r$。令 $\varphi:G/T\times\mathfrak t\to G$ 为 $\varphi(gT,X)=g\exp(X)g^{-1}$。由于 $T$ 中元素与 $\exp X$ 交换，映射定义良好。从 $u$ 到常值 $e$ 的同伦为
+$$
+(y,t)\longmapsto\varphi\bigl(a(y),(1-t)x(y)\bigr),
+\quad 0\le t\le1 .
+$$
+
+**b)** 对每个根 $\alpha$，记 $H_\alpha$ 为 $T$ 与根子群 $S_\alpha$ 生成的紧子群，其维数为 $\operatorname{rk}G+2$。它逐点中央化 $\ker(\alpha:T\to\mathbb U(1))$，故定义光滑映射
+$$
+(G/H_\alpha)\times\ker\alpha\longrightarrow G,\qquad (gH_\alpha,k)\longmapsto gkg^{-1}.
+$$
+源的维数为 $\dim G-3$（允许 $\ker\alpha$ 有有限个分支）。这些有限个映射的像覆盖全部非正则元素，因为每个元素共轭到 $T$，而在 $T$ 中非正则恰有某一根取值 $1$。将任意球面映射光滑化；由带参数横截性（参数取在 $G$ 中左平移）可任意小地平移，使它与这些映射同时横截。源维数与 $2$ 的和小于 $\dim G$，故所有交点都消失。小平移给出同伦，于是可用 a) 消去球面映射。在以群单位元为基点时，也可沿同伦逐时乘以基点像的逆来固定基点。故 $\pi_2(G)=0$。
+
 ---

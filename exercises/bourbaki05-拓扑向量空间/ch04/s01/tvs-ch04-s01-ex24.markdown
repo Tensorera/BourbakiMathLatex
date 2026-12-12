@@ -4,4 +4,6 @@
 
 ## 解答
 
+每个转置 $f_\alpha':E'\to E_\alpha'$ 对相应的弱拓扑连续，因为对任意 $x\in E_\alpha$，$\langle x,f_\alpha'u\rangle=\langle f_\alpha x,u\rangle$。故每个绝对凸弱紧集 $K\subset E'$ 的像 $f_\alpha'(K)$ 绝对凸弱紧。Mackey 半范数满足 $p_K(f_\alpha x)=p_{f_\alpha'(K)}(x)$，它按假设在 $E_\alpha$ 上连续。因此所有 $f_\alpha$ 在目标赋 $\tau(E,E')$ 时连续。$T$ 的最细性给 $\tau(E,E')\le T$，而 $T$ 与该对偶相容，故 $T\le\tau(E,E')$。
+
 ---

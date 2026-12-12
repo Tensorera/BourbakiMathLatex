@@ -6,4 +6,12 @@
 
 ## 解答
 
+若 $f$ 连续，则由 $g$ 凹且 $g\ge f$，对每个有限重心表示 $x=\sum_j\lambda_j x_j$ 有
+$$
+g(x)\ge\sum_j\lambda_j g(x_j)\ge\sum_j\lambda_j f(x_j).
+$$
+由练习 38 e)，取上确界即得 $g\ge f'=\tilde f$。
+
+一般地，取 $\varepsilon>0$，把 $f$ 写成连续上界 $f_\alpha$ 的递减定向下包络，见练习 38 b)。因 $g$ 下半连续，开集 $\{x:f_\alpha(x)<g(x)+\varepsilon\}$ 递增覆盖紧集 $X$，故某一个已覆盖 $X$。此时 $g+\varepsilon$ 是 $f_\alpha$ 的凹上界。用连续情形及包络的单调性，得 $g+\varepsilon\ge\widetilde{f_\alpha}\ge\tilde f$。令 $\varepsilon\downarrow0$ 即得结论。
+
 ---

@@ -10,4 +10,10 @@
 
 ## 解答
 
+记 $\mathfrak{sl}_2$ 的最高权 $j$ 的单模为 $L(j)$。题中的三维模是自对偶的 $L(2)$。由 Clebsch–Gordan 分解，$\operatorname{End}(L(2))$ 作为 $\mathfrak s$-模为
+$$
+L(2)\otimes L(2)^*\simeq L(4)\oplus L(2)\oplus L(0).
+$$
+其中 $L(0)$ 是标量直线，迹零子空间为前两项。嵌入的 $\mathfrak s$ 是三维伴随单模，故正是唯一的 $L(2)$ 因子。因此 $\mathfrak g/\mathfrak s\simeq L(4)$ 简单，含 $\mathfrak s$ 的稳定子空间只有所列的两个。任何含 $\mathfrak s$ 的子代数必在其伴随作用下稳定，所以 $\mathfrak s$ 是极大真子代数。
+
 ---

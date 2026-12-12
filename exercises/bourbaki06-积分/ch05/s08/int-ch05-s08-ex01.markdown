@@ -4,4 +4,14 @@
 
 ## 解答
 
+令 $\lambda=\mu\otimes\mu'$。每个非负 $f\in\mathcal K(T)$ 满足
+\[
+\int f\circ\operatorname{pr}_1\,d\lambda
+=\int_T f\,d\mu\int_{T'}1\,d\mu'
+=a\int_T f\,d\mu,
+\]
+由非负函数的乘积积分公式。给定 $T$ 中紧集 $K$，以这样的 $f$ 控制 $\mathbf1_K$，即知其原像的上积分有限，所以投影为 $\lambda$-适当，像测度是 $a\mu$。
+
+例如取两因子均为 $[0,1]$ 且均取 Lebesgue 测度，另取一个 Lebesgue 不可测集 $V\subset[0,1]$。$V\times\{0\}$ 包含于乘积零集 $[0,1]\times\{0\}$，而其投影是 $V$。
+
 ---

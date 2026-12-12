@@ -4,4 +4,6 @@
 
 ## 解答
 
+含有空图的复合没有任何中间见证，所以 $\varnothing\circ G=G\circ\varnothing=\varnothing$。若 $(x,y)\in G$，则 $(x,x)\in G^{-1}\circ G$，以 $y$ 为中间点。因此这个复合为空便迫使 $G$ 为空，反向由第一式得出。
+
 ---

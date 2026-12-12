@@ -4,4 +4,6 @@
 
 ## 解答
 
+选有限 $J$ 使 $\sum_{i\notin J}\|a_i-e_i\|^2<1$。对有限支撑坐标定义 $U$ 如题。Cauchy–Schwarz 给 $\|U-I\|\le(\sum_{i\notin J}\|a_i-e_i\|^2)^{1/2}<1$，故延拓并由 Neumann 级数可逆。令 $W$ 为 $\{a_i:i\notin J\}$ 的闭张成，则 $W=U(\overline{\operatorname{span}}\{e_i:i\notin J\})$，余维 $|J|$。拓扑独立性说明其余 $a_j$ 在 $E/W$ 的像线性无关，否则某个 $a_j$ 落入其余向量的闭张成。它们数目恰为余维，因此张成商，得到全族完全。
+
 ---

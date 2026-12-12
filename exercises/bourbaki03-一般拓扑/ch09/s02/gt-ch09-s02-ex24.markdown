@@ -6,4 +6,12 @@ b) 反之，设 X 是一个可度量化空间，A 是 X 的一个子集，使得
 
 ## 解答
 
+**a)** 写 $A=\bigcap_n U_n$，其中 $U_n$ 开。设 $h_n(x)=d(x,X\setminus U_n)$，若余集空则置 $h_n=1$。于是 $U_n=\{h_n>0\}$。映射 $x\mapsto(x,(1/h_n(x))_n)$ 将 $A$ 同胚嵌入 $X\times\mathbb R^{\mathbb N}$，像由闭条件 $t_nh_n(x)=1$ 定义。赋乘积以完备度量
+\[
+D((x,s),(y,t))=d(x,y)+\sum_{n\ge1}2^{-n}\min(1,|s_n-t_n|).
+\]
+这度量的完备性由坐标完备性与可任意小的尾和得到。拉回到闭图像给出 $A$ 的相容完备度量，其一致结构细于由 $d$ 诱导的结构。
+
+**b)** 固定 $X$ 的相容度量 $\delta$。在 $\bar A$ 中，令 $G_n$ 为拥有一个相对开邻域 $U$ 使得 $\operatorname{diam}_d(U\cap A)\le 1/n$ 的所有点。它们相对开，且因 $d$ 相容而包含 $A$。若 $x\in\bigcap_n G_n$，取 $a_k\in A$ 在 $\delta$ 意义下趋于 $x$。对每个 $n$，尾项同在一个上述 $U$，故 $(a_k)$ 是 $d$-柯西列。它在 $A$ 中收敛，由拓扑相容性，其 $\delta$ 极限就是该点，故 $x\in A$。所以 $A=\bar A\cap\bigcap_n O_n$，其中 $O_n$ 是 $G_n$ 在 $X$ 的开代表，而度量空间的闭集 $\bar A$ 本身为 $G_\delta$。空集情形直接成立。
+
 ---

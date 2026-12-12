@@ -6,4 +6,6 @@
 
 ## 解答
 
+令 $B=S^{-1}A$。任何 $B$-模 $M$ 也可视为 $A$-模，并有 $S^{-1}M=M$。取 $M$ 的一个投射 $A$-模分解。局部化正合，且投射模是自由模的直和因子，局部化后仍投射，所以得到同长度的 $B$-投射分解。故 $\operatorname{pd}_B M\le\operatorname{pd}_A M$，对 $M$ 取上确界得到 $\operatorname{dh}(B)\le\operatorname{dh}(A)$。
+
 ---

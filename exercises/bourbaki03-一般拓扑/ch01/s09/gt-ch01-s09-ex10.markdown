@@ -4,4 +4,8 @@
 
 ## 解答
 
+设 $A\subset X$，把 $A$ 的任一相对开覆盖写为 $(A\cap U_i)$，其中 $U_i$ 在 $X$ 中开。令 $O=\bigcup_iU_i$，这是一开子空间，其中 $(U_i)$ 为开覆盖。由假设它有局部有限开加细，限制到 $A$ 仍是局部有限开加细，故 $A$ 仿紧（它继承 Hausdorff 性）。
+
+具有可数基的局部紧空间及其开子空间正则而 Lindelöf，故仿紧。具体对一个开覆盖，逐点取开邻域 $V\subset\overline V\subset U$，其中 $U$ 是某覆盖成员，再取可数子覆盖 $V_n$，记对应的 $U_n$。开集 $W_n=U_n\setminus\bigcup_{k<n}\overline V_k$ 覆盖，因为每点第一次落入某个 $U_n$ 时未被先前的 $\overline V_k$ 删掉。全族局部有限，因为每点落入某个 $V_m$，而 $V_m$ 避开所有 $W_n$，$n>m$。再用首段结论。
+
 ---

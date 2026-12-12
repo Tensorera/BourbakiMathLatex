@@ -12,4 +12,8 @@
 
 ## 解答
 
+**(a)** 增广理想 $I$ 由 $f-1$（$f\in F$）张成，而 $g(f)-1$ 的正次数从至少一次开始，故 $\tilde g(I^n)\subset\widehat A_n(X)$。反向以自由结合代数同态 $A(X)\to K[F]$ 将字母 $x$ 送到 $x-1$，则次数至少 $n$ 的项送入 $I^n$。所以它给出从 $\widehat A/\widehat A_n=A/\bigoplus_{j\ge n}A_j$ 到 $K[F]/I^n$ 的同态。两方向在生成元上复合为恒等（在群代数的商中既固定 $x$，也固定其逆），故互逆。对 $n$ 取逆极限，得到 $\widehat A$ 与所给滤过的 Hausdorff 完备化同构。
+
+**(b)** 固定任一素数 $p$。本节命题 3 对这个固定 $p$ 给出自由群的剩余有限 $p$ 性。因此 §4 第 6 题 (e) 在固定素数这一充分假设下适用，得到 $\bigcap_n I^n=0$。又 (a) 说明 $f-1\in I^n$ 等价于 $g(f)-1\in\widehat A_n$；本节定理 2（$K=\mathbb Z$）断言后一条件恰为 $f\in C^nF$。所以两个群滤过重合，且 $\tilde g$ 的核为 $\bigcap_n I^n=0$。
+
 ---

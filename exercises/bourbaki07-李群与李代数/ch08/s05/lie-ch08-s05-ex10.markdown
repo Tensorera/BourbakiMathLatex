@@ -30,4 +30,12 @@ $d)$ *令 $\varphi\in\mathrm{Hom}(\mathbf{Q},\{\pm1\})$。证明 $f(\varphi)$ �
 
 ## 解答
 
+**a)** 取标准秩一三元组，其中 $E=X_\alpha,\ F=-X_{-\alpha}$。题中三个指数算子来自矩阵 $\exp(E)\exp(-F)\exp(E)$，它在标准二阶表示中为 $\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)$。因而 $\theta_\alpha$ 在 $\mathfrak h$ 上是 $s_\alpha$，各 $s_\alpha$ 生成 $W$。
+
+**b)** 整 Chevalley 格由简单逆根和全部根向量生成。根串除幂公式表明括号指数 $\exp(\pm\operatorname{ad}X_\alpha)$ 在该格上取整数系数，且互为逆。故 $\overline W$ 保持此格，并把根 $\beta$ 的秩一格同构地送到根 $w\beta$ 的秩一格，其系数只能为 $\pm1$。
+
+**c)** 若 $w=1$，根空间上的符号由简单根上的符号确定，并经括号乘法延拓成 $Q$ 的特征。秩一矩阵的平方为 $-I$，在权为 $m$ 的 $\mathfrak{sl}_2$ 权空间上作用为 $(-1)^m$。因此 $\theta_\alpha^2=f(\varphi_\alpha)$。
+
+**d)** 简单逆根是 $\operatorname{Hom}(P,\mathbf Z)$ 的基，故它们模二给出 $\operatorname{Hom}(P,\{\pm1\})$ 的生成元。由 c) 得到充分性。反过来，写 $f(\varphi)$ 为一个 $\theta_\alpha^{\pm1}$ 的字。该字在整 Chevalley 格上的矩阵不随特征零基域而变，而且其 Weyl 像平凡，故可在 $\mathbf Q$ 上检验。用 §7 习题 26(d) 的 $f(T_Q)\cap\operatorname{Aut}_e=\operatorname{Im}(T_P)$，取延拓 $P\to\mathbf Q^\times$，再复合有理数的符号得到所求。一个 $Q$ 的符号特征能延拓，当且仅当它杀掉 $Q\cap2P$。必要性显然，充分性由把 $Q/(Q\cap2P)$ 的线性泛函延拓到 $P/2P$ 得出。
+
 ---

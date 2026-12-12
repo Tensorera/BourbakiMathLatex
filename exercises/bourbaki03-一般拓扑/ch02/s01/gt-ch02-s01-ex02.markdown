@@ -4,4 +4,10 @@
 
 ## 解答
 
+取 $r_n=1/(10(1+|n|))$，令
+$$
+G=\bigcup_{n\in\mathbf Z}(n-r_n,n+r_n).
+$$
+它是 $\mathbf Z$ 的开邻域。若 $V$ 为任一邻近集，则存在 $\delta>0$ 使 $|x-y|<\delta$ 蕴含 $(x,y)\in V$。取 $n$ 足够大使 $2r_n<\delta$，则 $n+2r_n\in V(\mathbf Z)$，但该点不在 $G$：它与 $n$ 距离 $2r_n$，与其他整数距离至少 $1-2r_n>1/10$。所以没有 $V(\mathbf Z)$ 包含于 $G$。
+
 ---

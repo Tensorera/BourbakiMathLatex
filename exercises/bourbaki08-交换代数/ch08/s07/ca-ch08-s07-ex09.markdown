@@ -24,4 +24,14 @@ $$
 
 ## 解答
 
+**a)** 两种 Rees 扩张分别由各个 $bv$（$b\in\mathfrak b$）及已有的基环生成。由习题 8，这些生成元各自整于基环，当且仅当 $b$ 整于 $\mathfrak a$。整元对环运算封闭，故 (i)、(ii)、(iii) 等价。
+
+若 $\mathfrak b$ 在 $\mathfrak a$ 之外由有限个元素生成，则整的 Rees 扩张是有限模。取有限组齐次模生成元，其次数有上界 $k$；标准分次的基环于是给 $\mathfrak b^{n+1}=\mathfrak a\mathfrak b^n$ 对 $n\ge k$。反过来若 (iv) 成立，$P(\mathfrak b)$ 作为 $P(\mathfrak a)$-模由次数 $\le k$ 的分量生成。若还假设 $\mathfrak b$ 有限生成（例如 $A$ Noether），可把这些生成元取成有限个：次数 $\le k$ 的 $\mathfrak b^j$ 有限生成，故为有限模，推出整性。由 (iv) 逐次乘 $\mathfrak b$ 或 $\mathfrak a$，也得到题给所有幂式。
+
+任意环中 (iv) 的等价性在两个方向均可失败。取 $A=k[X_i:i\ge1]/(X_i^2)$、$\mathfrak a=0$、$\mathfrak b=(X_i:i\ge1)$，每个 $\mathfrak b$ 中的元素幂零，却有 $\mathfrak b^n\ne0$ 对每个 $n$，否定 (i) 到 (iv)。反方向取 $A=k+y k[y,z]$，$\mathfrak a=yA$、$\mathfrak b=y k[y,z]$；则 $\mathfrak a\mathfrak b=\mathfrak b^2=y^2k[y,z]$。但 $yz$ 整于 $(y)$ 会使 $z$ 整于 $A$（在分式域中把方程除以相应 $y$ 次幂），将方程在 $k[y,z]$ 中模 $y$ 后，便会使超越元 $z$ 代数于 $k$，矛盾。
+
+**b)** 关于 $\mathfrak a$ 整的元素构成理想，因为其乘 $v$ 的像是 $P(\mathfrak a)$ 上整元环的次数一次部分；闭于加法与乘 $A$。由 (i) 即是最大所需理想。包含单调性可直接从整方程看出，幂等性由 $P(\mathfrak a)\subseteq P(\overline{\mathfrak a})$ 的整性和整性传递。若 Rees 环在 $A[v]$ 内的整闭包有限生成，则用分次整闭包定理把它写成各齐次分量；结合习题 8，其第 $k$ 分量正是 $\overline{\mathfrak a^k}v^k$。自由选有限个齐次模生成元，高于它们度数后，下一度都是由基环一次分量从这一度乘得，故 $\mathfrak a\,\overline{\mathfrak a^k}=\overline{\mathfrak a^{k+1}}$。
+
+**c)** $(\mathfrak a+Aa)^k$ 中除 $a^k$ 外的单项积都落在 $\mathfrak a(\mathfrak a+Aa)^{k-1}$。题给关系把 $a^k$ 写成落在同一个理想中各项的和，故得等号；反包含直接。结合 b) 的理想性及最大性即得逐元描述。
+
 ---

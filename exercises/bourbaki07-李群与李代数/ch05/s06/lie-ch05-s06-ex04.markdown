@@ -14,4 +14,15 @@ $$
 
 ## 解答
 
+有限 Coxeter 图是森林。取单位法向量为简单基，则生成反射的公式系数正是 \(a_{ij}\)，其中 \(a_{ii}=2\)。用习题 3 d) 的 \(a_{ii}=2\) 公式，令 \(P\) 为题左多项式，得
+\[
+\lambda^lP(\lambda+\lambda^{-1})=\det(\lambda^2I-c).
+\]
+取 \(z_i=\exp(\pi i m_i/h)\)。右边为 \(\prod_i(\lambda^2-z_i^2)\)。指数的重数满足 \(m\leftrightarrow h-m\) 对称（\(c\) 的实特征多项式，且无特征值 \(1\)），所以 \(\{-z_i\}\) 与 \(\{z_i^{-1}\}\) 两个重集相同。于是
+\[
+\prod_i(\lambda^2-z_i^2)=\prod_i(\lambda-z_i)(\lambda-z_i^{-1})
+=\lambda^l\prod_i(\lambda+\lambda^{-1}-z_i-z_i^{-1}).
+\]
+消去 \(\lambda^l\) 后比较在 \(\lambda+\lambda^{-1}\) 的多项式，且 \(z_i+z_i^{-1}=2\cos(\pi m_i/h)\)，即可得到。
+
 ---

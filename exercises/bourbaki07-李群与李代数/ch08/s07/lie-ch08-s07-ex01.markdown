@@ -20,4 +20,6 @@
 
 ## 解答
 
+由权的 Weyl 不变性和最高权性质，(i) 蕴涵 (ii)。取 $w$ 使 $w\lambda$ 占优，(ii) 给 $w\lambda\le\omega$，占优权的饱和定理给 $w\lambda$ 是权，故 $\lambda$ 也是权。对任何 $w$，$\omega-w\omega$ 属于正单根锥，因此对凸包内的 $\lambda$，$\omega-w\lambda$ 也属于此锥；它又在 $Q$ 内，故属于 $Q_+$。最后，令 $x$ 为任意实线性泛函，可用 Weyl 群把 $x$ 送入占优对偶室。在那里由 (ii) 有 $x(w\lambda)\le x(\omega)$。故在原坐标 $x(\lambda)\le\max_w x(w\omega)$，由分离定理得 (iii)。
+
 ---
