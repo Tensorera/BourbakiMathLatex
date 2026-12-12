@@ -1,30 +1,34 @@
 # BourbakiMathLatex
 
-本项目整理了尼古拉·布尔巴基（Nicolas Bourbaki）数学著作的 LaTeX 版本，便于数学内容的阅读、检索、编译与进一步校订。
+This repository collects LaTeX editions of Nicolas Bourbaki’s mathematical works for reading, searching, compiling, and revising the texts.
 
-## 目录说明
+## Repository layout
 
-- `ConvertedLatex(EN)`：英文 LaTeX 版本。
-- `ConvertedLatex(CH)`：中文 LaTeX 版本。
+- [English LaTeX editions](<ConvertedLatex(EN)>)
+- [Chinese LaTeX editions](<ConvertedLatex(CH)>)
 
-内容按著作及章节组织，涵盖集合论、代数、一般拓扑、实变函数、拓扑向量空间、积分、李群与李代数、交换代数、谱理论、微分与解析流形、代数拓扑及数学史等主题。各子目录通常包含：
+The editions are organized by work and chapter. They cover theory of sets, algebra, general topology, functions of a real variable, topological vector spaces, integration, Lie groups and Lie algebras, commutative algebra, spectral theory, differential and analytic manifolds, algebraic topology, and the history of mathematics. A typical book directory contains the following files and folders.
 
-- `main.tex`：主文档入口；
-- `chapters/`：分章节的 LaTeX 源文件；
-- `images/`：正文所需图片；
-- `main.pdf`：已编译的预览文件；
-- `build_manifest.json` 或 `translation_manifest.json`：转换或翻译记录。
+- `main.tex` is the entry point for compilation.
+- `chapters/` contains the LaTeX source by chapter.
+- `images/` contains figures used in the text.
+- `main.pdf` is the compiled preview.
+- `build_manifest.json` or `translation_manifest.json` records the conversion or translation.
 
-## 编译
+## Exercises and solutions
 
-建议安装较完整的 TeX Live，并使用 XeLaTeX 编译。在具体著作目录中运行：
+The [exercise collection](exercises/) contains 6,252 numbered exercises with solutions and notes in Chinese. Each exercise has its own Markdown file, organized by book, chapter, and section. The notes flag open questions, incomplete statements, and proof gaps where applicable. See the [exercise organization and naming conventions](exercises/AGENTS.md).
+
+## Building the PDFs
+
+Use XeLaTeX with a reasonably complete TeX Live installation. From the directory of the book you want to compile, run the following command.
 
 ```bash
 latexmk -xelatex main.tex
 ```
 
-也可以多次运行 `xelatex main.tex`，以正确生成目录和交叉引用。中文版本依赖 `ctex` 及相应的中英文字体。
+You can also run `xelatex main.tex` several times to resolve the table of contents and cross-references. The Chinese editions require `ctex` and suitable Chinese and Latin fonts.
 
-## 说明
+## Notes
 
-本项目主要用于个人学习、研究与 LaTeX 整理。自动转换或翻译内容可能存在遗漏和错误，请结合原始资料核对。原著及相关材料的版权归相应权利人所有，使用时请遵守适用法律及原始材料的授权范围。
+This project is intended for personal study, research, and LaTeX editing. Automated conversions and translations may contain omissions or errors, so consult the original sources when accuracy matters. Copyright in the original works and related materials belongs to the respective rights holders. Use of those materials is subject to applicable law and the permissions granted by their rights holders.
